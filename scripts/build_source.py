@@ -91,7 +91,7 @@ def main():
   if app["versions"]: final.append(app)
  final.sort(key=lambda a:(a.get("name") or "").casefold())
  result={"name":"LiveContainer Unified Source","identifier":"com.ericzqh-tech.livecontainer.source",
-  "apps":final,"news":[],"sourceNotes":notes,"lastUpdated":datetime.now(timezone.utc).isoformat()}
+  "apps":final,"news":[]}
  OUT.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  print(f"Wrote {len(final)} apps")
  for n in notes: print(json.dumps(n,ensure_ascii=False))
