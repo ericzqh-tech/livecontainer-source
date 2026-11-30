@@ -1,0 +1,98 @@
+#!/usr/bin/env python3
+"""Build a merged AltStore-compatible source for LiveContainer."""
+import json, re, tempfile, urllib.request, zipfile, plistlib
+from pathlib import Path
+from datetime import datetime, timezone
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "source.json"
+HEADERS = {"User-Agent": "livecontainer-source-builder", "Accept": "application/vnd.github+json"}
+RAW_SOURCES = [
+ "https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json",
+ "https://raw.githubusercontent.com/ios151/One-releases/main/altsource.json",
+ "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/source.json",
+]
+RELEASE_REPOS = [("xmz28/CarWithin","CarWithin"),("Reukix/Reloc","Reloc"),("huami1314/GestaltX","GestaltX"),("zxsos/HGhubX","HGhubX")]
+
+def get(url):
+ req=urllib.request.Request(url,headers=HEADERS)
+ with urllib.request.urlopen(req,timeout=60) as r: return r.read()
+def get_json(url): return json.loads(get(url).decode("utf-8-sig"))
+def vk(v):
+ nums=re.findall(r"\d+",str(v or "").lstrip("vV"))
+ return tuple(map(int,nums)) if nums else (0,)
+def inspect_ipa(url):
+ with tempfile.TemporaryDirectory() as td:
+  p=Path(td)/"app.ipa"; p.write_bytes(get(url))
+  with zipfile.ZipFile(p) as z:
+   candidates=[n for n in z.namelist() if re.match(r"Payload/[^/]+\.app/Info\.plist$",n)]
+   if not candidates: raise RuntimeError("No app Info.plist in IPA")
+   return plistlib.loads(z.read(candidates[0]))
+def merge(store, app):
+ bid=app.get("bundleIdentifier")
+ if not bid: return
+ old=store.get(bid)
+ if old is None: store[bid]=app; return
+ for k,v in app.items():
+  if k=="versions":
+   items={}
+   for x in (old.get("versions") or [])+(v or []):
+    items[(str(x.get("version","")),x.get("downloadURL"))]=x
+   old["versions"]=sorted(items.values(),key=lambda x:(x.get("date",""),vk(x.get("version"))),reverse=True)
+  elif not old.get(k) and v: old[k]=v
+
+def main():
+ apps={}; notes=[]
+ for url in RAW_SOURCES:
+  try:
+   data=get_json(url); notes.append({"name":data.get("name",url),"url":url,"status":"ok"})
+   for app in data.get("apps",[]): merge(apps,dict(app))
+  except Exception as e: notes.append({"url":url,"status":"error","message":str(e)})
+ for repo,label in RELEASE_REPOS:
+  try:
+   releases=get_json(f"https://api.github.com/repos/{repo}/releases?per_page=100")
+   rows=[]
+   for rel in releases:
+    if rel.get("draft"): continue
+    assets=[a for a in rel.get("assets",[]) if a.get("name","").lower().endswith(".ipa")]
+    if not assets: continue
+    assets.sort(key=lambda a:(("ios" not in a["name"].lower() and "iphone" not in a["name"].lower()),a["name"].lower()))
+    a=assets[0]
+    rows.append({"version":str(rel.get("tag_name") or rel.get("name") or "").lstrip("vV"),
+      "date":rel.get("published_at") or rel.get("created_at") or "",
+      "downloadURL":a["browser_download_url"],"size":a.get("size"),
+      "notes":rel.get("body") or ""})
+   if not rows:
+    notes.append({"name":label,"repo":repo,"status":"no-ipa-releases"}); continue
+   rows.sort(key=lambda x:(x["date"],vk(x["version"])),reverse=True)
+   info=inspect_ipa(rows[0]["downloadURL"])
+   bid=info.get("CFBundleIdentifier")
+   if not bid: raise RuntimeError("No CFBundleIdentifier in latest IPA")
+   minimum=str(info.get("MinimumOSVersion") or "")
+   versions=[]
+   for row in rows:
+    v={"version":row["version"],"date":row["date"],"downloadURL":row["downloadURL"]}
+    if row["size"] is not None: v["size"]=row["size"]
+    if row["notes"]: v["localizedDescription"]=row["notes"]
+    if minimum: v["minOSVersion"]=minimum
+    versions.append(v)
+   name=info.get("CFBundleDisplayName") or info.get("CFBundleName") or label
+   merge(apps,{"name":name,"bundleIdentifier":bid,"developerName":repo.split("/")[0],
+     "subtitle":label+" — GitHub Releases",
+     "localizedDescription":f"IPA releases collected from https://github.com/{repo}/releases",
+     "versions":versions})
+   notes.append({"name":label,"repo":repo,"status":"ok","versions":len(versions),"bundleIdentifier":bid})
+  except Exception as e: notes.append({"name":label,"repo":repo,"status":"error","message":str(e)})
+ final=[]
+ for app in apps.values():
+  unique={}
+  for v in app.get("versions") or []: unique[(str(v.get("version","")),v.get("downloadURL"))]=v
+  app["versions"]=sorted(unique.values(),key=lambda x:(x.get("date",""),vk(x.get("version"))),reverse=True)
+  if app["versions"]: final.append(app)
+ final.sort(key=lambda a:(a.get("name") or "").casefold())
+ result={"name":"LiveContainer Unified Source","identifier":"com.ericzqh-tech.livecontainer.source",
+  "apps":final,"news":[],"sourceNotes":notes,"lastUpdated":datetime.now(timezone.utc).isoformat()}
+ OUT.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+ print(f"Wrote {len(final)} apps")
+ for n in notes: print(json.dumps(n,ensure_ascii=False))
+if __name__=="__main__": main()
