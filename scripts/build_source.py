@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Build a merged AltStore-compatible source for LiveContainer."""
+"""Build a merged AltStore-compatible source for LiveContainer.
+
+The scheduled workflow refreshes native source feeds and GitHub IPA releases.
+"""
 import json, re, tempfile, urllib.request, zipfile, plistlib
 from pathlib import Path
 from datetime import datetime, timezone
