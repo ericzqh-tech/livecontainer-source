@@ -88,10 +88,21 @@ def main():
   unique={}
   for v in app.get("versions") or []: unique[(str(v.get("version","")),v.get("downloadURL"))]=v
   app["versions"]=sorted(unique.values(),key=lambda x:(x.get("date",""),vk(x.get("version"))),reverse=True)
-  if app["versions"]: final.append(app)
+  if app["versions"]:
+   latest=app["versions"][0]
+   app["version"]=latest.get("version","")
+   app["versionDate"]=(latest.get("date","") or "")[:10]
+   app["downloadURL"]=latest.get("downloadURL","")
+   if latest.get("size") is not None: app["size"]=latest["size"]
+   if latest.get("minOSVersion"): app["minOSVersion"]=latest["minOSVersion"]
+   if latest.get("localizedDescription"): app["versionDescription"]=latest["localizedDescription"]
+   final.append(app)
  final.sort(key=lambda a:(a.get("name") or "").casefold())
  result={"name":"LiveContainer Unified Source","identifier":"com.ericzqh-tech.livecontainer.source",
-  "apps":final,"news":[]}
+  "website":"https://github.com/ericzqh-tech/livecontainer-source",
+  "subtitle":"A combined source for LiveContainer",
+  "description":"A unified collection of selected iOS apps. ryP0 is maintained as a separate source.",
+  "tintColor":"#2878D0","apps":final,"news":[]}
  OUT.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  print(f"Wrote {len(final)} apps")
  for n in notes: print(json.dumps(n,ensure_ascii=False))
