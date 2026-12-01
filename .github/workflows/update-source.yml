@@ -26,6 +26,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: Build merged source
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: python scripts/build_source.py
       - name: Commit updated source
         run: |
