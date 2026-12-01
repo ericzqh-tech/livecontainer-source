@@ -3,22 +3,26 @@
 
 The scheduled workflow refreshes native source feeds and GitHub IPA releases.
 """
-import json, re, tempfile, urllib.request, zipfile, plistlib
+import json, re, tempfile, urllib.request, zipfile, plistlib, os
 from pathlib import Path
 from datetime import datetime, timezone
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "source.json"
 HEADERS = {"User-Agent": "livecontainer-source-builder", "Accept": "application/vnd.github+json"}
+GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN")
 RAW_SOURCES = [
  "https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json",
  "https://raw.githubusercontent.com/ios151/One-releases/main/altsource.json",
  "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/source.json",
 ]
-RELEASE_REPOS = [("xmz28/CarWithin","CarWithin"),("Reukix/Reloc","Reloc"),("huami1314/GestaltX","GestaltX"),("zxsos/HGhubX","HGhubX")]
+RELEASE_REPOS = [("xmz28/CarWithin","CarWithin"),("huami1314/GestaltX","GestaltX"),("zxsos/HGhubX","HGhubX")]
 
 def get(url):
- req=urllib.request.Request(url,headers=HEADERS)
+ headers=dict(HEADERS)
+ if GITHUB_TOKEN and url.startswith("https://api.github.com/"):
+  headers["Authorization"]="Bearer "+GITHUB_TOKEN
+ req=urllib.request.Request(url,headers=headers)
  with urllib.request.urlopen(req,timeout=60) as r: return r.read()
 def get_json(url): return json.loads(get(url).decode("utf-8-sig"))
 def vk(v):
@@ -46,6 +50,14 @@ def merge(store, app):
 
 def main():
  apps={}; notes=[]
+ # Preserve last known-good records when an upstream release API is temporarily unavailable.
+ if OUT.exists():
+  try:
+   previous=json.loads(OUT.read_text(encoding="utf-8"))
+   for app in previous.get("apps",[]):
+    if app.get("name") != "Reloc": merge(apps,dict(app))
+  except Exception as e:
+   notes.append({"name":"previous-source","status":"warning","message":str(e)})
  for url in RAW_SOURCES:
   try:
    data=get_json(url); notes.append({"name":data.get("name",url),"url":url,"status":"ok"})
