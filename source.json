@@ -48,6 +48,14 @@
       "localizedDescription": "IPA releases collected from https://github.com/xmz28/CarWithin/releases",
       "versions": [
         {
+          "version": "1.0.10",
+          "date": "2026-12-04T08:31:43Z",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.10/CarWithin-1.0.10-unsigned.ipa",
+          "size": 4659063,
+          "localizedDescription": "## CarWithin iOS 1.0.10\r\n\r\n- **新增仪表档位**：张雪 820R、极核 AE6 Pro、五羊本田 NWG150（实验）和豪爵 UFR150 VVL（实验）。后两款本轮已通过手机兼容性检查，仍待实车长测。\r\n- **仪表回连**：改善凯越 450RR 曼岛Ⅱ H.264 档、极核 6.2 寸和春风 5／6.2 寸断线后的恢复。\r\n- **快捷指令与实时活动**：可用快捷指令打开 App 或启停投屏。可分别选择在悬浮窗和实时活动显示电池数据。\r\n- **车把按键**：极核 AE6 Pro 支持仪表按键透传。音量键兼容模式可用经典、Siri＋主页预设，也可自定义单击和双击映射。\r\n- **BMS**：扫描中的设备按首次发现顺序排列。新增部分蚂蚁保护板的蓝牙通道及旧版数据帧读取。\r\n\r\n最低安装目标为 iOS/iPadOS 16.0。下载未签名 IPA 后自行签名，覆盖安装时沿用原有 Bundle ID 和兼容的签名方式。\r\n\r\n感谢 [Kisscor](https://github.com/xmz28/CarWithin/pull/181)、[evansFang](https://github.com/xmz28/CarWithin/pull/138) 和 [chang797](https://github.com/xmz28/CarWithin/pull/179) 提供车型适配、实车反馈和 BMS 修复。\r\n",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.9",
           "date": "2026-12-03T08:07:57Z",
           "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.9/CarWithin-1.0.9-unsigned.ipa",
@@ -136,12 +144,12 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.9",
-      "versionDate": "2026-12-03",
-      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.9/CarWithin-1.0.9-unsigned.ipa",
-      "size": 4475283,
+      "version": "1.0.10",
+      "versionDate": "2026-12-04",
+      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.10/CarWithin-1.0.10-unsigned.ipa",
+      "size": 4659063,
       "minOSVersion": "16.0",
-      "versionDescription": "## CarWithin 1.0.9（21）\n\n- **九号自动启动与回连**：开启「仪表自动启动」后，回到车旁，iPhone 连上仪表 Wi-Fi，打开 CarWithin 即可自动启动 CarPlay。需要蓝牙唤醒的车辆先完成配对。离车后再回来，九号 4.3／5 寸支持自动恢复投屏，已通过实车测试。 4.3／5／7 寸分别保存配对记录，配对后自动选车。7 寸仍待实车验证。\n- **浏览器回连**：连接超时会自动重试，回连时优先请求新画面。CarPlay 视频源中断时可尝试在后台恢复，已通过连续切换 Wi-Fi 的测试。\n- **仪表自动启动**：支持部分极核、春风、九号车型，以及台铃 4.3 寸和首驱 4.3 寸。可在「连接设置」打开，默认关闭。\n- **凯越 800X 硬汉（实验）**：新增 592×800 竖屏投屏。加入仪表 Wi-Fi 后启动 CarPlay，再按仪表 ESC 键进入投屏页。感谢 xxjtong 提供适配源码与实车反馈，整合版仍待复测。\n- **首驱仪表**：调整 4.3 寸 JPEG 回连，5 寸提供独立 H.264 和 JPEG 实验档，6.2 寸按仪表上报尺寸协商。持续投屏和回连仍待实车验证。\n- **首帧和 ANT**：改善 CarPlay 首帧与 ANT 实时数据恢复。新 iPhone 首帧兼容性及 BMS 自动测试通过，旧 iPhone 和 ANT 实板待验证。\n\n下载 `CarWithin-1.0.9-unsigned.ipa` 后自行签名安装。覆盖安装请沿用旧版最终 Bundle ID 和兼容的签名配置。最低安装系统为 iOS／iPadOS 16.0。\n\n本次发布包含 iOS 附件。Android APK 补传前，可从 [Android 1.0.7 发布页](https://github.com/xmz28/CarWithin/releases/tag/android-v1.0.7) 下载现有版本。\n"
+      "versionDescription": "## CarWithin iOS 1.0.10\r\n\r\n- **新增仪表档位**：张雪 820R、极核 AE6 Pro、五羊本田 NWG150（实验）和豪爵 UFR150 VVL（实验）。后两款本轮已通过手机兼容性检查，仍待实车长测。\r\n- **仪表回连**：改善凯越 450RR 曼岛Ⅱ H.264 档、极核 6.2 寸和春风 5／6.2 寸断线后的恢复。\r\n- **快捷指令与实时活动**：可用快捷指令打开 App 或启停投屏。可分别选择在悬浮窗和实时活动显示电池数据。\r\n- **车把按键**：极核 AE6 Pro 支持仪表按键透传。音量键兼容模式可用经典、Siri＋主页预设，也可自定义单击和双击映射。\r\n- **BMS**：扫描中的设备按首次发现顺序排列。新增部分蚂蚁保护板的蓝牙通道及旧版数据帧读取。\r\n\r\n最低安装目标为 iOS/iPadOS 16.0。下载未签名 IPA 后自行签名，覆盖安装时沿用原有 Bundle ID 和兼容的签名方式。\r\n\r\n感谢 [Kisscor](https://github.com/xmz28/CarWithin/pull/181)、[evansFang](https://github.com/xmz28/CarWithin/pull/138) 和 [chang797](https://github.com/xmz28/CarWithin/pull/179) 提供车型适配、实车反馈和 BMS 修复。\r\n"
     },
     {
       "name": "GestaltX",
@@ -289,8 +297,8 @@
           "version": "test-pre",
           "date": "2026-11-26T15:05:45Z",
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.3.2_ios.ipa",
-          "size": 5685138,
-          "localizedDescription": "# HGhubX Test Preview\n\n基于 `main`（`793b6d3`）自动合成的全平台预览构建（更新时间：`2026-12-03T14:00:55Z`，测试提交：`fef391d`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（2）\n1. #389 fix(account): render favorites from a persisted detail snapshot before background revalidation（@zxsos，`f90bc99`）\n2. #390 fix(net,source,settings): clarify cross-origin redirect errors and diagnostics (#377)（@zxsos，`c523d50`）\n",
+          "size": 5684997,
+          "localizedDescription": "# HGhubX Test Preview\n\n基于 `main`（`793b6d3`）自动合成的全平台预览构建（更新时间：`2026-12-03T20:05:20Z`，测试提交：`27e283a`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（3）\n1. #389 fix(account): render favorites from a persisted detail snapshot before background revalidation（@zxsos，`e39af1f`）\n2. #392 feat(source,settings): add share-code copy and failed-check batch cleanup (#377)（@zxsos，`7616072`）\n3. #396 docs(source): align v1 plugin docs and SDK types with runtime behavior（@zxsos，`0640b5a`）\n\n## 自动跳过的 PR（4）\n- #390 fix(net,source,settings): clarify cross-origin redirect errors and diagnostics (#377)（@zxsos）：与当前测试基线存在代码冲突，已跳过\n- #393 fix(playback): stabilize lock-screen focus, hover state, and nudge timer (#380)（@zxsos）：与当前测试基线存在代码冲突，已跳过\n- #394 fix(playback,media): route direct MP4 streams via /seg with bounded upstream Range passthrough（@zxsos）：与当前测试基线存在代码冲突，已跳过\n- #395 fix(ci): decouple macos runners and enforce xcode 27 sdk check（@zxsos）：与当前测试基线存在代码冲突，已跳过\n",
           "minOSVersion": "15.0"
         },
         {
