@@ -233,8 +233,8 @@
           "version": "test-pre",
           "date": "2026-12-05T09:10:12Z",
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.4.1_ios.ipa",
-          "size": 5620987,
-          "localizedDescription": "# HGhubX Test Preview\n\n基于 `main`（`6ac3bcb`）自动合成的全平台预览构建（更新时间：`2026-12-05T15:22:29Z`，测试提交：`0691a20`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（2）\n1. #453 feat(ui,tv): adapt wide covers inside portrait shells with blurred backdrop（@zxsos，`b69f099`）\n2. #454 fix(ui): lower button :not() default layer to fix production corner radii（@zxsos，`88d248d`）\n",
+          "size": 6082221,
+          "localizedDescription": "# HGhubX Test Preview\n\n基于 `main`（`2647fad`）自动合成的全平台预览构建（更新时间：`2026-12-05T20:55:19Z`，测试提交：`e73246b`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（1）\n1. #465 refactor(i18n,rust,ui): eliminate hardcoded Chinese runtime and backend error strings（@zxsos，`709cdbd`）\n",
           "minOSVersion": "15.0"
         },
         {
@@ -329,9 +329,9 @@
       "version": "test-pre",
       "versionDate": "2026-12-05",
       "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.4.1_ios.ipa",
-      "size": 5620987,
+      "size": 6082221,
       "minOSVersion": "15.0",
-      "versionDescription": "# HGhubX Test Preview\n\n基于 `main`（`6ac3bcb`）自动合成的全平台预览构建（更新时间：`2026-12-05T15:22:29Z`，测试提交：`0691a20`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（2）\n1. #453 feat(ui,tv): adapt wide covers inside portrait shells with blurred backdrop（@zxsos，`b69f099`）\n2. #454 fix(ui): lower button :not() default layer to fix production corner radii（@zxsos，`88d248d`）\n"
+      "versionDescription": "# HGhubX Test Preview\n\n基于 `main`（`2647fad`）自动合成的全平台预览构建（更新时间：`2026-12-05T20:55:19Z`，测试提交：`e73246b`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（1）\n1. #465 refactor(i18n,rust,ui): eliminate hardcoded Chinese runtime and backend error strings（@zxsos，`709cdbd`）\n"
     },
     {
       "name": "iPadn",
