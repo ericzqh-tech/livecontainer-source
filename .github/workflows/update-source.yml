@@ -8,7 +8,7 @@ on:
       - "scripts/build_source.py"
       - ".github/workflows/update-source.yml"
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "17 * * * *"
 
 permissions:
   contents: write
