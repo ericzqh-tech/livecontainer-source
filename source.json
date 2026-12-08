@@ -48,6 +48,14 @@
       "localizedDescription": "IPA releases collected from https://github.com/xmz28/CarWithin/releases",
       "versions": [
         {
+          "version": "1.1.0",
+          "date": "2026-12-08T03:29:35Z",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.0/CarWithin-1.1.0-unsigned.ipa",
+          "size": 6363202,
+          "localizedDescription": "# CarWithin iOS 1.1.0（构建 24）\n\n- **快捷指令**可直接选「启动本机 CarPlay」和「停止 CarPlay」。也可在「自动化」中选定车辆 Wi-Fi，连上后用当前仪表档位启动。\n- **画中画**修复关闭后，本机预览仍残留灰色图标和提示的问题。\n- **仪表适配**新增春风 800MT-X 和无极 250RR 实验档。春风 700MT-ADV 等 EasyConn 档可开启实验性自动启动，收到仪表应答后开始投屏。\n- **CarLink（实验）**新增 iPhone 直连输出。车机配对、出画和触控仍待实车验证。\n- **旧版 iOS**调整 CarPlay 握手和首帧等待，并改善由 iPhone 输出声音时的兼容性。iOS 16 与巨魔安装仍待对应设备实测。\n- **ANT BMS**改善 App 回到前台后的重连。裁剪仪表依赖以缩小安装包，并更新应用内贡献者名单。\n\n## 安装与测试范围\n\n最低安装目标为 iOS／iPadOS 16.0。IPA 需自行签名安装。覆盖安装时沿用之前安装所用的最终 Bundle ID 和兼容签名配置。\n\n已在 iPhone 上验证浏览器出画、触控、Wi-Fi 回连、画中画关闭及快捷指令启停。新增仪表档和 ANT 重连仍需对应设备复测。此次为 iOS 更新。\n",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.11",
           "date": "2026-12-07T09:27:14Z",
           "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.11/CarWithin-1.0.11-unsigned.ipa",
@@ -152,12 +160,12 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.11",
-      "versionDate": "2026-12-07",
-      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.11/CarWithin-1.0.11-unsigned.ipa",
-      "size": 5580347,
+      "version": "1.1.0",
+      "versionDate": "2026-12-08",
+      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.0/CarWithin-1.1.0-unsigned.ipa",
+      "size": 6363202,
       "minOSVersion": "16.0",
-      "versionDescription": "# CarWithin iOS 1.0.11（23）\n\n- 新增台铃 7 寸、升仕 150D、极核 AE3／AE3i 5 寸实验档。台铃 7 寸和升仕 150D 已通过模拟仪表测试，仍待实车确认出画。\n- 修正极核 AE5i Pro 与贝纳利 552X 24 款通用档的初始画布。\n- 改善九号 5／7 寸回连。首驱控制通道断开后，如果画面仍能发送，会继续投屏。春风及极核 6.2 寸回连超时后，开启自动启动的设备可在重新检测到仪表时再次启动。\n- 灵动岛与实时活动在全新安装时默认关闭，保留已有设置。\n\n下载 IPA 后用原来的工具签名，覆盖更新时沿用原先的 Bundle ID 和签名配置。IPA 内置本机 CarPlay 所需的 MFi 配件身份。源码构建与开发测试见 [SOURCE-BUILD.md](https://github.com/xmz28/CarWithin/blob/v1.0.11/SOURCE-BUILD.md)。\n"
+      "versionDescription": "# CarWithin iOS 1.1.0（构建 24）\n\n- **快捷指令**可直接选「启动本机 CarPlay」和「停止 CarPlay」。也可在「自动化」中选定车辆 Wi-Fi，连上后用当前仪表档位启动。\n- **画中画**修复关闭后，本机预览仍残留灰色图标和提示的问题。\n- **仪表适配**新增春风 800MT-X 和无极 250RR 实验档。春风 700MT-ADV 等 EasyConn 档可开启实验性自动启动，收到仪表应答后开始投屏。\n- **CarLink（实验）**新增 iPhone 直连输出。车机配对、出画和触控仍待实车验证。\n- **旧版 iOS**调整 CarPlay 握手和首帧等待，并改善由 iPhone 输出声音时的兼容性。iOS 16 与巨魔安装仍待对应设备实测。\n- **ANT BMS**改善 App 回到前台后的重连。裁剪仪表依赖以缩小安装包，并更新应用内贡献者名单。\n\n## 安装与测试范围\n\n最低安装目标为 iOS／iPadOS 16.0。IPA 需自行签名安装。覆盖安装时沿用之前安装所用的最终 Bundle ID 和兼容签名配置。\n\n已在 iPhone 上验证浏览器出画、触控、Wi-Fi 回连、画中画关闭及快捷指令启停。新增仪表档和 ANT 重连仍需对应设备复测。此次为 iOS 更新。\n"
     },
     {
       "name": "GestaltX",
@@ -238,6 +246,14 @@
       "localizedDescription": "IPA releases collected from https://github.com/zxsos/HGhubX/releases",
       "versions": [
         {
+          "version": "3.6.4",
+          "date": "2026-12-08T04:00:33Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.4/HGhubX_3.6.4_ios.ipa",
+          "size": 6889641,
+          "localizedDescription": "# HGhubX v3.6.4\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），集中修复「局域网互联」在 Windows、Android 11+ 及虚拟网卡/桥接/VPN 环境下的 IP 识别问题、HarmonyOS 导出诊断日志插件未安装报错与 ShareKit 系统分享、Linux 开启播放诊断日志导致直链 MP4 时长锁死与首帧连跳问题，并支持桌面端预览包直接验签升级至正式版（Android TV 同步发布 `tv-v3.6.3`）。\n\n## 新增与优化\n1. **HarmonyOS NEXT 原生系统分享面板（#582）**：鸿蒙端「导出诊断日志」优先接入原生 `@kit.ShareKit` 弹出系统分享面板，并保留 `sendData` 与 `DocumentViewPicker.save` 另存为回退。\n2. **脱敏局域网检测诊断摘要（#584）**：开启诊断日志后，打开「局域网互联」或刷新设备会向导出日志写入不含 IP、MAC 或 Wi-Fi 名称的 `lan.detect` 过滤计数摘要，便于快速定位复杂网络环境问题。\n3. **桌面端 `test-pre` 预览包支持应用内验签升级正式版（#581）**：预览通道构建的 Windows、macOS、Linux 桌面安装包已内置同一公开更新公钥，后续可直接通过应用内「下载并安装」验签升级到正式版。\n\n## 修复\n1. **Windows 局域网互联误报「未检测到局域网 IP」（#584）**：此前网卡名称前缀过滤误伤英文 `Local Area Connection` 及硬件描述，且未启用网卡与 Hyper-V 外部虚拟交换机（`vEthernet`）/网络桥接会被写入排除表并连带阻断路由兜底 -> 改为物理主候选、软虚拟次级候选与硬排除三级分类，启用 `GAA_FLAG_INCLUDE_GATEWAYS` 识别带 IPv4 网关的网卡，物理网卡优先且在无独立物理 IPv4 时允许带网关的桥接/外部虚拟交换机兜底，同时排除 Wintun 与蜂窝网卡。\n2. **Android 11–17 局域网互联无法枚举本机私网 IP（#584）**：此前受新版本 SELinux 限制，底层 `getifaddrs`/`ioctl`/netlink 无法可靠读取局域网地址 -> 接入 Android 官方 `ConnectivityManager` 桥接，通过 `NetworkCapabilities` 与 `LinkProperties` 提取 `Wi-Fi`/`以太网` 私网 IPv4 并跳过 `VPN`/`蜂窝`，同步至 Rust 侧严格复验 RFC1918 边界。\n3. **非典型路由器网段（如 `192.168.8.0/24`）兜底探测漏网（#584）**：此前路由兜底仅尝试少量固定网关地址 -> 补齐 `192.168.8.1`、`192.168.3.1` 等常见网关并在 Linux/Android/HarmonyOS 结合 `/proc/net/route` 解析，未命中同网段时执行零发包全私网段路由表扫描。\n4. **HarmonyOS 导出诊断日志报 `Bridge plugin 'hghubx.share' is not installed` 且全部自定义桥接未激活（#582）**：此前自定义桥接插件在 `.setup()` 中登记，晚于 OpenHarmony 启动快照窗口导致全部未安装 -> 统一切至 `Builder::build()` 之后、`app.run()` 之前同步注册 `hghubx.share`、`hghubx.window`、`hghubx.haptic`、`hghubx.media` 并修复另存为回退的文件句柄泄漏。\n5. **Linux 开启「播放诊断日志」后直链 MP4 时长锁死与首帧连续跳集（#583）**：此前在 `readyState === 0` 提前读取 `video.seekable` 会触发 WebKitGTK 锁死 `duration = 0` 或亚秒伪时长，且近片尾兜底切集未设最小时长门槛导致首帧连跳多集 -> 改为仅在 `readyState >= 1` 后读取 `seekable`，并将近片尾兜底连播门槛收紧至 `duration > 1s`。\n\n## 安装与兼容提示\n- Windows 提供支持原地免卸载升级的精装 NSIS 安装包与便携包（`x64`），保留既有应用内自动更新与本机数据；macOS 提供定制背景的 Universal DMG；Linux 提供 `amd64.deb` 与 `x86_64.rpm`。\n- Android 提供按 ABI 分包的签名 APK（`versionCode=3006004`），可从 `v3.6.x`/`v3.5.x` 直接覆盖升级，保留全部本地数据、视频源、账号会话与观看记录。\n- iOS（`.ipa`）与 HarmonyOS（`.hap`）为未签名包，需自行签名安装；Android TV 独立版同步见 `tv-v3.6.3`。\n\n## 致谢\n- 感谢代码贡献者 @zxsos。\n\n## 验证\n- [PR #584 标准版 CI #47978233277](https://github.com/zxsos/HGhubX/actions/runs/47978233277)、[TV CI #47978233148](https://github.com/zxsos/HGhubX/actions/runs/47978233148)、[i18n Packs Check #47978233240](https://github.com/zxsos/HGhubX/actions/runs/47978233240) 与 [七平台原生编译预览 #47978248391](https://github.com/zxsos/HGhubX/actions/runs/47978248391)（15/15 job）全部通过。\n- [PR #583 标准版 CI #47975910226](https://github.com/zxsos/HGhubX/actions/runs/47975910226)、[TV CI #47975910248](https://github.com/zxsos/HGhubX/actions/runs/47975910248) 与 [i18n Packs Check #47975910334](https://github.com/zxsos/HGhubX/actions/runs/47975910334) 全量通过。\n- [PR #582 标准版 CI #47981051165](https://github.com/zxsos/HGhubX/actions/runs/47981051165)、[TV CI #47981051145](https://github.com/zxsos/HGhubX/actions/runs/47981051145)、[i18n Packs Check #47981051098](https://github.com/zxsos/HGhubX/actions/runs/47981051098) 与 [HarmonyOS 原生实编 #47975077729](https://github.com/zxsos/HGhubX/actions/runs/47975077729) 全部通过。\n",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "3.6.3",
           "date": "2026-12-07T19:47:17Z",
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.3/HGhubX_3.6.3_ios.ipa",
@@ -251,6 +267,14 @@
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.6.2_ios.ipa",
           "size": 6724925,
           "localizedDescription": "# HGhubX Test Preview\n\n基于 `main`（`efe8353`）自动合成的全平台预览构建（更新时间：`2026-12-07T17:24:35Z`，测试提交：`22bb9a8`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（1）\n1. #574 fix(source,ui): fix browser-mode challenge subframes and use compact themed verification dialogs（@zxsos，`d8c89b3`）\n",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "test-pre",
+          "date": "2026-12-07T17:15:04Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.6.3_ios.ipa",
+          "size": 6765053,
+          "localizedDescription": "# HGhubX Test Preview\n\n基于 `main`（`2912d77`）自动合成的全平台预览构建（更新时间：`2026-12-08T03:22:28Z`，测试提交：`a970edf`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（2）\n1. #582 fix(ohos,diagnostics): register OHOS bridge plugins before app.run and use ShareKit（@zxsos，`7db47ca`）\n2. #584 fix(lan): add tiered gateway-aware NIC discovery and Android ConnectivityManager bridge（@zxsos，`82687c9`）\n",
           "minOSVersion": "15.0"
         },
         {
@@ -430,12 +454,12 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.6.3",
-      "versionDate": "2026-12-07",
-      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.3/HGhubX_3.6.3_ios.ipa",
-      "size": 6879812,
+      "version": "3.6.4",
+      "versionDate": "2026-12-08",
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.4/HGhubX_3.6.4_ios.ipa",
+      "size": 6889641,
       "minOSVersion": "15.0",
-      "versionDescription": "# HGhubX v3.6.3\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），全面细化接口与播放报错编号及排查指引，新增按视频源自适应封面比例、桌面三端「窗口置顶」与全端更新加速镜像回退，并集中修复小米 HyperOS 应用内更新安装冲突、Android 从第三方应用导入 JSON 卡深蓝屏、浏览器模式 Cloudflare 验证窗与视频源空列表误报正常问题（Android TV 同步发布 `tv-v3.6.2`）。\n\n## 新增与优化\n1. **报错类型细化、专业编号与排查建议（#580）**：本地媒体代理新增脱敏结构化错误码响应头透传（不含 URL 或凭据），将接口与播放器原先笼统的 `SEC_POLICY` 与 `MEDIA_NET` 细分为 `SEC_POLICY_HTTPS_DOWNGRADE`/`SEC_POLICY_HTTPS_ONLY`/`SEC_POLICY_PRIVATE_ADDR`/`SEC_POLICY_ALLOWLIST`、`HTTP_401`–`HTTP_504`、`MEDIA_PLAYLIST_HTML`/`MEDIA_PLAYLIST_INVALID`/`MEDIA_UNWRAP_FAILED`/`MEDIA_KEY_ERROR`/`MEDIA_SEG_NET`/`MEDIA_CODEC`/`MEDIA_DECRYPT`/`MEDIA_TIMEOUT` 与 `NET_*` 等专业编号，并在界面直接展示对应的解决方式（同步三语词典）。\n2. **按视频源自适应封面卡片比例（#577）**：列表卡片、骨架屏、横滑货架、排行榜与详情封面不再固定为竖版 `3:4`，按视频源自动识别并持久化横版 `16:9`、竖版 `3:4` 或方图 `1:1` 档位（支持插件可选声明 `manifest.media.coverAspect`），消除横版封面源上下黑边。\n3. **桌面与 Android 应用内更新启用加速镜像回退（#576）**：Windows、macOS、Linux 与 Android 标准版下载更新包时统一接入官方直连与加速镜像候选回退（代理态优先官方直连、直连态优先加速镜像并回退官方直连），版本元数据、SHA-256 校验与桌面端内置公钥验签边界保持不变。\n4. **桌面三端「窗口置顶」按钮与全局快捷键（#573、#539）**：Windows、macOS 与 Linux 桌面端标题栏新增「窗口置顶」按钮与全局快捷键 `Ctrl/⌘+Shift+P`（支持快捷键面板查阅，仅当前会话生效；遇 Linux 原生 Wayland 合成器限制时明确提示而不假高亮）。\n\n## 修复\n1. **小米 HyperOS 等设备应用内更新误报「已安装更高版本」（#575）**：此前应用内更新缓存包固定写入 `hghubx-android-update.apk`，连续跨版本升级易命中系统安装器同 URI 缓存导致误报 -> 改为带版本号与短摘要的唯一文件名并在落盘前清理旧包，拉起系统安装器时补齐 `FLAG_ACTIVITY_NEW_TASK`、文件名 `ClipData` 与显式 URI 读授权。\n2. **Android 从 Telegram 等应用点开 JSON 唤起卡在深蓝屏且无法返回（#579）**：此前外部应用通过 `startActivityForResult` 唤起时会在调用方任务栈顶新建无 WebView 的第二个 `MainActivity` -> 新增轻量透明中转页承接外部 JSON 与 `hghubx://import` 深链，暂存后拉起唯一主任务派发导入并立即退出，同时为 `MainActivity` 补齐重复实例转发与兜底退出。\n3. **浏览器模式 Cloudflare 验证窗转圈、通过后复弹与闪现裸 HTML 乱码（#574）**：此前子帧白名单拦截验证沙箱、无感探测脚本被误判为验证页且关闭前曝光目标 HTML -> 放通验证子帧、收紧判定与快路径并发冷却，展示前预注入主题与仅挑战隔离并在离开验证页时 0ms 静默关闭，桌面/Android/iOS/HarmonyOS 统一收敛为紧凑主题验证卡片。\n4. **视频源上游 404 返回空数组时「测试源 / 一键检测」误报正常（#578）**：此前源插件吞错返回 `{ items: [] }` 时健康检查仍报「正常 · 0 条」 -> 非搜索类默认列表探测要求结果非空，空列表标作检测未通过并归入「检测未通过」与「清理未通过」。\n\n## 安装与兼容提示\n- Windows 提供支持原地免卸载升级的精装 NSIS 安装包与便携包（`x64`），保留既有应用内自动更新与本机数据；macOS 提供定制背景的 Universal DMG；Linux 提供 `amd64.deb` 与 `x86_64.rpm`。\n- Android 提供按 ABI 分包的签名 APK（`versionCode=3006003`），可从 `v3.6.x`/`v3.5.x` 直接覆盖升级，保留全部本地数据、视频源、账号会话与观看记录。\n- iOS（`.ipa`）与 HarmonyOS（`.hap`）为未签名包，需自行签名安装；Android TV 独立版同步见 `tv-v3.6.2`。\n\n## 致谢\n- 感谢代码贡献者 @zxsos。\n\n## 验证\n- [PR #580 标准版 CI #47895193639](https://github.com/zxsos/HGhubX/actions/runs/47895193639)（`Frontend build`、`Rust check and test`、`Browser smoke (1/4)`–`(4/4)`、`Playback (core)`、`Playback (extended)`）、[TV CI #47895193623](https://github.com/zxsos/HGhubX/actions/runs/47895193623) 与 [i18n Packs Check #47895193688](https://github.com/zxsos/HGhubX/actions/runs/47895193688) 全量通过。\n- [PR #579 CI #47892868959](https://github.com/zxsos/HGhubX/actions/runs/47892868959)、[PR #578 CI #47890682782](https://github.com/zxsos/HGhubX/actions/runs/47890682782)、[PR #575 Android 构建预演 #47861691337](https://github.com/zxsos/HGhubX/actions/runs/47861691337) 与 [PR #574 七端预览构建 #47878340293](https://github.com/zxsos/HGhubX/actions/runs/47878340293) 全部通过。\n"
+      "versionDescription": "# HGhubX v3.6.4\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），集中修复「局域网互联」在 Windows、Android 11+ 及虚拟网卡/桥接/VPN 环境下的 IP 识别问题、HarmonyOS 导出诊断日志插件未安装报错与 ShareKit 系统分享、Linux 开启播放诊断日志导致直链 MP4 时长锁死与首帧连跳问题，并支持桌面端预览包直接验签升级至正式版（Android TV 同步发布 `tv-v3.6.3`）。\n\n## 新增与优化\n1. **HarmonyOS NEXT 原生系统分享面板（#582）**：鸿蒙端「导出诊断日志」优先接入原生 `@kit.ShareKit` 弹出系统分享面板，并保留 `sendData` 与 `DocumentViewPicker.save` 另存为回退。\n2. **脱敏局域网检测诊断摘要（#584）**：开启诊断日志后，打开「局域网互联」或刷新设备会向导出日志写入不含 IP、MAC 或 Wi-Fi 名称的 `lan.detect` 过滤计数摘要，便于快速定位复杂网络环境问题。\n3. **桌面端 `test-pre` 预览包支持应用内验签升级正式版（#581）**：预览通道构建的 Windows、macOS、Linux 桌面安装包已内置同一公开更新公钥，后续可直接通过应用内「下载并安装」验签升级到正式版。\n\n## 修复\n1. **Windows 局域网互联误报「未检测到局域网 IP」（#584）**：此前网卡名称前缀过滤误伤英文 `Local Area Connection` 及硬件描述，且未启用网卡与 Hyper-V 外部虚拟交换机（`vEthernet`）/网络桥接会被写入排除表并连带阻断路由兜底 -> 改为物理主候选、软虚拟次级候选与硬排除三级分类，启用 `GAA_FLAG_INCLUDE_GATEWAYS` 识别带 IPv4 网关的网卡，物理网卡优先且在无独立物理 IPv4 时允许带网关的桥接/外部虚拟交换机兜底，同时排除 Wintun 与蜂窝网卡。\n2. **Android 11–17 局域网互联无法枚举本机私网 IP（#584）**：此前受新版本 SELinux 限制，底层 `getifaddrs`/`ioctl`/netlink 无法可靠读取局域网地址 -> 接入 Android 官方 `ConnectivityManager` 桥接，通过 `NetworkCapabilities` 与 `LinkProperties` 提取 `Wi-Fi`/`以太网` 私网 IPv4 并跳过 `VPN`/`蜂窝`，同步至 Rust 侧严格复验 RFC1918 边界。\n3. **非典型路由器网段（如 `192.168.8.0/24`）兜底探测漏网（#584）**：此前路由兜底仅尝试少量固定网关地址 -> 补齐 `192.168.8.1`、`192.168.3.1` 等常见网关并在 Linux/Android/HarmonyOS 结合 `/proc/net/route` 解析，未命中同网段时执行零发包全私网段路由表扫描。\n4. **HarmonyOS 导出诊断日志报 `Bridge plugin 'hghubx.share' is not installed` 且全部自定义桥接未激活（#582）**：此前自定义桥接插件在 `.setup()` 中登记，晚于 OpenHarmony 启动快照窗口导致全部未安装 -> 统一切至 `Builder::build()` 之后、`app.run()` 之前同步注册 `hghubx.share`、`hghubx.window`、`hghubx.haptic`、`hghubx.media` 并修复另存为回退的文件句柄泄漏。\n5. **Linux 开启「播放诊断日志」后直链 MP4 时长锁死与首帧连续跳集（#583）**：此前在 `readyState === 0` 提前读取 `video.seekable` 会触发 WebKitGTK 锁死 `duration = 0` 或亚秒伪时长，且近片尾兜底切集未设最小时长门槛导致首帧连跳多集 -> 改为仅在 `readyState >= 1` 后读取 `seekable`，并将近片尾兜底连播门槛收紧至 `duration > 1s`。\n\n## 安装与兼容提示\n- Windows 提供支持原地免卸载升级的精装 NSIS 安装包与便携包（`x64`），保留既有应用内自动更新与本机数据；macOS 提供定制背景的 Universal DMG；Linux 提供 `amd64.deb` 与 `x86_64.rpm`。\n- Android 提供按 ABI 分包的签名 APK（`versionCode=3006004`），可从 `v3.6.x`/`v3.5.x` 直接覆盖升级，保留全部本地数据、视频源、账号会话与观看记录。\n- iOS（`.ipa`）与 HarmonyOS（`.hap`）为未签名包，需自行签名安装；Android TV 独立版同步见 `tv-v3.6.3`。\n\n## 致谢\n- 感谢代码贡献者 @zxsos。\n\n## 验证\n- [PR #584 标准版 CI #47978233277](https://github.com/zxsos/HGhubX/actions/runs/47978233277)、[TV CI #47978233148](https://github.com/zxsos/HGhubX/actions/runs/47978233148)、[i18n Packs Check #47978233240](https://github.com/zxsos/HGhubX/actions/runs/47978233240) 与 [七平台原生编译预览 #47978248391](https://github.com/zxsos/HGhubX/actions/runs/47978248391)（15/15 job）全部通过。\n- [PR #583 标准版 CI #47975910226](https://github.com/zxsos/HGhubX/actions/runs/47975910226)、[TV CI #47975910248](https://github.com/zxsos/HGhubX/actions/runs/47975910248) 与 [i18n Packs Check #47975910334](https://github.com/zxsos/HGhubX/actions/runs/47975910334) 全量通过。\n- [PR #582 标准版 CI #47981051165](https://github.com/zxsos/HGhubX/actions/runs/47981051165)、[TV CI #47981051145](https://github.com/zxsos/HGhubX/actions/runs/47981051145)、[i18n Packs Check #47981051098](https://github.com/zxsos/HGhubX/actions/runs/47981051098) 与 [HarmonyOS 原生实编 #47975077729](https://github.com/zxsos/HGhubX/actions/runs/47975077729) 全部通过。\n"
     },
     {
       "name": "iPadn",
