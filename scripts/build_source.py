@@ -16,7 +16,7 @@ RAW_SOURCES = [
  "https://raw.githubusercontent.com/ios151/One-releases/main/altsource.json",
  "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/source.json",
 ]
-RELEASE_REPOS = [("xmz28/CarWithin","CarWithin"),("huami1314/GestaltX","GestaltX"),("zxsos/HGhubX","HGhubX")]
+RELEASE_REPOS = [("xmz28/CarWithin","CarWithin"),("huami1314/GestaltX","GestaltX"),("zxsos/HGhubX","HGhubX"),("copymuse/iReloc","iReloc")]
 
 def get(url):
  headers=dict(HEADERS)
