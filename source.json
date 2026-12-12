@@ -262,6 +262,14 @@
       "localizedDescription": "IPA releases collected from https://github.com/zxsos/HGhubX/releases",
       "versions": [
         {
+          "version": "3.8.2",
+          "date": "2026-12-11T17:11:25Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
+          "size": 8061957,
+          "localizedDescription": "# HGhubX v3.8.2\n\n本次更新适用于标准版（Windows、macOS、Linux、Android、iOS 和 HarmonyOS），提升长剧集视频源单次抓取节点上限，并修复诊断日志已用空间统计偏高问题。\n\n## 新增与优化\n1. **长剧集视频源单次查询上限提升至 5000（#685）**：提升视频源运行时单次页面节点匹配数量上限，数百至上千集的短剧或长剧视频源可直接完整加载全集目录，不再被截断在 200 集。\n\n## 修复\n1. **诊断日志已用空间统计超限（#686）**：日志容量统计不再重复计入临时私有导出副本，设置页已用空间与设定上限保持一致；启动、调整上限与清空日志时自动清理历史滞留导出，仅保留最新一份。\n\n## 安装与兼容提示\n- Windows 安装包支持覆盖升级，也可使用便携包；macOS 使用 Universal DMG；Linux 按发行版选择 amd64 DEB 或 x86_64 RPM。\n- Android 请按处理器架构选择签名 APK（`versionCode=3008002`），以相同签名覆盖安装可保留应用数据；iOS IPA 与 HarmonyOS HAP 如有提供，均需自行签名安装。\n- Android TV 同步独立发布为 `tv-v3.8.1`，不与标准版混装。\n\n## 验证\n- 主干最新代码已通过[标准版 CI #48824229958](https://github.com/zxsos/HGhubX/actions/runs/48824229958)与[TV CI #48824230145](https://github.com/zxsos/HGhubX/actions/runs/48824230145)。\n- 发布前已完成本地版本字段同步、文档链接、壳净度、i18n、体积预算与 Apple 工作流核验。\n",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "3.8.1",
           "date": "2026-12-11T09:05:19Z",
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.1/HGhubX_3.8.1_ios.ipa",
@@ -534,12 +542,12 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.8.1",
+      "version": "3.8.2",
       "versionDate": "2026-12-11",
-      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.1/HGhubX_3.8.1_ios.ipa",
-      "size": 8056993,
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
+      "size": 8061957,
       "minOSVersion": "15.0",
-      "versionDescription": "# HGhubX v3.8.1\n\n本次更新适用于标准版（Windows、macOS、Linux、Android、iOS 和 HarmonyOS），改善站点验证后的恢复、连续播放与列表加载。\n\n## 新增与优化\n1. **详情和播放少等一次（#657、#674）**：同一视频同时读取详情和播放信息时，可合用一个页面请求。支持就绪提示的视频源，普通详情页在必要数据齐全后可提前返回。\n2. **列表按需加载，返回更快（#658、#659、#660、#668、#671）**：近期访问的排行、频道、专题、作者、图文和详情可复用已有结果。分类只加载临近可见的预览，搜索推荐不阻塞主动搜索，启用标签过滤时先检查当前视频。\n3. **下一集预热匹配播放设置（#661）**：配合跳过片头片尾、锁定清晰度、独立音轨和直链 MP4。\n4. **切源与更新减少打断（#664、#665、#673）**：快捷切源减少重复读取和连点；当前源更新后立即刷新，其他源更新不打断播放；局域网推送站点 Cookie 改用统一来源选择器。\n5. **统一播放诊断（#675）**：取页、起播、缓冲、传输和恢复统一写入有大小上限的脱敏日志，替换临时诊断探针。\n\n## 修复\n1. **站点验证减少重复提示（#654、#656、#662、#670、#679、#681）**：修复空白验证窗口。后台读取不主动弹窗，符合条件的同一次读取最多自动显示一次。验证后只重试原先失败的首页或分类请求；分类遇到明确的验证要求会暂停后续预览，只留一个入口。保存验证信息不再等同于页面恢复。\n2. **减少误显示的加载圆环（#663、#672、#682）**：短暂等待不显示圆环，部分原生首播失败会自动重试一次。拖到片尾后，若当前视频确实继续播放，会清掉残留的圆环；真正停滞仍会提示。\n3. **移动端音频交接（#653）**：修复 iOS 有声刷新首页、起播缓冲时可能被误暂停的问题；减少 Android 和 HarmonyOS 刷新时原生播控通知闪动。\n4. **桌面播放布局（#676、#680）**：修复部分缩放比例下打开长列表后面的项目时画面偏移，以及 Windows 分屏后最大化时画面仍被裁在原分区的问题。\n\n## 安装与兼容提示\n- Windows 安装包支持覆盖升级，也可使用便携包。macOS 使用 Universal DMG；Linux 按发行版选择 amd64 DEB 或 x86_64 RPM。\n- Android 请按处理器架构选择签名 APK（`versionCode=3008001`），以相同签名覆盖安装可保留应用数据。iOS IPA 与 HarmonyOS HAP 如有提供，均需自行签名安装。\n- Android TV 是独立版本，不在此次标准版发布范围内。iOS 直链 MP4 长按切倍速时的卡顿或回跳优化从 3.7.3 起已包含（#645），本版未改长按倍率逻辑。\n\n## 验证\n- 包含本版播放修复的代码已通过[标准版 CI](https://github.com/zxsos/HGhubX/actions/runs/48745297810)和[TV CI](https://github.com/zxsos/HGhubX/actions/runs/48745297785)。[Linux 测试包](https://github.com/zxsos/HGhubX/actions/runs/48745303129)已覆盖安装并核对二进制。\n- 拖到片尾后播放恢复、真实停滞等情况已做离线回放。自然播放到片尾，以及 iPhone 上的长按切倍速效果，仍待实机复测。\n"
+      "versionDescription": "# HGhubX v3.8.2\n\n本次更新适用于标准版（Windows、macOS、Linux、Android、iOS 和 HarmonyOS），提升长剧集视频源单次抓取节点上限，并修复诊断日志已用空间统计偏高问题。\n\n## 新增与优化\n1. **长剧集视频源单次查询上限提升至 5000（#685）**：提升视频源运行时单次页面节点匹配数量上限，数百至上千集的短剧或长剧视频源可直接完整加载全集目录，不再被截断在 200 集。\n\n## 修复\n1. **诊断日志已用空间统计超限（#686）**：日志容量统计不再重复计入临时私有导出副本，设置页已用空间与设定上限保持一致；启动、调整上限与清空日志时自动清理历史滞留导出，仅保留最新一份。\n\n## 安装与兼容提示\n- Windows 安装包支持覆盖升级，也可使用便携包；macOS 使用 Universal DMG；Linux 按发行版选择 amd64 DEB 或 x86_64 RPM。\n- Android 请按处理器架构选择签名 APK（`versionCode=3008002`），以相同签名覆盖安装可保留应用数据；iOS IPA 与 HarmonyOS HAP 如有提供，均需自行签名安装。\n- Android TV 同步独立发布为 `tv-v3.8.1`，不与标准版混装。\n\n## 验证\n- 主干最新代码已通过[标准版 CI #48824229958](https://github.com/zxsos/HGhubX/actions/runs/48824229958)与[TV CI #48824230145](https://github.com/zxsos/HGhubX/actions/runs/48824230145)。\n- 发布前已完成本地版本字段同步、文档链接、壳净度、i18n、体积预算与 Apple 工作流核验。\n"
     },
     {
       "name": "iPadn",
