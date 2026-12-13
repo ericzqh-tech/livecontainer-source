@@ -17,6 +17,13 @@ RAW_SOURCES = [
  "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/source.json",
 ]
 RELEASE_REPOS = [("xmz28/CarWithin","CarWithin"),("huami1314/GestaltX","GestaltX"),("zxsos/HGhubX","HGhubX"),("copymuse/iReloc","iReloc"),("huami1314/Facet","Facet")]
+RELEASE_ICONS = {
+ "CarWithin":"https://raw.githubusercontent.com/xmz28/CarWithin/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+ "GestaltX":"https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+ "HGhubX":"https://raw.githubusercontent.com/zxsos/HGhubX/main/src-tauri/icons/ios/AppIcon-512@2x.png",
+ "iReloc":"https://raw.githubusercontent.com/copymuse/iReloc/main/iReloc/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024-iosDarkGeek.png",
+ "Facet":"https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+}
 
 def get(url):
  headers=dict(HEADERS)
@@ -93,10 +100,12 @@ def main():
     if minimum: v["minOSVersion"]=minimum
     versions.append(v)
    name=info.get("CFBundleDisplayName") or info.get("CFBundleName") or label
-   merge(apps,{"name":name,"bundleIdentifier":bid,"developerName":repo.split("/")[0],
+   app_record={"name":name,"bundleIdentifier":bid,"developerName":repo.split("/")[0],
      "subtitle":label+" — GitHub Releases",
      "localizedDescription":f"IPA releases collected from https://github.com/{repo}/releases",
-     "versions":versions})
+     "versions":versions}
+   if label in RELEASE_ICONS: app_record["iconURL"]=RELEASE_ICONS[label]
+   merge(apps,app_record)
    notes.append({"name":label,"repo":repo,"status":"ok","versions":len(versions),"bundleIdentifier":bid})
   except Exception as e: notes.append({"name":label,"repo":repo,"status":"error","message":str(e)})
  final=[]
