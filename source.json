@@ -188,87 +188,23 @@
       "bundleIdentifier": "com.huami.facet",
       "developerName": "huami1314",
       "subtitle": "Facet — GitHub Releases",
-      "localizedDescription": "IPA releases collected from https://github.com/huami1314/Facet/releases",
+      "localizedDescription": "iOS 系统自定义工具，包含 Wallet 卡面、状态栏覆盖、应用图标、系统偏好与通话录音提示音设置。支持 iOS 16.0 及以上。IPA 来自官方 GitHub Releases。",
       "versions": [
-        {
-          "version": "0.1.8",
-          "date": "2026-12-12T18:50:49Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.8/Facet_0.1.5.ipa",
-          "size": 820975,
-          "localizedDescription": "## What's New in v0.1.8\n\n- **App Badges**: customize Home Screen red notification badges (any number or text) or clear all badges at once.\n- **Camera**: dedicated Camera tool with verified customer-build switches (Live histogram, Telephoto zoom PIP, Viewfinder pro indicators / shutter speed / white balance, Dual front & rear video).\n- **System Tweaks**: renamed from SpringBoard Tweaks and added **Show seconds in system time (`HH:mm:ss`)** with force-restart guidance.\n\n### 更新内容\n- **应用红点角标**：支持自定义任意 App 的桌面红点数字或文字，或一键清除全部红点角标。\n- **相机**：独立「相机」入口，提供已验证的原生相机隐藏开关（实时直方图、长焦画中画小窗、取景框专业参数指示器 / 快门速度 / 白平衡、前后双摄同时录像）。\n- **系统调整**：原「SpringBoard 调整」更名为「系统调整」，新增「系统时间显示秒数（`HH:mm:ss`）」，并优化应用/还原后的强制重启提示。",
-          "minOSVersion": "16.0"
-        },
         {
           "version": "0.1.8",
           "date": "2026-12-12T18:50:49Z",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.8/Facet_0.1.8_unsigned.ipa",
           "size": 855458,
-          "localizedDescription": "## What's New in v0.1.8\n\n- **App Badges**: customize Home Screen red notification badges (any number or text) or clear all badges at once.\n- **Camera**: dedicated Camera tool with verified customer-build switches (Live histogram, Telephoto zoom PIP, Viewfinder pro indicators / shutter speed / white balance, Dual front & rear video).\n- **System Tweaks**: renamed from SpringBoard Tweaks and added **Show seconds in system time (`HH:mm:ss`)** with force-restart guidance.\n\n### 更新内容\n- **应用红点角标**：支持自定义任意 App 的桌面红点数字或文字，或一键清除全部红点角标。\n- **相机**：独立「相机」入口，提供已验证的原生相机隐藏开关（实时直方图、长焦画中画小窗、取景框专业参数指示器 / 快门速度 / 白平衡、前后双摄同时录像）。\n- **系统调整**：原「SpringBoard 调整」更名为「系统调整」，新增「系统时间显示秒数（`HH:mm:ss`）」，并优化应用/还原后的强制重启提示。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.1.7",
-          "date": "2026-12-12T14:17:08Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.7/Facet_0.1.7.ipa",
-          "size": 787925,
-          "localizedDescription": "### Added\n- **Status Bar (iOS 27+)**: cellular **Network type** selector (`5G`, `5GA`, `5G+`, `5G UW`, `5G UC`, `5GE`, `4G`, `LTE`, `LTE-A`, `LTE+`, `3G`, `EDGE`, `GPRS`, `1x`, `Satellite`, `None`), defaulting to `5G`.\n- **Status Bar (iOS 27+)**: **Hide Bluetooth** toggle (`STStatusBarDataBluetoothEntry`).",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.1.6",
-          "date": "2026-12-12T13:28:20Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.6/Facet_0.1.5.ipa",
-          "size": 752452,
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.1.6/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- **Status Bar Restore**: always remove `StatusBarOverrides.archive` and `statusBarOverrides` directly (with read-back verification) instead of writing back a potentially stale backup from a previous install/re-sign, and keep the restore button always visible.\n- **Disclaimer**: strengthened the first-run risk warning to explicitly call out device backup, Recovery Mode / bootloop risk, and user responsibility.\n\n",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.1.5",
-          "date": "2026-12-12T12:59:42Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.5/Facet_0.1.5.ipa",
-          "size": 752203,
-          "localizedDescription": "- 紧急修复：状态栏隐藏图标（定位/专注模式/静音铃铛）使用系统精确子类编码，修复勾选后导致 SpringBoard 崩溃进恢复模式的问题\n- 备份与还原加固：还原前校验备份完整性、保留原始偏好值（#3）；关闭最后一个隐藏图标时自动恢复原归档（#4）",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.1.3",
-          "date": "2026-12-12T12:37:44Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.3/Facet_0.1.3.ipa",
-          "size": 731738,
-          "localizedDescription": "- 修复：状态栏诊断支持解析二进制归档运营商名称，升级后可直接重新应用已保存配置（#2）\n- 修复：钱包卡面预览窗口缩放时保持裁剪中心点不偏移，优化进度浮层边距（#1）",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.1.2",
-          "date": "2026-12-12T12:30:43Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.2/Facet_0.1.2.ipa",
-          "size": 728075,
-          "localizedDescription": "- 修复：iOS 27 状态栏覆盖（运营商名、电量、Wi-Fi）归档编码类型错误导致不生效的问题",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.1.1",
-          "date": "2026-12-12T12:23:34Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.1/Facet_0.1.1.ipa",
-          "size": 728084,
-          "localizedDescription": "新增：修改桌面应用图标（支持选择桌面应用、正方形拖动缩放裁剪、自动隐藏原图标并原地替换，以及单条或一键还原原始布局）。",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.1.0",
-          "date": "2026-12-12T11:38:23Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.0/Facet_0.1.0.ipa",
-          "size": 605387,
-          "localizedDescription": "[English](https://github.com/huami1314/Facet/blob/v0.1.0/CHANGELOG.md) | 简体中文\n\n**Facet** 首个正式版本发布（支持 **iOS 16.0 – 27.3 RC**）。\n\n### 功能\n\n- **钱包卡面**：扫描 `.pkpass` 卡面，二级详情页支持一键还原原始卡面与历史备份；选图支持单指拖动、双指缩放裁剪（`1536×969`），写入前自动备份并失效钱包缓存\n- **状态栏覆盖**：支持主/副卡运营商名称、蜂窝信号格数、时钟文字、电量百分比、Wi-Fi 格数；iOS 27+ 走 `StatusBarOverrides.archive` 归档，还原时提示立刻重启避免回写\n- **系统偏好开关**：支持状态栏显示构建号、冻结时钟秒针、Metal 性能 HUD、配件开发者模式，应用/还原后通过 NeoSpring 刷新生效\n- **通话录音提示音**：一键静音通话录音开始/结束提示音，首次修改前自动备份、随时还原\n- **NeoSpring & 多语言**：内置 WebKit 刷新 SpringBoard、运行日志与英/简/繁三语\n\n### 安装说明\n\n- 无需 App Group 或配对文件。\n- 自签名时请确保 **Bundle ID 与描述文件的 App ID 一致**（或使用通配描述文件），也可以直接使用 **SideStore、AltStore 或 LiveContainer** 安装。\n",
-          "minOSVersion": "16.0"
+          "minOSVersion": "16.0",
+          "localizedDescription": "新增应用红点角标自定义、独立相机入口，以及系统时间显示秒数（HH:mm:ss）；并优化强制重启提示。"
         }
       ],
       "version": "0.1.8",
       "versionDate": "2026-12-12",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.8/Facet_0.1.5.ipa",
-      "size": 820975,
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.8/Facet_0.1.8_unsigned.ipa",
+      "size": 855458,
       "minOSVersion": "16.0",
-      "versionDescription": "## What's New in v0.1.8\n\n- **App Badges**: customize Home Screen red notification badges (any number or text) or clear all badges at once.\n- **Camera**: dedicated Camera tool with verified customer-build switches (Live histogram, Telephoto zoom PIP, Viewfinder pro indicators / shutter speed / white balance, Dual front & rear video).\n- **System Tweaks**: renamed from SpringBoard Tweaks and added **Show seconds in system time (`HH:mm:ss`)** with force-restart guidance.\n\n### 更新内容\n- **应用红点角标**：支持自定义任意 App 的桌面红点数字或文字，或一键清除全部红点角标。\n- **相机**：独立「相机」入口，提供已验证的原生相机隐藏开关（实时直方图、长焦画中画小窗、取景框专业参数指示器 / 快门速度 / 白平衡、前后双摄同时录像）。\n- **系统调整**：原「SpringBoard 调整」更名为「系统调整」，新增「系统时间显示秒数（`HH:mm:ss`）」，并优化应用/还原后的强制重启提示。"
+      "versionDescription": "新增应用红点角标自定义、独立相机入口，以及系统时间显示秒数（HH:mm:ss）；并优化强制重启提示。"
     },
     {
       "name": "GestaltX",
