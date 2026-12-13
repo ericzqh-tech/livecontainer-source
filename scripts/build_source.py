@@ -71,7 +71,8 @@ def main():
     if rel.get("draft"): continue
     assets=[a for a in rel.get("assets",[]) if a.get("name","").lower().endswith(".ipa")]
     if not assets: continue
-    assets.sort(key=lambda a:(("ios" not in a["name"].lower() and "iphone" not in a["name"].lower()),a["name"].lower()))
+    release_version=str(rel.get("tag_name") or rel.get("name") or "").lstrip("vV")
+    assets.sort(key=lambda a:((release_version not in a["name"],("ios" not in a["name"].lower() and "iphone" not in a["name"].lower()),a["name"].lower())))
     a=assets[0]
     rows.append({"version":str(rel.get("tag_name") or rel.get("name") or "").lstrip("vV"),
       "date":rel.get("published_at") or rel.get("created_at") or "",
