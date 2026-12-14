@@ -200,6 +200,14 @@
       "localizedDescription": "iOS 系统自定义工具，包含 Wallet 卡面、状态栏覆盖、应用图标、系统偏好与通话录音提示音设置。支持 iOS 16.0 及以上。IPA 来自官方 GitHub Releases。",
       "versions": [
         {
+          "version": "0.2.0",
+          "date": "2026-12-14T05:00:22Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.0/Facet_0.2.0.ipa",
+          "size": 1544133,
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.0/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **AI Home Organizer**: reads and writes the Home Screen layout directly via `hotd0g` — no pairing, no computer, no VPN tunnel — and applies via a NeoSpring refresh.\n  - Conversational organizing over any OpenAI-compatible endpoint (SSE streaming; works with DeepSeek / OpenAI / OpenRouter / Gemini, etc.) with a customizable style prompt; live reasoning display with a \"Thinking Ns / Thought for Ns\" timer, collapsed by default and expandable to the full chain.\n  - Composer uses native iOS 26 Liquid Glass (interactive), expands to a large editor on focus, switches models from a picker, attaches reference images (vision models), and the send button becomes a stop button while generating.\n  - Preview before applying: the chat renders a miniature of the resulting layout plus each folder's contents; nothing is written until you confirm.\n  - When a request can't be met or has several approaches, the AI asks back and offers tappable options (or type your own).\n  - Compact the layout to a target page count: folders, loose apps, and widgets are repacked across the grid, so the page count follows the content.\n  - API-free local actions: sort by name (A–Z / Z–A), dissolve folders on selected pages, multiple layout snapshots with one-tap restore.\n  - Before writing, it verifies app and widget conservation and a valid layout structure, backs up in place, and keeps the Dock untouched; any failed check aborts without writing.\n- **In-place backups**: Wallet card face, custom icons, badges, status bar, system tweaks, and call tones now store backups in their system directories, so they're still recognized and restorable after reinstalling Facet.\n\n### Changed\n\n- Home tools are sorted by rendered title width, shortest to longest.\n\n### Fixed\n\n- On devices without iCloud Drive enabled, `hotd0g` couldn't obtain its carrier and failed — it now falls back to the app's own container, so everything works without iCloud Drive.\n- Custom Icons: removing a WebClip on restore failed (\"no access\") — deletion now goes through `hotd0g` instead of the unprivileged file API.\n\n",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.10",
           "date": "2026-12-13T14:09:45Z",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.10/Facet_0.1.10.ipa",
@@ -280,12 +288,12 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.1.10",
-      "versionDate": "2026-12-13",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.10/Facet_0.1.10.ipa",
-      "size": 980404,
+      "version": "0.2.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.0/Facet_0.2.0.ipa",
+      "size": 1544133,
       "minOSVersion": "16.0",
-      "versionDescription": "## What's New in v0.1.10\n\n- **Sandbox Token (`YangJiiii/blobswap` compatibility)**: added **About → Sandbox Token (blobswap)** so you can paste and consume sandbox-extension tokens from [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap) (`hotd0g` activation helper), allowing Facet to run with any custom Bundle ID alongside other `hotd0g` tools on a single explicit-App-ID certificate.\n- Added [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap) to Credits & README.\n\n### 更新内容\n- **适配 `YangJiiii/blobswap` 沙盒 Token**：新增「关于 → 沙盒 Token（blobswap）」，支持一键粘贴导入并消费 [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap)（`hotd0g` 激活助手）导出的沙盒扩展 Token，单显式 App ID 证书下可任意修改 Bundle ID 与其他 `hotd0g` 工具共存。\n- 在「鸣谢与开源许可」及 README 中补充致谢 [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap)。",
+      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.0/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **AI Home Organizer**: reads and writes the Home Screen layout directly via `hotd0g` — no pairing, no computer, no VPN tunnel — and applies via a NeoSpring refresh.\n  - Conversational organizing over any OpenAI-compatible endpoint (SSE streaming; works with DeepSeek / OpenAI / OpenRouter / Gemini, etc.) with a customizable style prompt; live reasoning display with a \"Thinking Ns / Thought for Ns\" timer, collapsed by default and expandable to the full chain.\n  - Composer uses native iOS 26 Liquid Glass (interactive), expands to a large editor on focus, switches models from a picker, attaches reference images (vision models), and the send button becomes a stop button while generating.\n  - Preview before applying: the chat renders a miniature of the resulting layout plus each folder's contents; nothing is written until you confirm.\n  - When a request can't be met or has several approaches, the AI asks back and offers tappable options (or type your own).\n  - Compact the layout to a target page count: folders, loose apps, and widgets are repacked across the grid, so the page count follows the content.\n  - API-free local actions: sort by name (A–Z / Z–A), dissolve folders on selected pages, multiple layout snapshots with one-tap restore.\n  - Before writing, it verifies app and widget conservation and a valid layout structure, backs up in place, and keeps the Dock untouched; any failed check aborts without writing.\n- **In-place backups**: Wallet card face, custom icons, badges, status bar, system tweaks, and call tones now store backups in their system directories, so they're still recognized and restorable after reinstalling Facet.\n\n### Changed\n\n- Home tools are sorted by rendered title width, shortest to longest.\n\n### Fixed\n\n- On devices without iCloud Drive enabled, `hotd0g` couldn't obtain its carrier and failed — it now falls back to the app's own container, so everything works without iCloud Drive.\n- Custom Icons: removing a WebClip on restore failed (\"no access\") — deletion now goes through `hotd0g` instead of the unprivileged file API.\n\n",
       "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
     },
     {
