@@ -13,7 +13,7 @@ HEADERS = {"User-Agent": "livecontainer-source-builder", "Accept": "application/
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN")
 RAW_SOURCES = [
  "https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json",
- "https://raw.githubusercontent.com/ios151/One-releases/main/altsource.json",
+ "https://yu9191.pages.dev/altsource.json",
  "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/source.json",
 ]
 RELEASE_REPOS = [("xmz28/CarWithin","CarWithin"),("huami1314/GestaltX","GestaltX"),("zxsos/HGhubX","HGhubX"),("copymuse/iReloc","iReloc"),("huami1314/Facet","Facet")]
