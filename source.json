@@ -15,6 +15,15 @@
       "iconURL": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/andarium.png",
       "versions": [
         {
+          "version": "1.3",
+          "buildVersion": "20",
+          "date": "2026-12-15",
+          "localizedDescription": "New: profiles keep several Androids on one device, each with its own apps, accounts and files. Resolution, screen area and 120 Hz now sit together under Display on Home. Send text copied on this device to Android’s clipboard with one tap, reach a server in Android with port forwarding, and use Apple Pencil as a stylus on iPad. Android can now speak with this device’s voices; choose iOS voices in Android’s text-to-speech settings. Android’s security patch level is now November 1, 2026. Stats shows whether Android runs on JIT, and Andarium asks before it starts without a JIT you turned on. Andarium is also in Spanish.\n\nApps open up to 20% faster than in 1.2. With JIT, apps open up to 51% faster than in 1.2, and 32-bit apps run up to 91% faster.\n\nFixed: apps and files added just before Andarium closed being lost, and sound restarting after a short stall. A start that fails for lack of the Increased Memory Limit capability now says what to do.",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
+          "size": 1274099672,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.2",
           "buildVersion": "19",
           "date": "2026-12-01",
@@ -33,12 +42,12 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.2",
-      "versionDate": "2026-12-01",
-      "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
-      "size": 1269242800,
+      "version": "1.3",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
+      "size": 1274099672,
       "minOSVersion": "26.0",
-      "versionDescription": "New: Android fills the whole screen by default, with a Screen area choice on Home. Music and podcasts keep playing after you leave Andarium, and Picture in Picture keeps Android in a small window. JIT turns on by itself when StikDebug attaches, with a Turn on JIT control on Home. Send feedback by email from the Info menu. Side keys that fade when idle, safe mode and a Magisk app reinstall with root on, ADB over network from a terminal app on the device, and a warning when the installation lacks the Increased Memory Limit capability.\n\nFixed: Android failing to start on some devices with iOS 26, some 32-bit apps closing as soon as they open, Android losing the location while the device stays still. Android also starts faster."
+      "versionDescription": "New: profiles keep several Androids on one device, each with its own apps, accounts and files. Resolution, screen area and 120 Hz now sit together under Display on Home. Send text copied on this device to Android’s clipboard with one tap, reach a server in Android with port forwarding, and use Apple Pencil as a stylus on iPad. Android can now speak with this device’s voices; choose iOS voices in Android’s text-to-speech settings. Android’s security patch level is now November 1, 2026. Stats shows whether Android runs on JIT, and Andarium asks before it starts without a JIT you turned on. Andarium is also in Spanish.\n\nApps open up to 20% faster than in 1.2. With JIT, apps open up to 51% faster than in 1.2, and 32-bit apps run up to 91% faster.\n\nFixed: apps and files added just before Andarium closed being lost, and sound restarting after a short stall. A start that fails for lack of the Increased Memory Limit capability now says what to do."
     },
     {
       "name": "CarWithin",
@@ -200,10 +209,26 @@
       "localizedDescription": "iOS 系统自定义工具，包含 Wallet 卡面、状态栏覆盖、应用图标、系统偏好与通话录音提示音设置。支持 iOS 16.0 及以上。IPA 来自官方 GitHub Releases。",
       "versions": [
         {
+          "version": "0.2.3",
+          "date": "2026-12-14T12:46:40Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
+          "size": 1597951,
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.3/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **iPhone Duo & iPad adaptive display support**: supports full-screen resizing on unfolded inner displays and all orientations without triggering the unadapted compatibility prompt.\n- **Expanded Camera switches** (automatically filtered by device model and iOS version):\n  - Always-on top indicators: live physical lens aperture, manual focus position, and Dual Capture front PIP indicator.\n  - Practical switches: single shot on self-timer (disables 10-photo burst), preserve all Camera settings, night starburst mitigation, C2PA provenance capture, orientation guide overlay, mute video recording audio, and alternate Camera UI layout.\n  - Advanced overrides: Personal Photographer mode (iOS 27+), plus Smart Framing, Cinematic audio mixing, TrueVideo, and Ultra Wide/Telephoto Night mode on older models.\n- **Four new System Tweaks groups** (all with in-place backups and one-tap restore):\n  - **Display**: high refresh rate and Variable Refresh Rate (VRR) on external USB-C displays.\n  - **Safari**: unlimited tabs (removes the 500-tab limit) and built-in automatic dark mode for web pages (iOS 27+).\n  - **Clipboard**: disable Universal Clipboard while keeping Handoff, announce all silent background pastes, and play a sound on paste.\n  - **Accessibility**: hide the Back Tap confirmation banner, enhanced percussion/vocals in Music Haptics, and AssistiveTouch bubble mode.\n\n### Fixed\n\n- Fixed Call Tones silencing failing on iOS 27 devices where `StopDisclosure.caf` is absent or replaced by a directory.\n- Fixed preference backup permission errors when saving System Tweaks or Camera switches on some systems.\n- Fixed \"Dual front & rear video\" resetting after a force restart.\n\n",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.2.2",
+          "date": "2026-12-14T10:12:54Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.2/Facet_0.2.2.ipa",
+          "size": 1549340,
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.2/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Since 0.2.0, System Tweaks (and other modules) failed with \"Could not obtain access: NSPOSIXErrorDomain 1\" — the in-place backup folder is hidden, and FileProvider refuses to grant hidden items; the grant now falls back to the `Library` token, which covers it.\n\n",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.2.1",
           "date": "2026-12-14T05:15:38Z",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.1/Facet_0.2.1.ipa",
-          "size": 1544181,
+          "size": 1545858,
           "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.1/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Connecting to a self-hosted / plain-HTTP (`http://…`) AI endpoint was blocked by App Transport Security — added an ATS exception to allow non-HTTPS endpoints.\n\n",
           "minOSVersion": "16.0"
         },
@@ -296,12 +321,12 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.2.1",
+      "version": "0.2.3",
       "versionDate": "2026-12-14",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.1/Facet_0.2.1.ipa",
-      "size": 1544181,
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
+      "size": 1597951,
       "minOSVersion": "16.0",
-      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.1/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Connecting to a self-hosted / plain-HTTP (`http://…`) AI endpoint was blocked by App Transport Security — added an ATS exception to allow non-HTTPS endpoints.\n\n",
+      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.3/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **iPhone Duo & iPad adaptive display support**: supports full-screen resizing on unfolded inner displays and all orientations without triggering the unadapted compatibility prompt.\n- **Expanded Camera switches** (automatically filtered by device model and iOS version):\n  - Always-on top indicators: live physical lens aperture, manual focus position, and Dual Capture front PIP indicator.\n  - Practical switches: single shot on self-timer (disables 10-photo burst), preserve all Camera settings, night starburst mitigation, C2PA provenance capture, orientation guide overlay, mute video recording audio, and alternate Camera UI layout.\n  - Advanced overrides: Personal Photographer mode (iOS 27+), plus Smart Framing, Cinematic audio mixing, TrueVideo, and Ultra Wide/Telephoto Night mode on older models.\n- **Four new System Tweaks groups** (all with in-place backups and one-tap restore):\n  - **Display**: high refresh rate and Variable Refresh Rate (VRR) on external USB-C displays.\n  - **Safari**: unlimited tabs (removes the 500-tab limit) and built-in automatic dark mode for web pages (iOS 27+).\n  - **Clipboard**: disable Universal Clipboard while keeping Handoff, announce all silent background pastes, and play a sound on paste.\n  - **Accessibility**: hide the Back Tap confirmation banner, enhanced percussion/vocals in Music Haptics, and AssistiveTouch bubble mode.\n\n### Fixed\n\n- Fixed Call Tones silencing failing on iOS 27 devices where `StopDisclosure.caf` is absent or replaced by a directory.\n- Fixed preference backup permission errors when saving System Tweaks or Camera switches on some systems.\n- Fixed \"Dual front & rear video\" resetting after a force restart.\n\n",
       "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
     },
     {
