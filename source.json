@@ -57,6 +57,14 @@
       "localizedDescription": "IPA releases collected from https://github.com/xmz28/CarWithin/releases",
       "versions": [
         {
+          "version": "1.2.1",
+          "date": "2026-12-20T12:25:54Z",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.2.1/CarWithin-1.2.1-unsigned.ipa",
+          "size": 6127645,
+          "localizedDescription": "## 更新内容\n\n- 新增打开 App 或切换 Wi-Fi 时建议仪表预设。功能默认关闭，只在前台空闲时识别，确认后才切换，不覆盖导入预设。\n- 改善 Wi-Fi 等待提示和启动恢复：区分未连接、等待获取 IP、仅有 169.254 本地地址；从设置返回后重新确认地址，启动期间恢复网络时最多自动重试两次。取消连接后不会被迟到的回调重新拉起投屏。\n- 支持从相册识别预设二维码，按仪表协商选择并记忆源画布，改善锁屏及主副屏出画恢复。\n- 更新凯越 450RR、凯越 800X 旅行版、五羊本田 NWT150 Pro、九号 NWZ150 的适配。\n\n## 验证结果\n\n完整 iOS Release 构建通过。197 项测试通过、3 项跳过、0 失败；九号 4.3 / 5 / 7 寸模拟通过。本包尚未做 iPhone 或实际车机复测。\n\n## English release notes\n\n- Adds optional dashboard preset suggestions when opening the app or switching Wi-Fi. Suggestions require confirmation.\n- Improves Wi-Fi feedback and startup recovery, and prevents projection from restarting after cancellation.\n- Includes preset QR import from Photos, negotiated source canvas selection and recall, lock-screen and screen recovery, and selected Kove, Wuyang-Honda and Ninebot dashboard fixes.\n",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.2.0",
           "date": "2026-12-15T07:00:37Z",
           "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.2.0/CarWithin-1.2.0-unsigned.ipa",
@@ -201,12 +209,12 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.2.0",
-      "versionDate": "2026-12-15",
-      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.2.0/CarWithin-1.2.0-unsigned.ipa",
-      "size": 6662811,
+      "version": "1.2.1",
+      "versionDate": "2026-12-20",
+      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.2.1/CarWithin-1.2.1-unsigned.ipa",
+      "size": 6127645,
       "minOSVersion": "16.0",
-      "versionDescription": "## CarWithin iOS 1.2.0（28）\n\n- 新增副屏纯地图。停止投屏后，在「设置 → CarPlay → 画面」下方打开开关。手机保留完整 CarPlay，外接屏优先显示导航地图。等待地图或副屏断开时显示主屏，触控请在手机上操作。\n- BMS 悬浮窗新增竖版和「九号右下角」快捷布局。浏览器纯地图和原本支持电池卡片的仪表也能显示电池数据。\n- 改善九号 4.3 寸、5 寸和 7 寸的画面恢复与传输稳定性，优化极核 AE6 Pro 内存管理。本田 NS125LA 出画后可手动恢复仪表投屏页。\n- 新增达锂、天邦达只读实验档，改善陆行电量计断线重连。调整 iOS 16 本机 CarPlay 对时。\n\n### 使用提示\n\n- 所有外接投屏预设共用一个开关，默认关闭。只在手机上使用 CarPlay 时仍显示完整主屏。\n- 浏览器测试版已用苹果地图和高德地图验证。仪表能否出画取决于车机和导航应用，尚未逐车型实测。\n- 需要电池数据时，在「设置 → 电池与 BMS」开启读取和悬浮窗，再进入「BMS 卡片显示」调整布局。仅开启实时活动不会把电池卡片投到地图上。\n\n适用 iOS / iPadOS 16.0 及以上。下载 `CarWithin-1.2.0-unsigned.ipa` 后自行签名。覆盖安装请沿用原 Bundle ID 和兼容签名。\n\n## English\n\n- To show the navigation map on the external screen, stop projection and turn on Map only on secondary display below Display in CarPlay settings. The phone keeps the full touch interface. The main screen appears while waiting for the map or after the secondary stream disconnects.\n- BMS adds a vertical layout and a Ninebot bottom-right shortcut. The map can show battery data in the browser and on dashboards that already support the overlay.\n- Improved video recovery and streaming on 4.3, 5 and 7 inch Ninebot displays and memory use on ZEEHO AE6 Pro. Honda NS125LA users can restore the projection page manually.\n- Added experimental read-only Daly / 100Balance and TianPower profiles, improved LuXing reconnection and adjusted local CarPlay clock sync on iOS 16.\n\nApple Maps and Amap were tested in the browser. Individual dashboard models still need testing. Enable both BMS and its overlay to see battery data. Requires iOS or iPadOS 16.0 or later. Sign the IPA before installing, keeping the previous bundle ID and compatible signing credentials when updating.\n",
+      "versionDescription": "## 更新内容\n\n- 新增打开 App 或切换 Wi-Fi 时建议仪表预设。功能默认关闭，只在前台空闲时识别，确认后才切换，不覆盖导入预设。\n- 改善 Wi-Fi 等待提示和启动恢复：区分未连接、等待获取 IP、仅有 169.254 本地地址；从设置返回后重新确认地址，启动期间恢复网络时最多自动重试两次。取消连接后不会被迟到的回调重新拉起投屏。\n- 支持从相册识别预设二维码，按仪表协商选择并记忆源画布，改善锁屏及主副屏出画恢复。\n- 更新凯越 450RR、凯越 800X 旅行版、五羊本田 NWT150 Pro、九号 NWZ150 的适配。\n\n## 验证结果\n\n完整 iOS Release 构建通过。197 项测试通过、3 项跳过、0 失败；九号 4.3 / 5 / 7 寸模拟通过。本包尚未做 iPhone 或实际车机复测。\n\n## English release notes\n\n- Adds optional dashboard preset suggestions when opening the app or switching Wi-Fi. Suggestions require confirmation.\n- Improves Wi-Fi feedback and startup recovery, and prevents projection from restarting after cancellation.\n- Includes preset QR import from Photos, negotiated source canvas selection and recall, lock-screen and screen recovery, and selected Kove, Wuyang-Honda and Ninebot dashboard fixes.\n",
       "iconURL": "https://raw.githubusercontent.com/xmz28/CarWithin/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
     },
     {
