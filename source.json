@@ -57,6 +57,14 @@
       "localizedDescription": "IPA releases collected from https://github.com/xmz28/CarWithin/releases",
       "versions": [
         {
+          "version": "1.2.2",
+          "date": "2026-12-21T02:36:20Z",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.2.2/CarWithin-1.2.2-unsigned.ipa",
+          "size": 7233955,
+          "localizedDescription": "## iOS 1.2.2（30）\n\n本次为 iOS 稳定版更新，重点改善 Wi-Fi 切换后首次启动、连接恢复和仪表兼容性。\n\n- 优化本机 CarPlay 的 Wi-Fi 等待、地址切换恢复和控制连接重试。取消后不会自动重新启动投屏。\n- 自动识别兼容仪表并推荐车型预设，确认后切换，每次打开 App 最多提示一次。\n- 支持从相册读取车型预设二维码、根据仪表协商尺寸调整源画布，优化锁屏、主屏及副屏纯地图恢复。\n- 优化凯越 450RR 曼岛Ⅱ、凯越 800X 旅行版和五羊本田 NWT150 Pro，增加 NWZ150 实验档及可选仪表触控回传。\n- CarLink 新增原厂车机实验连接。通过蓝牙获取网络参数，自动新建或更新 Wi-Fi 预设。实车出画、触控及回连仍待验证。\n\n### 安装与验证\n\n- iOS/iPadOS 16.0+，下载 IPA 后自行签名，覆盖安装时沿用原 Bundle ID 和兼容签名。\n- 已在 iPhone 验证浏览器投屏、声音、触控、锁屏恢复、自动推荐及 Wi-Fi 恢复。切换 Wi-Fi 后首次启动仍有失败轮次，可按日志提示重试。CarLink 已验证扫描、取得网络参数和安卓模拟接收的触控回传，部分连接仍存在黑屏，暂作为实验功能。\n- 1.2.1（29）保留为预发布记录。本次正式版本使用新的版本号和构建号。\n\n## English\n\n- Improves Wi-Fi startup and recovery, including bounded control-connection retry and cancellation handling.\n- Automatically suggests compatible dashboard presets once per app launch and requires confirmation to switch.\n- Adds preset QR import from Photos, negotiated canvas selection and display recovery improvements.\n- Improves selected Kove and Wuyang-Honda dashboards, and adds experimental NWZ150 support and optional PXC touch return.\n- Adds experimental factory-head-unit CarLink setup, BLE network negotiation and automatic Wi-Fi preset selection. Vehicle video and reconnection remain unverified. Initial startup after switching Wi-Fi can still fail in some cases.\n",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.2.1",
           "date": "2026-12-20T12:25:54Z",
           "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.2.1/CarWithin-1.2.1-unsigned.ipa",
@@ -209,12 +217,12 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.2.1",
-      "versionDate": "2026-12-20",
-      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.2.1/CarWithin-1.2.1-unsigned.ipa",
-      "size": 6127645,
+      "version": "1.2.2",
+      "versionDate": "2026-12-21",
+      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.2.2/CarWithin-1.2.2-unsigned.ipa",
+      "size": 7233955,
       "minOSVersion": "16.0",
-      "versionDescription": "## 更新内容\r\n\r\n- 新增打开 App 或切换 Wi-Fi 时建议仪表预设。功能默认关闭，只在前台空闲时识别，确认后才切换，不覆盖导入预设。\r\n- 改善 Wi-Fi 等待提示和启动恢复：区分未连接、等待获取 IP、仅有 169.254 本地地址；从设置返回后重新确认地址，启动期间恢复网络时最多自动重试两次。取消连接后不会被迟到的回调重新拉起投屏。\r\n- 支持从相册识别预设二维码，按仪表协商选择并记忆源画布，改善锁屏及主副屏出画恢复。\r\n- 更新凯越 450RR、凯越 800X 旅行版、五羊本田 NWT150 Pro、九号 NWZ150 的适配。\r\n\r\n## 验证结果\r\n\r\n完整 iOS Release 构建通过。197 项测试通过、3 项跳过、0 失败；九号 4.3 / 5 / 7 寸模拟通过。本包尚未做 iPhone 或实际车机复测。\r\n\r\n## English release notes\r\n\r\n- Adds optional dashboard preset suggestions when opening the app or switching Wi-Fi. Suggestions require confirmation.\r\n- Improves Wi-Fi feedback and startup recovery, and prevents projection from restarting after cancellation.\r\n- Includes preset QR import from Photos, negotiated source canvas selection and recall, lock-screen and screen recovery, and selected Kove, Wuyang-Honda and Ninebot dashboard fixes.\r\n",
+      "versionDescription": "## iOS 1.2.2（30）\n\n本次为 iOS 稳定版更新，重点改善 Wi-Fi 切换后首次启动、连接恢复和仪表兼容性。\n\n- 优化本机 CarPlay 的 Wi-Fi 等待、地址切换恢复和控制连接重试。取消后不会自动重新启动投屏。\n- 自动识别兼容仪表并推荐车型预设，确认后切换，每次打开 App 最多提示一次。\n- 支持从相册读取车型预设二维码、根据仪表协商尺寸调整源画布，优化锁屏、主屏及副屏纯地图恢复。\n- 优化凯越 450RR 曼岛Ⅱ、凯越 800X 旅行版和五羊本田 NWT150 Pro，增加 NWZ150 实验档及可选仪表触控回传。\n- CarLink 新增原厂车机实验连接。通过蓝牙获取网络参数，自动新建或更新 Wi-Fi 预设。实车出画、触控及回连仍待验证。\n\n### 安装与验证\n\n- iOS/iPadOS 16.0+，下载 IPA 后自行签名，覆盖安装时沿用原 Bundle ID 和兼容签名。\n- 已在 iPhone 验证浏览器投屏、声音、触控、锁屏恢复、自动推荐及 Wi-Fi 恢复。切换 Wi-Fi 后首次启动仍有失败轮次，可按日志提示重试。CarLink 已验证扫描、取得网络参数和安卓模拟接收的触控回传，部分连接仍存在黑屏，暂作为实验功能。\n- 1.2.1（29）保留为预发布记录。本次正式版本使用新的版本号和构建号。\n\n## English\n\n- Improves Wi-Fi startup and recovery, including bounded control-connection retry and cancellation handling.\n- Automatically suggests compatible dashboard presets once per app launch and requires confirmation to switch.\n- Adds preset QR import from Photos, negotiated canvas selection and display recovery improvements.\n- Improves selected Kove and Wuyang-Honda dashboards, and adds experimental NWZ150 support and optional PXC touch return.\n- Adds experimental factory-head-unit CarLink setup, BLE network negotiation and automatic Wi-Fi preset selection. Vehicle video and reconnection remain unverified. Initial startup after switching Wi-Fi can still fail in some cases.\n",
       "iconURL": "https://raw.githubusercontent.com/xmz28/CarWithin/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
     },
     {
