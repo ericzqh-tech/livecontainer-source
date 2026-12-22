@@ -385,19 +385,19 @@
       "localizedDescription": "IPA releases collected from https://github.com/huami1314/GestaltX/releases",
       "versions": [
         {
-          "version": "1.2.0",
-          "date": "2026-12-22T15:48:17Z",
-          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.1.ipa",
-          "size": 7143453,
-          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.0/CHANGELOG_ZH-CN.md)\n\nBuild `12222343`.\n\n### Added\n\n- Device support extended to iOS 26.0 – 27.4 beta.\n- Sandbox Token (blobswap) support: import external tokens, or use the activation helper to grant and copy transferable tokens for other Bundle IDs.\n\n### Changed\n\n- MobileGestalt token route rebuilt on top of splork (a fork of hotd0g),\n  using an ordinary signed App Group — no private entitlements required.\n\n### Fixed\n\n- Fixed certificate and App Group data loss when GestaltX runs inside LiveContainer. Protected LiveContainer/App Group containers are now refused; use an extra unused App Group or install GestaltX standalone.\n- Made MG cache container-root swaps crash-recoverable and removed the destructive verify-miss container orphaning path.\n\n\n",
-          "minOSVersion": "26.0"
-        },
-        {
           "version": "1.2.1",
           "date": "2026-12-22T15:46:48Z",
           "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.1/GestaltX_1.2.1.ipa",
           "size": 7143454,
           "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.1/CHANGELOG_ZH-CN.md)\n\nBuild `12222343`.\n\n### Added\n\n- Device support extended to iOS 26.0 – 27.4 beta.\n- Sandbox Token (blobswap) support: import external tokens, or use the activation helper to grant and copy transferable tokens for other Bundle IDs.\n\n### Changed\n\n- MobileGestalt token route rebuilt on top of splork (a fork of hotd0g),\n  using an ordinary signed App Group — no private entitlements required.\n\n### Fixed\n\n- Fixed certificate and App Group data loss when GestaltX runs inside LiveContainer. Protected LiveContainer/App Group containers are now refused; use an extra unused App Group or install GestaltX standalone.\n- Made MG cache container-root swaps crash-recoverable and removed the destructive verify-miss container orphaning path.\n\n",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-12-22T15:48:17Z",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.1.ipa",
+          "size": 7143453,
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.0/CHANGELOG_ZH-CN.md)\n\nBuild `12222343`.\n\n### Added\n\n- Device support extended to iOS 26.0 – 27.4 beta.\n- Sandbox Token (blobswap) support: import external tokens, or use the activation helper to grant and copy transferable tokens for other Bundle IDs.\n\n### Changed\n\n- MobileGestalt token route rebuilt on top of splork (a fork of hotd0g),\n  using an ordinary signed App Group — no private entitlements required.\n\n### Fixed\n\n- Fixed certificate and App Group data loss when GestaltX runs inside LiveContainer. Protected LiveContainer/App Group containers are now refused; use an extra unused App Group or install GestaltX standalone.\n- Made MG cache container-root swaps crash-recoverable and removed the destructive verify-miss container orphaning path.\n\n\n",
           "minOSVersion": "26.0"
         },
         {
@@ -465,12 +465,12 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.2.0",
+      "version": "1.2.1",
       "versionDate": "2026-12-22",
-      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.1.ipa",
-      "size": 7143453,
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.1/GestaltX_1.2.1.ipa",
+      "size": 7143454,
       "minOSVersion": "26.0",
-      "versionDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.0/CHANGELOG_ZH-CN.md)\n\nBuild `12222343`.\n\n### Added\n\n- Device support extended to iOS 26.0 – 27.4 beta.\n- Sandbox Token (blobswap) support: import external tokens, or use the activation helper to grant and copy transferable tokens for other Bundle IDs.\n\n### Changed\n\n- MobileGestalt token route rebuilt on top of splork (a fork of hotd0g),\n  using an ordinary signed App Group — no private entitlements required.\n\n### Fixed\n\n- Fixed certificate and App Group data loss when GestaltX runs inside LiveContainer. Protected LiveContainer/App Group containers are now refused; use an extra unused App Group or install GestaltX standalone.\n- Made MG cache container-root swaps crash-recoverable and removed the destructive verify-miss container orphaning path.\n\n\n",
+      "versionDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.1/CHANGELOG_ZH-CN.md)\n\nBuild `12222343`.\n\n### Added\n\n- Device support extended to iOS 26.0 – 27.4 beta.\n- Sandbox Token (blobswap) support: import external tokens, or use the activation helper to grant and copy transferable tokens for other Bundle IDs.\n\n### Changed\n\n- MobileGestalt token route rebuilt on top of splork (a fork of hotd0g),\n  using an ordinary signed App Group — no private entitlements required.\n\n### Fixed\n\n- Fixed certificate and App Group data loss when GestaltX runs inside LiveContainer. Protected LiveContainer/App Group containers are now refused; use an extra unused App Group or install GestaltX standalone.\n- Made MG cache container-root swaps crash-recoverable and removed the destructive verify-miss container orphaning path.\n\n",
       "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
     },
     {
@@ -553,14 +553,6 @@
           "minOSVersion": "15.0"
         },
         {
-          "version": "test-pre",
-          "date": "2026-12-08T15:55:19Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.6.5_ios.ipa",
-          "size": 6985279,
-          "localizedDescription": "# HGhubX Test Preview\n\n基于 `main`（`fe759c4`）自动合成的全平台预览构建（更新时间：`2026-12-08T15:40:42Z`，测试提交：`fe759c4`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（0）\n- 无（当前直接基于 `main` 构建）\n\n## 自动跳过的 PR（1）\n- #609 fix(platform-shells): host HarmonyOS browser-fetch ArkWeb offscreen via BuilderNode（@zxsos）：与当前测试基线存在代码冲突（冲突文件：`scripts/patch-ohos-project.mjs`），已跳过\n",
-          "minOSVersion": "15.0"
-        },
-        {
           "version": "3.6.5",
           "date": "2026-12-08T10:25:59Z",
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.5/HGhubX_3.6.5_ios.ipa",
@@ -582,22 +574,6 @@
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.3/HGhubX_3.6.3_ios.ipa",
           "size": 6879812,
           "localizedDescription": "# HGhubX v3.6.3\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），全面细化接口与播放报错编号及排查指引，新增按视频源自适应封面比例、桌面三端「窗口置顶」与全端更新加速镜像回退，并集中修复小米 HyperOS 应用内更新安装冲突、Android 从第三方应用导入 JSON 卡深蓝屏、浏览器模式 Cloudflare 验证窗与视频源空列表误报正常问题（Android TV 同步发布 `tv-v3.6.2`）。\n\n## 新增与优化\n1. **报错类型细化、专业编号与排查建议（#580）**：本地媒体代理新增脱敏结构化错误码响应头透传（不含 URL 或凭据），将接口与播放器原先笼统的 `SEC_POLICY` 与 `MEDIA_NET` 细分为 `SEC_POLICY_HTTPS_DOWNGRADE`/`SEC_POLICY_HTTPS_ONLY`/`SEC_POLICY_PRIVATE_ADDR`/`SEC_POLICY_ALLOWLIST`、`HTTP_401`–`HTTP_504`、`MEDIA_PLAYLIST_HTML`/`MEDIA_PLAYLIST_INVALID`/`MEDIA_UNWRAP_FAILED`/`MEDIA_KEY_ERROR`/`MEDIA_SEG_NET`/`MEDIA_CODEC`/`MEDIA_DECRYPT`/`MEDIA_TIMEOUT` 与 `NET_*` 等专业编号，并在界面直接展示对应的解决方式（同步三语词典）。\n2. **按视频源自适应封面卡片比例（#577）**：列表卡片、骨架屏、横滑货架、排行榜与详情封面不再固定为竖版 `3:4`，按视频源自动识别并持久化横版 `16:9`、竖版 `3:4` 或方图 `1:1` 档位（支持插件可选声明 `manifest.media.coverAspect`），消除横版封面源上下黑边。\n3. **桌面与 Android 应用内更新启用加速镜像回退（#576）**：Windows、macOS、Linux 与 Android 标准版下载更新包时统一接入官方直连与加速镜像候选回退（代理态优先官方直连、直连态优先加速镜像并回退官方直连），版本元数据、SHA-256 校验与桌面端内置公钥验签边界保持不变。\n4. **桌面三端「窗口置顶」按钮与全局快捷键（#573、#539）**：Windows、macOS 与 Linux 桌面端标题栏新增「窗口置顶」按钮与全局快捷键 `Ctrl/⌘+Shift+P`（支持快捷键面板查阅，仅当前会话生效；遇 Linux 原生 Wayland 合成器限制时明确提示而不假高亮）。\n\n## 修复\n1. **小米 HyperOS 等设备应用内更新误报「已安装更高版本」（#575）**：此前应用内更新缓存包固定写入 `hghubx-android-update.apk`，连续跨版本升级易命中系统安装器同 URI 缓存导致误报 -> 改为带版本号与短摘要的唯一文件名并在落盘前清理旧包，拉起系统安装器时补齐 `FLAG_ACTIVITY_NEW_TASK`、文件名 `ClipData` 与显式 URI 读授权。\n2. **Android 从 Telegram 等应用点开 JSON 唤起卡在深蓝屏且无法返回（#579）**：此前外部应用通过 `startActivityForResult` 唤起时会在调用方任务栈顶新建无 WebView 的第二个 `MainActivity` -> 新增轻量透明中转页承接外部 JSON 与 `hghubx://import` 深链，暂存后拉起唯一主任务派发导入并立即退出，同时为 `MainActivity` 补齐重复实例转发与兜底退出。\n3. **浏览器模式 Cloudflare 验证窗转圈、通过后复弹与闪现裸 HTML 乱码（#574）**：此前子帧白名单拦截验证沙箱、无感探测脚本被误判为验证页且关闭前曝光目标 HTML -> 放通验证子帧、收紧判定与快路径并发冷却，展示前预注入主题与仅挑战隔离并在离开验证页时 0ms 静默关闭，桌面/Android/iOS/HarmonyOS 统一收敛为紧凑主题验证卡片。\n4. **视频源上游 404 返回空数组时「测试源 / 一键检测」误报正常（#578）**：此前源插件吞错返回 `{ items: [] }` 时健康检查仍报「正常 · 0 条」 -> 非搜索类默认列表探测要求结果非空，空列表标作检测未通过并归入「检测未通过」与「清理未通过」。\n\n## 安装与兼容提示\n- Windows 提供支持原地免卸载升级的精装 NSIS 安装包与便携包（`x64`），保留既有应用内自动更新与本机数据；macOS 提供定制背景的 Universal DMG；Linux 提供 `amd64.deb` 与 `x86_64.rpm`。\n- Android 提供按 ABI 分包的签名 APK（`versionCode=3006003`），可从 `v3.6.x`/`v3.5.x` 直接覆盖升级，保留全部本地数据、视频源、账号会话与观看记录。\n- iOS（`.ipa`）与 HarmonyOS（`.hap`）为未签名包，需自行签名安装；Android TV 独立版同步见 `tv-v3.6.2`。\n\n## 致谢\n- 感谢代码贡献者 @zxsos。\n\n## 验证\n- [PR #580 标准版 CI #47895193639](https://github.com/zxsos/HGhubX/actions/runs/47895193639)（`Frontend build`、`Rust check and test`、`Browser smoke (1/4)`–`(4/4)`、`Playback (core)`、`Playback (extended)`）、[TV CI #47895193623](https://github.com/zxsos/HGhubX/actions/runs/47895193623) 与 [i18n Packs Check #47895193688](https://github.com/zxsos/HGhubX/actions/runs/47895193688) 全量通过。\n- [PR #579 CI #47892868959](https://github.com/zxsos/HGhubX/actions/runs/47892868959)、[PR #578 CI #47890682782](https://github.com/zxsos/HGhubX/actions/runs/47890682782)、[PR #575 Android 构建预演 #47861691337](https://github.com/zxsos/HGhubX/actions/runs/47861691337) 与 [PR #574 七端预览构建 #47878340293](https://github.com/zxsos/HGhubX/actions/runs/47878340293) 全部通过。\n",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "test-pre",
-          "date": "2026-12-07T17:15:04Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.6.2_ios.ipa",
-          "size": 6724925,
-          "localizedDescription": "# HGhubX Test Preview\n\n基于 `main`（`efe8353`）自动合成的全平台预览构建（更新时间：`2026-12-07T17:24:35Z`，测试提交：`22bb9a8`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（1）\n1. #574 fix(source,ui): fix browser-mode challenge subframes and use compact themed verification dialogs（@zxsos，`d8c89b3`）\n",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "test-pre",
-          "date": "2026-12-07T17:15:04Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.6.3_ios.ipa",
-          "size": 6765053,
-          "localizedDescription": "# HGhubX Test Preview\n\n基于 `main`（`2912d77`）自动合成的全平台预览构建（更新时间：`2026-12-08T03:22:28Z`，测试提交：`a970edf`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（2）\n1. #582 fix(ohos,diagnostics): register OHOS bridge plugins before app.run and use ShareKit（@zxsos，`7db47ca`）\n2. #584 fix(lan): add tiered gateway-aware NIC discovery and Android ConnectivityManager bridge（@zxsos，`82687c9`）\n",
           "minOSVersion": "15.0"
         },
         {
@@ -665,30 +641,6 @@
           "minOSVersion": "15.0"
         },
         {
-          "version": "test-pre",
-          "date": "2026-12-05T09:10:12Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.4.1_ios.ipa",
-          "size": 6082221,
-          "localizedDescription": "# HGhubX Test Preview\n\n基于 `main`（`2647fad`）自动合成的全平台预览构建（更新时间：`2026-12-05T20:55:19Z`，测试提交：`e73246b`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（1）\n1. #465 refactor(i18n,rust,ui): eliminate hardcoded Chinese runtime and backend error strings（@zxsos，`709cdbd`）\n",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "test-pre",
-          "date": "2026-12-05T09:10:12Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.5.3_ios.ipa",
-          "size": 6102380,
-          "localizedDescription": "# HGhubX Test Preview\n\n基于 `main`（`cee6763`）自动合成的全平台预览构建（更新时间：`2026-12-06T07:21:29Z`，测试提交：`7e9d2bd`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（1）\n1. #480 fix(updater): fall back to official github.com release assets on API 403/429（@zxsos，`744186c`）\n",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "test-pre",
-          "date": "2026-12-05T09:10:12Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.5.7_ios.ipa",
-          "size": 6278926,
-          "localizedDescription": "# HGhubX Test Preview\n\n基于 `main`（`5ddd5e7`）自动合成的全平台预览构建（更新时间：`2026-12-06T19:23:10Z`，测试提交：`952b1c8`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（1）\n1. #534 feat(source): use shz.al only and auto-shard large share bundles（@zxsos，`3e594a8`）\n",
-          "minOSVersion": "15.0"
-        },
-        {
           "version": "3.4.1",
           "date": "2026-12-04T23:11:15Z",
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.4.1/HGhubX_3.4.1_ios.ipa",
@@ -745,6 +697,62 @@
           "minOSVersion": "15.0"
         },
         {
+          "version": "3.0.0",
+          "date": "2026-11-26T14:16:54Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.0.0/HGhubX_3.0.0_ios.ipa",
+          "size": 4865415,
+          "localizedDescription": "# HGhubX v3.0.0\r\n\r\nHGhubX 3.0 正式版：视频内容改由可导入的视频源提供，支持多来源切换与手机、TV 局域网同步，并完成收藏筛选、缓存清理、扫码等多项体验升级；覆盖 Windows、macOS、Linux、Android 与 iOS。\r\n\r\n## 新增与优化\r\n1. **视频源插件系统与离线示例试用**：支持扫码、`hghubx://` 深链、剪贴板口令、HTTPS 链接及本地文件导入，提供切换、回滚、连通性测试及每次进入静默检查更新（60 秒冷却）；无源引导页提供「试用离线示例源」与顶部一键「移除示例源」，可零网络预览界面，随时一键移除。\r\n2. **「我的收藏」组合筛选与下拉刷新（#278）**：将收藏筛选拆分为「观看状态（不限 / 未看完 / 已看完）」与「连载状态（不限 / 连载中 / 已完结）」两轴正交交集，实时联动计数并统一三道杠筛选图标；新增顶部下拉刷新手势与「刷新收藏」按钮，同步检查更新部数与新增集数。\r\n3. **手机与 TV 局域网双向同步配对**：支持手机「扫一扫」识别 TV 二维码或 4 位配对码直连电视端，同步视频源配置、本机收藏/观看记录、内容偏好与常用播放设置；桌面端不再显示 TV 连接与扫码同步入口。\r\n4. **作者目录、标签页与列表加载提速**：作者目录首屏第 1 页即刻渲染并在后台 4 并发补齐分页；「标签」「专题」与搜索页「热门题材」接入按源与线路隔离的本地缓存，二次进入秒开并后台静默刷新；优化源存储并发读写性能。\r\n5. **真实跨平台缓存清理与最高无上限档位**：支持 `128 MB`、`256 MB`、`512 MB`、`1 GB` 与「无上限」5 档调节，真实统计并清理跨端缓存文件（Windows / macOS / Linux / Android / iOS），完整保留登录态、收藏、观看记录与偏好设置。\r\n6. **扫码画质与对焦升级**：「扫一扫」升级 1080p/720p 高清优先流与主后置镜头识别，支持连续自动对焦、点击画面对焦、多镜头「切镜头」切换以及硬件 `BarcodeDetector` 直连解码。\r\n7. **界面细节与包体积优化**：「关于 HGhubX」弹窗换回正式应用 Logo；去掉视频源导入框冗长提示；开启 Android `.so` 与资源压缩及播放器按需拆包，安装包体积大幅减小（Android `arm64` 约 `5.3 MB`）。\r\n\r\n## 修复\r\n1. **切换视频源后封面正常但播放失败**：从离线示例源导入或切换视频源后，推荐流可能停留在旧源条目、播放能力未及时刷新，需要再导入一次才能播放；现在切源后首页、搜索、分类按新源重新加载，播放地址在能力就绪后自动获取。\r\n2. **剪贴板「粘贴」权限不足**：开放原生剪贴板读取能力并统一走原生插件读取，解决部分端拦截网页粘贴的问题。\r\n3. **分类页功能布局与排行榜/标签排版**：恢复完整能力门控入口并修正紧凑双格按钮对齐与文字错位。\r\n4. **iOS 侧载「文件损坏」与插件连接池（#261、#266）**：补齐 iOS 未签包 ad-hoc 签名与权限/深链配置；为源请求接入复用连接池与受控 DoH 回退，改善部分网络下的误报失败。\r\n\r\n## 安装与兼容提示\r\n- Windows 提供 NSIS 安装包与便携压缩包；macOS 提供 Universal DMG；Linux 提供 amd64 `.deb` 与 `.rpm`；Android 提供按 ABI 分包签名 APK（`versionCode=3000000`）；iOS 提供已 ad-hoc 签名的 `.ipa`（需自行重签侧载安装）。\r\n- 从 2.x 升级后首次启动需导入视频源（也可先试用离线示例源）；既有本地收藏、观看记录与偏好设置均予保留。\r\n- 从 3.0 预发布版可直接覆盖安装。\r\n\r\n## 致谢\r\n- 感谢 @makisekurisu-jp、@zxsos 与所有社区反馈者对本版本的贡献。\r\n\r\n## 验证\r\n- 发版前本地完成 `pnpm build`（三套 TypeScript + Vite 构建）、`check-i18n`、`check-doc-links`、`check-size-budgets`、`check-version-sync`、`check-shell-purity`、`make test-tv`、`pnpm test:smoke`（18/18）与 `test-tv-remote`（14/14 场景）；Rust 源码自 3.0.0-pre.2 起无改动，Rust 检查与单元测试由 GitHub Actions `CI` 工作流执行，全平台产物由 GitHub Actions `Release` 工作流构建。\r\n",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "test-pre",
+          "date": "2026-12-08T15:55:19Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.6.5_ios.ipa",
+          "size": 6985279,
+          "localizedDescription": "# HGhubX Test Preview\n\n基于 `main`（`fe759c4`）自动合成的全平台预览构建（更新时间：`2026-12-08T15:40:42Z`，测试提交：`fe759c4`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（0）\n- 无（当前直接基于 `main` 构建）\n\n## 自动跳过的 PR（1）\n- #609 fix(platform-shells): host HarmonyOS browser-fetch ArkWeb offscreen via BuilderNode（@zxsos）：与当前测试基线存在代码冲突（冲突文件：`scripts/patch-ohos-project.mjs`），已跳过\n",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "test-pre",
+          "date": "2026-12-07T17:15:04Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.6.2_ios.ipa",
+          "size": 6724925,
+          "localizedDescription": "# HGhubX Test Preview\n\n基于 `main`（`efe8353`）自动合成的全平台预览构建（更新时间：`2026-12-07T17:24:35Z`，测试提交：`22bb9a8`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（1）\n1. #574 fix(source,ui): fix browser-mode challenge subframes and use compact themed verification dialogs（@zxsos，`d8c89b3`）\n",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "test-pre",
+          "date": "2026-12-07T17:15:04Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.6.3_ios.ipa",
+          "size": 6765053,
+          "localizedDescription": "# HGhubX Test Preview\n\n基于 `main`（`2912d77`）自动合成的全平台预览构建（更新时间：`2026-12-08T03:22:28Z`，测试提交：`a970edf`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（2）\n1. #582 fix(ohos,diagnostics): register OHOS bridge plugins before app.run and use ShareKit（@zxsos，`7db47ca`）\n2. #584 fix(lan): add tiered gateway-aware NIC discovery and Android ConnectivityManager bridge（@zxsos，`82687c9`）\n",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "test-pre",
+          "date": "2026-12-05T09:10:12Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.4.1_ios.ipa",
+          "size": 6082221,
+          "localizedDescription": "# HGhubX Test Preview\n\n基于 `main`（`2647fad`）自动合成的全平台预览构建（更新时间：`2026-12-05T20:55:19Z`，测试提交：`e73246b`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（1）\n1. #465 refactor(i18n,rust,ui): eliminate hardcoded Chinese runtime and backend error strings（@zxsos，`709cdbd`）\n",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "test-pre",
+          "date": "2026-12-05T09:10:12Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.5.3_ios.ipa",
+          "size": 6102380,
+          "localizedDescription": "# HGhubX Test Preview\n\n基于 `main`（`cee6763`）自动合成的全平台预览构建（更新时间：`2026-12-06T07:21:29Z`，测试提交：`7e9d2bd`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（1）\n1. #480 fix(updater): fall back to official github.com release assets on API 403/429（@zxsos，`744186c`）\n",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "test-pre",
+          "date": "2026-12-05T09:10:12Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.5.7_ios.ipa",
+          "size": 6278926,
+          "localizedDescription": "# HGhubX Test Preview\n\n基于 `main`（`5ddd5e7`）自动合成的全平台预览构建（更新时间：`2026-12-06T19:23:10Z`，测试提交：`952b1c8`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（1）\n1. #534 feat(source): use shz.al only and auto-shard large share bundles（@zxsos，`3e594a8`）\n",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "test-pre",
           "date": "2026-11-26T15:05:45Z",
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.2.1_ios.ipa",
@@ -766,14 +774,6 @@
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.3.2_ios.ipa",
           "size": 5684997,
           "localizedDescription": "# HGhubX Test Preview\n\n基于 `main`（`793b6d3`）自动合成的全平台预览构建（更新时间：`2026-12-03T20:05:20Z`，测试提交：`27e283a`）。\n> 此预发布仅供功能尝鲜与真机回归验证，不抢占正式版 Latest，也不会触发正式版客户端自动更新提示。\n\n## 本次已合入的测试 PR（3）\n1. #389 fix(account): render favorites from a persisted detail snapshot before background revalidation（@zxsos，`e39af1f`）\n2. #392 feat(source,settings): add share-code copy and failed-check batch cleanup (#377)（@zxsos，`7616072`）\n3. #396 docs(source): align v1 plugin docs and SDK types with runtime behavior（@zxsos，`0640b5a`）\n\n## 自动跳过的 PR（4）\n- #390 fix(net,source,settings): clarify cross-origin redirect errors and diagnostics (#377)（@zxsos）：与当前测试基线存在代码冲突，已跳过\n- #393 fix(playback): stabilize lock-screen focus, hover state, and nudge timer (#380)（@zxsos）：与当前测试基线存在代码冲突，已跳过\n- #394 fix(playback,media): route direct MP4 streams via /seg with bounded upstream Range passthrough（@zxsos）：与当前测试基线存在代码冲突，已跳过\n- #395 fix(ci): decouple macos runners and enforce xcode 27 sdk check（@zxsos）：与当前测试基线存在代码冲突，已跳过\n",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.0.0",
-          "date": "2026-11-26T14:16:54Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.0.0/HGhubX_3.0.0_ios.ipa",
-          "size": 4865415,
-          "localizedDescription": "# HGhubX v3.0.0\r\n\r\nHGhubX 3.0 正式版：视频内容改由可导入的视频源提供，支持多来源切换与手机、TV 局域网同步，并完成收藏筛选、缓存清理、扫码等多项体验升级；覆盖 Windows、macOS、Linux、Android 与 iOS。\r\n\r\n## 新增与优化\r\n1. **视频源插件系统与离线示例试用**：支持扫码、`hghubx://` 深链、剪贴板口令、HTTPS 链接及本地文件导入，提供切换、回滚、连通性测试及每次进入静默检查更新（60 秒冷却）；无源引导页提供「试用离线示例源」与顶部一键「移除示例源」，可零网络预览界面，随时一键移除。\r\n2. **「我的收藏」组合筛选与下拉刷新（#278）**：将收藏筛选拆分为「观看状态（不限 / 未看完 / 已看完）」与「连载状态（不限 / 连载中 / 已完结）」两轴正交交集，实时联动计数并统一三道杠筛选图标；新增顶部下拉刷新手势与「刷新收藏」按钮，同步检查更新部数与新增集数。\r\n3. **手机与 TV 局域网双向同步配对**：支持手机「扫一扫」识别 TV 二维码或 4 位配对码直连电视端，同步视频源配置、本机收藏/观看记录、内容偏好与常用播放设置；桌面端不再显示 TV 连接与扫码同步入口。\r\n4. **作者目录、标签页与列表加载提速**：作者目录首屏第 1 页即刻渲染并在后台 4 并发补齐分页；「标签」「专题」与搜索页「热门题材」接入按源与线路隔离的本地缓存，二次进入秒开并后台静默刷新；优化源存储并发读写性能。\r\n5. **真实跨平台缓存清理与最高无上限档位**：支持 `128 MB`、`256 MB`、`512 MB`、`1 GB` 与「无上限」5 档调节，真实统计并清理跨端缓存文件（Windows / macOS / Linux / Android / iOS），完整保留登录态、收藏、观看记录与偏好设置。\r\n6. **扫码画质与对焦升级**：「扫一扫」升级 1080p/720p 高清优先流与主后置镜头识别，支持连续自动对焦、点击画面对焦、多镜头「切镜头」切换以及硬件 `BarcodeDetector` 直连解码。\r\n7. **界面细节与包体积优化**：「关于 HGhubX」弹窗换回正式应用 Logo；去掉视频源导入框冗长提示；开启 Android `.so` 与资源压缩及播放器按需拆包，安装包体积大幅减小（Android `arm64` 约 `5.3 MB`）。\r\n\r\n## 修复\r\n1. **切换视频源后封面正常但播放失败**：从离线示例源导入或切换视频源后，推荐流可能停留在旧源条目、播放能力未及时刷新，需要再导入一次才能播放；现在切源后首页、搜索、分类按新源重新加载，播放地址在能力就绪后自动获取。\r\n2. **剪贴板「粘贴」权限不足**：开放原生剪贴板读取能力并统一走原生插件读取，解决部分端拦截网页粘贴的问题。\r\n3. **分类页功能布局与排行榜/标签排版**：恢复完整能力门控入口并修正紧凑双格按钮对齐与文字错位。\r\n4. **iOS 侧载「文件损坏」与插件连接池（#261、#266）**：补齐 iOS 未签包 ad-hoc 签名与权限/深链配置；为源请求接入复用连接池与受控 DoH 回退，改善部分网络下的误报失败。\r\n\r\n## 安装与兼容提示\r\n- Windows 提供 NSIS 安装包与便携压缩包；macOS 提供 Universal DMG；Linux 提供 amd64 `.deb` 与 `.rpm`；Android 提供按 ABI 分包签名 APK（`versionCode=3000000`）；iOS 提供已 ad-hoc 签名的 `.ipa`（需自行重签侧载安装）。\r\n- 从 2.x 升级后首次启动需导入视频源（也可先试用离线示例源）；既有本地收藏、观看记录与偏好设置均予保留。\r\n- 从 3.0 预发布版可直接覆盖安装。\r\n\r\n## 致谢\r\n- 感谢 @makisekurisu-jp、@zxsos 与所有社区反馈者对本版本的贡献。\r\n\r\n## 验证\r\n- 发版前本地完成 `pnpm build`（三套 TypeScript + Vite 构建）、`check-i18n`、`check-doc-links`、`check-size-budgets`、`check-version-sync`、`check-shell-purity`、`make test-tv`、`pnpm test:smoke`（18/18）与 `test-tv-remote`（14/14 场景）；Rust 源码自 3.0.0-pre.2 起无改动，Rust 检查与单元测试由 GitHub Actions `CI` 工作流执行，全平台产物由 GitHub Actions `Release` 工作流构建。\r\n",
           "minOSVersion": "15.0"
         }
       ],
