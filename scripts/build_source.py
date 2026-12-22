@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Manual refresh trigger: 2026-12-22 (GestaltX 1.2.1 refresh)
+# Manual refresh trigger: 2026-12-23 (manual source refresh)
 """Build a merged AltStore-compatible source for LiveContainer.
 
 The scheduled workflow refreshes native source feeds and GitHub IPA releases.
