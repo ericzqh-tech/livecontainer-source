@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Manual refresh trigger: 2026-12-22
 """Build a merged AltStore-compatible source for LiveContainer.
 
 The scheduled workflow refreshes native source feeds and GitHub IPA releases.
