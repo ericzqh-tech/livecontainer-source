@@ -53,7 +53,7 @@ def merge(store, app):
    items={}
    for x in (old.get("versions") or [])+(v or []):
     items[(str(x.get("version","")),x.get("downloadURL"))]=x
-   old["versions"]=sorted(items.values(),key=lambda x:(x.get("date",""),vk(x.get("version"))),reverse=True)
+   old["versions"]=sorted(items.values(),key=lambda x:(vk(x.get("version")),x.get("date","")),reverse=True)
   elif not old.get(k) and v: old[k]=v
 
 def main():
@@ -88,7 +88,7 @@ def main():
       "notes":rel.get("body") or ""})
    if not rows:
     notes.append({"name":label,"repo":repo,"status":"no-ipa-releases"}); continue
-   rows.sort(key=lambda x:(x["date"],vk(x["version"])),reverse=True)
+   rows.sort(key=lambda x:(vk(x["version"]),x["date"]),reverse=True)
    info=inspect_ipa(rows[0]["downloadURL"])
    bid=info.get("CFBundleIdentifier")
    if not bid: raise RuntimeError("No CFBundleIdentifier in latest IPA")
@@ -113,7 +113,7 @@ def main():
  for app in apps.values():
   unique={}
   for v in app.get("versions") or []: unique[(str(v.get("version","")),v.get("downloadURL"))]=v
-  app["versions"]=sorted(unique.values(),key=lambda x:(x.get("date",""),vk(x.get("version"))),reverse=True)
+  app["versions"]=sorted(unique.values(),key=lambda x:(vk(x.get("version")),x.get("date","")),reverse=True)
   if app["versions"]:
    latest=app["versions"][0]
    app["version"]=latest.get("version","")
