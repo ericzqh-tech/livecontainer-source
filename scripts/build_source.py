@@ -16,6 +16,10 @@ RAW_SOURCES = [
  "https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json",
  "https://yu9191.pages.dev/altsource.json",
  "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/source.json",
+ "https://martyrsblog.github.io/playbox/altsource.json",
+]
+LC_SIGN_SOURCES = [
+ "https://martyrsblog.github.io/playbox/lcsign.json",
 ]
 RELEASE_REPOS = [("xmz28/CarWithin","CarWithin"),("huami1314/GestaltX","GestaltX"),("zxsos/HGhubX","HGhubX"),("copymuse/iReloc","iReloc"),("huami1314/Facet","Facet")]
 RELEASE_ICONS = {
@@ -70,6 +74,19 @@ def main():
   try:
    data=get_json(url); notes.append({"name":data.get("name",url),"url":url,"status":"ok"})
    for app in data.get("apps",[]): merge(apps,dict(app))
+  except Exception as e: notes.append({"url":url,"status":"error","message":str(e)})
+ # LCSign uses a flat app-version schema rather than AltStore's versions array.
+ for url in LC_SIGN_SOURCES:
+  try:
+   data=get_json(url); notes.append({"name":data.get("name",url),"url":url,"status":"ok","format":"lcsign"})
+   for item in data.get("apps",[]):
+    app=dict(item)
+    version={}
+    for src,dst in (("version","version"),("versionDate","date"),("versionDescription","localizedDescription"),("downloadURL","downloadURL"),("size","size")):
+     if app.get(src) is not None: version[dst]=app[src]
+    normalized={k:app[k] for k in ("name","bundleIdentifier","developerName","subtitle","localizedDescription","iconURL","tintColor") if app.get(k) is not None}
+    if version.get("version") and version.get("downloadURL"): normalized["versions"]=[version]
+    merge(apps,normalized)
   except Exception as e: notes.append({"url":url,"status":"error","message":str(e)})
  for repo,label in RELEASE_REPOS:
   try:
