@@ -16,7 +16,6 @@ RAW_SOURCES = [
  "https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json",
  "https://yu9191.pages.dev/altsource.json",
  "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/source.json",
- "https://martyrsblog.github.io/playbox/altsource.json",
 ]
 LC_SIGN_SOURCES = [
  "https://martyrsblog.github.io/playbox/lcsign.json",
