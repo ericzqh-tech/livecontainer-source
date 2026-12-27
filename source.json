@@ -59,6 +59,29 @@
       "versionDescription": "Apps open up to 5% faster than in 1.3. With JIT, they open up to 23% faster than in 1.3 with JIT.\n\nNew:\n- Use Face ID or Touch ID to unlock Android and sign in to apps. Turn it on under Security on Home.\n- Android and this device can share copied text in both directions without tapping each time. Turn on Clipboard under Capabilities on Home.\n- Android apps can find printers, speakers and other devices on your local network. Turn on Device discovery under Capabilities on Home.\n- With VoiceOver on, Back, Home, Overview, Volume, Settings and Power appear as keys at the bottom of the screen instead of on the side (a folding iPhone keeps its side keys).\n- Andarium is now also in Arabic, French, German, Korean, Polish, Portuguese (Brazil), Russian, Turkish, Ukrainian and Vietnamese. New Android profiles use this device’s language by default, or the language you set for Andarium in iOS Settings. They also use this device’s voices for text to speech by default.\n- Android’s security patch level is now December 1, 2026.\n\nFixes and improvements:\n- Fixed crashes in some 32-bit apps that show web pages.\n- Fixed Android sometimes having no sound until you restart it, and Android sometimes staying silent after a call or after sound from another app.\n- Fewer freezes while another app prepares its graphics, or when opening Android’s system screens for the first time.\n- VoiceOver no longer speaks at the same time as Android’s screen reader."
     },
     {
+      "name": "Awe",
+      "bundleIdentifier": "com.huami.awe",
+      "developerName": "huami1314",
+      "subtitle": "Awe — GitHub Releases",
+      "localizedDescription": "IPA releases collected from https://github.com/huami1314/Awe/releases",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-27T18:19:01Z",
+          "downloadURL": "https://github.com/huami1314/Awe/releases/download/v1.0/Awe.ipa",
+          "size": 8089573,
+          "localizedDescription": "\n第一个版本。\n\n- 推荐、关注、同城、直播，左右滑切换\n- 评论、弹幕、点赞、收藏、分享、私信\n- 听抖音：把视频流或搜索结果当歌单放，锁屏能切上一条下一条\n- 双指放大清屏，清屏时回桌面是画中画\n- 适配 iPhone Duo 的外屏、内屏和半折\n",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-12-27",
+      "downloadURL": "https://github.com/huami1314/Awe/releases/download/v1.0/Awe.ipa",
+      "size": 8089573,
+      "minOSVersion": "26.0",
+      "versionDescription": "\n第一个版本。\n\n- 推荐、关注、同城、直播，左右滑切换\n- 评论、弹幕、点赞、收藏、分享、私信\n- 听抖音：把视频流或搜索结果当歌单放，锁屏能切上一条下一条\n- 双指放大清屏，清屏时回桌面是画中画\n- 适配 iPhone Duo 的外屏、内屏和半折\n"
+    },
+    {
       "name": "CarWithin",
       "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
       "developerName": "xmz28",
