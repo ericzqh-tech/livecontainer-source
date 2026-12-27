@@ -20,7 +20,7 @@ RAW_SOURCES = [
 LC_SIGN_SOURCES = [
  "https://martyrsblog.github.io/playbox/lcsign.json",
 ]
-RELEASE_REPOS = [("xmz28/CarWithin","CarWithin"),("huami1314/GestaltX","GestaltX"),("zxsos/HGhubX","HGhubX"),("copymuse/iReloc","iReloc"),("huami1314/Facet","Facet")]
+RELEASE_REPOS = [("xmz28/CarWithin","CarWithin"),("huami1314/GestaltX","GestaltX"),("zxsos/HGhubX","HGhubX"),("copymuse/iReloc","iReloc"),("huami1314/Facet","Facet"),("huami1314/Awe","Awe")]
 RELEASE_ICONS = {
  "CarWithin":"https://raw.githubusercontent.com/xmz28/CarWithin/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
  "GestaltX":"https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
