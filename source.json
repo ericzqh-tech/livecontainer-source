@@ -426,6 +426,61 @@
       "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
     },
     {
+      "name": "Force Duo",
+      "bundleIdentifier": "com.34306.forceDuo",
+      "developerName": "34306",
+      "subtitle": "ForceDuoApp — GitHub Releases",
+      "localizedDescription": "IPA releases collected from https://github.com/34306/ForceDuoApp/releases",
+      "versions": [
+        {
+          "version": "2.1",
+          "date": "2026-12-13T17:56:08Z",
+          "downloadURL": "https://github.com/34306/ForceDuoApp/releases/download/2.1/ForceDuo-2.1-unsigned.ipa",
+          "size": 534724,
+          "localizedDescription": "fix when icloud drive is not exist -> fall back user's on iPhone storage",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "2.0",
+          "date": "2026-12-13T16:29:23Z",
+          "downloadURL": "https://github.com/34306/ForceDuoApp/releases/download/2.0/ForceDuo-2.0-unsigned.ipa",
+          "size": 532400,
+          "localizedDescription": "haizz, one more of my bug get burned.\r\n\r\nadded resspring method to run without needed a reboot. much easier",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "1.2",
+          "date": "2026-11-16T04:17:35Z",
+          "downloadURL": "https://github.com/34306/ForceDuoApp/releases/download/1.2/ForceDuo-unsigned.ipa",
+          "size": 448051,
+          "localizedDescription": "fix for file scan error",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "1.1",
+          "date": "2026-11-16T01:25:10Z",
+          "downloadURL": "https://github.com/34306/ForceDuoApp/releases/download/1.1/ForceDuo-unsigned.ipa",
+          "size": 446252,
+          "localizedDescription": "fix appgroup for sideloadly/altstore",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "1.0",
+          "date": "2026-11-15T17:19:44Z",
+          "downloadURL": "https://github.com/34306/ForceDuoApp/releases/download/1.0/ForceDuo-unsigned.ipa",
+          "size": 439619,
+          "localizedDescription": "initial release\r\nplease signed it with same group id otherwise the worse_query never work",
+          "minOSVersion": "27.0"
+        }
+      ],
+      "version": "2.1",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://github.com/34306/ForceDuoApp/releases/download/2.1/ForceDuo-2.1-unsigned.ipa",
+      "size": 534724,
+      "minOSVersion": "27.0",
+      "versionDescription": "fix when icloud drive is not exist -> fall back user's on iPhone storage"
+    },
+    {
       "name": "GestaltX",
       "bundleIdentifier": "com.huami.gestultx",
       "developerName": "huami1314",
@@ -1314,6 +1369,53 @@
       "downloadURL": "https://github.com/MartyrsBlog/playbox/releases/download/v1.5.2/PlayBox-1.5.2-12-unsigned.ipa",
       "size": 10815183,
       "versionDescription": "修复已知问题"
+    },
+    {
+      "name": "SDKShift",
+      "bundleIdentifier": "com.example.sdkshift",
+      "developerName": "beinglida",
+      "subtitle": "SDKShift-for-Duo — GitHub Releases",
+      "localizedDescription": "IPA releases collected from https://github.com/beinglida/SDKShift-for-Duo/releases",
+      "versions": [
+        {
+          "version": "1.0.3",
+          "date": "2026-12-23T09:41:54Z",
+          "downloadURL": "https://github.com/beinglida/SDKShift-for-Duo/releases/download/v1.0.3/SDKShift-v1.0.3-unsigned.ipa",
+          "size": 1894914,
+          "localizedDescription": "## SDKShift for Duo 1.0.3\n\n### What's new\n- **No reboot needed.** After a verified write, SDKShift asks `lsd` (the LaunchServices daemon) to reload, then resprings SpringBoard. Tap **About → Respring** and the change is live — no full device restart required.\n- **hotd0g sandbox escape (iOS 15.0 – 27.3.1).** A new sandbox-escape route that does not need an App Group, used as a fallback when `worse_query` fails. Includes a read-only **About → hotd0g diagnostics** probe.\n- **WebKit \"NeoSpring\" respring.** Reliable respring via a WebKit page (ported from ForceDuoApp, GPL-3.0).\n- **Supported versions: iOS 15.0 – 27.3.1.**\n- **README rewritten** to be simpler, with updated supported versions and the no-reboot flow.\n\n### Installation and behavior\n- Version **1.0.3**, build **4**. Download the unsigned IPA below and sign it using your own certificate and a provisioned App Group.\n- Signing only decides whether the app installs and launches; writing the SDK tag relies on the sandbox escape working on your iOS build.\n- Queueing does not write immediately. Review the queue, run preflight, apply, then use **About → Respring**. If the reload reports failure, a full device restart is still recommended.\n- The release IPA excludes developer contact links, signing credentials, and provisioning profiles. Source retains contact links.\n- Release compilation, workspace regression checks, localization validation passed. This release has not yet been verified on a physical device.\n\n---\n\n## 中文更新说明\n\n### 新增功能\n- **无需重启。** 写入校验成功后，SDKShift 会让 `lsd`（LaunchServices 守护进程）重新加载，然后注销 SpringBoard。点 **关于 → Respring** 即可生效，无需完整重启。\n- **hotd0g 沙盒逃逸（iOS 15.0 – 27.3.1）。** 新增一条无需 App Group 的沙盒逃逸路线，作为 `worse_query` 失败时的回退。附带只读的 **关于 → hotd0g 诊断**。\n- **WebKit“NeoSpring”注销。** 通过 WebKit 页面实现可靠的注销（移植自 ForceDuoApp，GPL-3.0）。\n- **支持版本：iOS 15.0 – 27.3.1。**\n- **README 重写**：表述更易懂，更新支持版本与免重启流程。\n\n### 安装与使用\n- 版本 **1.0.3**，构建号 **4**。下载下方未签名 IPA，使用自己的证书重新签名，并配置有授权的 App Group。\n- 签名只决定应用能否安装和启动；写入 SDK 标记依赖沙盒逃逸在你的 iOS 版本上有效。\n- 加入队列不会立即写入。请检查变更、运行预检、应用修改，然后点 **关于 → Respring**。如果重新加载提示失败，仍建议完整重启。\n- 发布 IPA 不含开发者联系入口、签名凭据或描述文件；源码保留联系入口。\n- 已通过 Release 编译、模型回归检查、多语言校验；本次发布尚未进行真机验证。\n",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "1.0.2",
+          "date": "2026-11-17T08:30:27Z",
+          "downloadURL": "https://github.com/beinglida/SDKShift-for-Duo/releases/download/v1.0.2/SDKShift-v1.0.2-unsigned.ipa",
+          "size": 1824139,
+          "localizedDescription": "## SDKShift for Duo 1.0.2\n\n### What's new\n- **Bulk custom SDK targets:** use **Set SDK for all apps** on the Apps page to choose one target for all scanned apps, across Modified SDK and Other apps.\n- Preview how many apps will change, already match, or be downgraded before replacing the pending queue. Search and filters do not limit the batch.\n- Automatically skip apps already at the target; retain existing valid original-version recovery records.\n- Added translations for the bulk controls in all nine supported interface languages, bilingual documentation, and regression checks for batch queueing and recovery.\n\n### Installation and behavior\n- Version **1.0.2**, build **3**. Download the unsigned IPA below and sign it using your own certificate and a provisioned App Group.\n- Queueing does not write immediately. Review the queue, run preflight, apply, then **fully restart your iPhone**. A SpringBoard respring is insufficient for reliably reloading the SDK state.\n- “All apps” means apps returned by the scanner. SDK tags do not add APIs or guarantee display compatibility; writes still depend on the underlying exploit working on your iOS build.\n- The release IPA excludes developer contact links, signing credentials, and provisioning profiles. Source retains contact links. Reproduce this variant with `SWIFT_ACTIVE_COMPILATION_CONDITIONS=ANONYMOUS_RELEASE` and code signing disabled; strip debug symbols from the executable with `xcrun strip -S` before packaging.\n- Release compilation, workspace regression checks, localization validation, and IPA integrity/privacy checks passed. This release has not yet been verified on a physical device.\n\n---\n\n## 中文更新说明\n\n### 新增功能\n- **批量自定义 SDK：** 首页新增「批量设置 SDK」，可以为扫描到的全部应用指定同一个目标版本，覆盖 Modified SDK 和 Other apps 两个分组。\n- 提交前显示待修改、已是目标版本及降级的应用数量。批量操作不受搜索或筛选影响，并替换当前待处理队列。\n- 自动跳过已经匹配目标版本的应用，保留已有的有效原值恢复记录。\n- 为全部九种界面语言补充批量操作文案，更新中英文文档，并加入批量队列与恢复记录的回归验证。\n\n### 安装与使用\n- 版本 **1.0.2**，构建号 **3**。下载下方未签名 IPA，使用自己的证书重新签名，并配置有授权的 App Group。\n- 加入队列不会立即写入。请检查变更、运行预检、应用修改，然后**完整重启 iPhone**；仅注销 SpringBoard 无法可靠地重新加载 SDK 状态。\n- 「全部应用」指扫描器能够列出的应用。修改 SDK 标记不会增加 API，也不保证适配效果；能否写入仍取决于当前系统上漏洞是否有效。\n- 发布 IPA 不含开发者联系入口、签名凭据或描述文件；源码保留联系入口。构建时禁用签名，并指定 `SWIFT_ACTIVE_COMPILATION_CONDITIONS=ANONYMOUS_RELEASE` ，并在打包前对可执行文件运行 `xcrun strip -S` 去除调试符号，可复现此版本。\n- 已通过 Release 编译、模型回归检查、多语言校验、IPA 完整性及隐私检查；本次发布尚未进行真机验证。\n",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-11-16T23:33:27Z",
+          "downloadURL": "https://github.com/beinglida/SDKShift-for-Duo/releases/download/v1.0.1/SDKShift-v1.0.1-unsigned.ipa",
+          "size": 1827501,
+          "localizedDescription": "## SDKShift v1.0.1\r\n\r\n### Fixes\r\n- Fix LaunchServices cache discovery timeout on iOS 27.3 beta: scan inodes downward from a probed high-water mark instead of upward from 16, so recent stores are found before the 20s timeout.\r\n- Clearer errors when the store can't be opened: reports now distinguish scan timeout, cache not found, and cache found but inaccessible — separating a signing issue from a patched-OS / exploit limitation.\r\n\r\n### New\r\n- App Group is resolved from the app's own signature at launch, so the IPA can be re-signed with any certificate and App Group without editing the source.\r\n- Recover an externally overridden SDK tag from a verified backup (new \"Recover from backup\" flow), with safe restore-point bookkeeping.\r\n- Added build script `build-unsigned-ipa.sh` and usage docs; rewritten bilingual READMEs.\r\n\r\n### Notes\r\n- Unsigned IPA — re-sign with your own certificate and enable the App Groups capability when signing.\r\n- A full iPhone restart is required after applying changes; the SDK override depends on the sandbox escape being effective on your iOS build.\r\n\r\n---\r\n\r\n## SDKShift v1.0.1（中文）\r\n\r\n### 修复\r\n- 修复 iOS 27.3 beta 找不到 LaunchServices 缓存 / 扫描超时：改为从探测到的 inode 高水位向下扫描（而非从 16 向上），在 20s 超时前命中较新的 store。\r\n- 打不开 store 时报错更精确：区分「扫描超时 / 找不到缓存 / 找到但无法访问」，便于区分是签名问题还是系统已修补 / 漏洞限制。\r\n\r\n### 新增\r\n- App Group 启动时从自身签名解析，任何人用自己的证书 + App Group 重签即可，无需改源码。\r\n- 新增「从备份恢复」：用修改前备份中核对过的 SDK 版本修复被其他工具改动的标记，恢复记录处理更稳妥。\r\n- 新增构建脚本 build-unsigned-ipa.sh、使用文档；重写中英文 README。\r\n\r\n### 说明\r\n- 未签名 IPA——请用你自己的证书重签，并在签名时启用 App Groups 能力。\r\n- 修改后需完整重启 iPhone；能否生效取决于沙盒逃逸在你的 iOS 构建上是否有效。\r\nNOTES\r\n",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-11-16T05:54:39Z",
+          "downloadURL": "https://github.com/beinglida/SDKShift-for-Duo/releases/download/v1.0.0/SDKShift-unsigned.ipa",
+          "size": 1814855,
+          "localizedDescription": "Unsigned IPA — re-sign with your own enterprise cert; enable App Groups when signing.",
+          "minOSVersion": "27.0"
+        }
+      ],
+      "version": "1.0.3",
+      "versionDate": "2026-12-23",
+      "downloadURL": "https://github.com/beinglida/SDKShift-for-Duo/releases/download/v1.0.3/SDKShift-v1.0.3-unsigned.ipa",
+      "size": 1894914,
+      "minOSVersion": "27.0",
+      "versionDescription": "## SDKShift for Duo 1.0.3\n\n### What's new\n- **No reboot needed.** After a verified write, SDKShift asks `lsd` (the LaunchServices daemon) to reload, then resprings SpringBoard. Tap **About → Respring** and the change is live — no full device restart required.\n- **hotd0g sandbox escape (iOS 15.0 – 27.3.1).** A new sandbox-escape route that does not need an App Group, used as a fallback when `worse_query` fails. Includes a read-only **About → hotd0g diagnostics** probe.\n- **WebKit \"NeoSpring\" respring.** Reliable respring via a WebKit page (ported from ForceDuoApp, GPL-3.0).\n- **Supported versions: iOS 15.0 – 27.3.1.**\n- **README rewritten** to be simpler, with updated supported versions and the no-reboot flow.\n\n### Installation and behavior\n- Version **1.0.3**, build **4**. Download the unsigned IPA below and sign it using your own certificate and a provisioned App Group.\n- Signing only decides whether the app installs and launches; writing the SDK tag relies on the sandbox escape working on your iOS build.\n- Queueing does not write immediately. Review the queue, run preflight, apply, then use **About → Respring**. If the reload reports failure, a full device restart is still recommended.\n- The release IPA excludes developer contact links, signing credentials, and provisioning profiles. Source retains contact links.\n- Release compilation, workspace regression checks, localization validation passed. This release has not yet been verified on a physical device.\n\n---\n\n## 中文更新说明\n\n### 新增功能\n- **无需重启。** 写入校验成功后，SDKShift 会让 `lsd`（LaunchServices 守护进程）重新加载，然后注销 SpringBoard。点 **关于 → Respring** 即可生效，无需完整重启。\n- **hotd0g 沙盒逃逸（iOS 15.0 – 27.3.1）。** 新增一条无需 App Group 的沙盒逃逸路线，作为 `worse_query` 失败时的回退。附带只读的 **关于 → hotd0g 诊断**。\n- **WebKit“NeoSpring”注销。** 通过 WebKit 页面实现可靠的注销（移植自 ForceDuoApp，GPL-3.0）。\n- **支持版本：iOS 15.0 – 27.3.1。**\n- **README 重写**：表述更易懂，更新支持版本与免重启流程。\n\n### 安装与使用\n- 版本 **1.0.3**，构建号 **4**。下载下方未签名 IPA，使用自己的证书重新签名，并配置有授权的 App Group。\n- 签名只决定应用能否安装和启动；写入 SDK 标记依赖沙盒逃逸在你的 iOS 版本上有效。\n- 加入队列不会立即写入。请检查变更、运行预检、应用修改，然后点 **关于 → Respring**。如果重新加载提示失败，仍建议完整重启。\n- 发布 IPA 不含开发者联系入口、签名凭据或描述文件；源码保留联系入口。\n- 已通过 Release 编译、模型回归检查、多语言校验；本次发布尚未进行真机验证。\n"
     }
   ],
   "news": []
