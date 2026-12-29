@@ -305,6 +305,22 @@
       "localizedDescription": "iOS 系统自定义工具，包含 Wallet 卡面、状态栏覆盖、应用图标、系统偏好与通话录音提示音设置。支持 iOS 16.0 及以上。IPA 来自官方 GitHub Releases。",
       "versions": [
         {
+          "version": "0.4.2",
+          "date": "2026-12-29T09:46:02Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.2/Facet_0.4.2.ipa",
+          "size": 4098356,
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.2/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- **Status bar clock seconds**: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.\n- **Import a font by path**: in System Font, import a `.ttf` / `.ttc` / `.otf` directly from a file path, in addition to the file picker.\n- **Sort apps by icon color**: a new Home Organizer option that arranges apps into a color order.\n\n### Fixed\n\n- Fixed initialization and \"Apply\" failures/crashes on more device models.\n- Fixed importing fonts from files other apps provide.\n- Removed an incorrect signing/Bundle ID warning that could appear even when everything was working.\n- Various stability fixes.\n\n",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.4.1",
+          "date": "2026-12-29T08:39:36Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.1/Facet_0.4.1.ipa",
+          "size": 3954234,
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.1/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed known issues.\n\n",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.4.0",
           "date": "2026-12-29T05:34:22Z",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.0/Facet_0.4.0.ipa",
@@ -449,12 +465,12 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.4.0",
+      "version": "0.4.2",
       "versionDate": "2026-12-29",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.0/Facet_0.4.0.ipa",
-      "size": 3953348,
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.2/Facet_0.4.2.ipa",
+      "size": 4098356,
       "minOSVersion": "16.0",
-      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.0/CHANGELOG_ZH-CN.md)\n\n## [0.4.0] - 2026-12-29\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- **Real App Icon** (Tools → Real App Icon): replace an app's actual Home Screen icon, with separate **light and dark** icons — set a dark icon even for apps that don't ship one. Automatic backup and one-tap restore. Apps that use the new iOS 26 layered icon are detected and flagged as possibly unsupported.\n- **WeType (微信输入法) Skin** (Tools → WeType Input Method Skin): recolor the keyboard and replace its key and toolbar icons, import `.zip` skin packs, separate light/dark configs, automatic backup and one-tap restore.\n- **System Font replacement**: replace the system font (iOS 27 compatible).\n- **SpringBoard tweaks**: status-bar time format, hide icon labels, Dock columns, Home Screen grid, grid App Switcher, upside-down mode and UIKit debug overlays, plus SpringBoard preferences / hidden settings.\n",
+      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.2/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- **Status bar clock seconds**: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.\n- **Import a font by path**: in System Font, import a `.ttf` / `.ttc` / `.otf` directly from a file path, in addition to the file picker.\n- **Sort apps by icon color**: a new Home Organizer option that arranges apps into a color order.\n\n### Fixed\n\n- Fixed initialization and \"Apply\" failures/crashes on more device models.\n- Fixed importing fonts from files other apps provide.\n- Removed an incorrect signing/Bundle ID warning that could appear even when everything was working.\n- Various stability fixes.\n\n",
       "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
     },
     {
