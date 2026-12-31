@@ -1,308 +1,187 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "releases": {
     "xmz28/CarWithin": {
-      "id": 503316985,
-      "tag_name": "v1.4.1",
-      "published_at": "2026-12-30T02:20:15Z",
-      "assets": [
-        {
-          "id": 968857281,
-          "name": "CarWithin-1.4.1-source.tar.gz",
-          "size": 6369021,
-          "updated_at": "2026-12-30T02:20:13Z",
-          "url": "https://github.com/xmz28/CarWithin/releases/download/v1.4.1/CarWithin-1.4.1-source.tar.gz"
-        },
-        {
-          "id": 968857269,
-          "name": "CarWithin-1.4.1-unsigned.ipa",
-          "size": 7568490,
-          "updated_at": "2026-12-30T02:20:14Z",
-          "url": "https://github.com/xmz28/CarWithin/releases/download/v1.4.1/CarWithin-1.4.1-unsigned.ipa"
-        },
-        {
-          "id": 968857285,
-          "name": "SHA256SUMS",
-          "size": 273,
-          "updated_at": "2026-12-30T02:19:58Z",
-          "url": "https://github.com/xmz28/CarWithin/releases/download/v1.4.1/SHA256SUMS"
-        },
-        {
-          "id": 968857312,
-          "name": "ios-update.json",
-          "size": 2235,
-          "updated_at": "2026-12-30T02:19:58Z",
-          "url": "https://github.com/xmz28/CarWithin/releases/download/v1.4.1/ios-update.json"
-        }
-      ],
-      "fingerprint": "631281c843ff62146b575d89fc219f7fdbb7c37b6fc5012eb74906730dac5436"
+      "503316985": "631281c843ff62146b575d89fc219f7fdbb7c37b6fc5012eb74906730dac5436",
+      "501695558": "238c12daff64a173b7eba69cc2f802be38bb841811d2f57b82b00dc83f454b4f",
+      "500863420": "7b66afd734050af603f67249ed651c2a804b6d681c43be79d41f773f09ed3205",
+      "499217994": "8be7ed3b5d0734658ccffeb2bc8a4ea5ca39548d4b84a56691c28705690ceca6",
+      "498281484": "08fe7448f4ef0f9b7ecb27c0b3480bf05a3c4b7b4a2c9d0dc993cbe5c639cbf6",
+      "497110467": "9a3a3e9baee9633c0698e0c3a04482933190f8c315cd6968e023078ebc048a41",
+      "490626263": "b2e73402b04b2a0b9d468854363280c93274684b96663ee324f44d1c535af1de",
+      "490000616": "a991dcbaf3649f012a3eb649e5cdaa7bbb951a4513f810eb92d99f56aec0c4ab",
+      "487672689": "30a24dfb15000238d37d174042f54e4b5eca954d948c32ce4c5cc5da623941dc",
+      "484572157": "e75894cd329a704b0d471230c0bdb933cc0264708976ed262f63fb0c1c0968e1",
+      "482799673": "48618428f7be5ae44197c452de9dfcb1d3b3d31805d109824fce14d136ce523e",
+      "481030901": "293fe4aedc4610336e75134f58515854d2d2659458a02f5667089271c9092ab7",
+      "480960812": "1c71bcabd649596601981586c96f1806a17e71caf03f80f889da645df0e20b72",
+      "480283199": "167b1f43c3fccffa9719b495d755298f09518eed31a68d4c4834f3f6c2c1dc46",
+      "479197084": "0031752e2e1511bb7f011bc0470d50d95c922b29fe52919eb80597c089d68b3b",
+      "478323434": "07686415aa5541ec1c30f61bb80a48952137e017b8ecd682565f68ba81744206",
+      "476772310": "d5fc2b841b9e8a6e3861b7fe45a4a7b9bed20181077ab755d4909f6d0b7ed549",
+      "474840917": "95c4ce6c683bcde25970c96b9cddf409522945e1c7f5998dba1e6c1cd1234392",
+      "473196357": "c4608455d488927fa086f82bccb40a7047b47b101f277447d7ca962a91d572d4",
+      "473779402": "c10e3ea9ec7ce062ebaee18cec6b9a5d704f4f3262af96259c7db301d607ddfe",
+      "473199229": "20c721c3b15a7e7615858aa581834c56bfa8ac9a423db1c4e0256a67e179af2a",
+      "472035025": "9ec69839b53c593839cd8a59b8eb281e4bb4b15a713539ca592936eea2b5ba1b",
+      "468876458": "24d9ab7be2120ff13e78cc88e4685639c0731cad37a754c926bcb328e3a2d49e",
+      "469028752": "d8288aa2824b117dfa04a585f270cf65970456a3398a456789861ebfd2f0f93d",
+      "467422973": "f8ce3d03c53eaf9d406e49e50ad6e018081ceebed45d91514f7cc0a660410322",
+      "467669265": "3195fb538d7843eb91326938b7d37cd24a7b9c75c57ab9bca2b18da649cda5d5",
+      "466026785": "af5a9f9af8e9867b4dd6ee3ed26ec425312553bcfd845e5618667e452fa6ad5c",
+      "464515317": "21f24a3191c603fd616fda3794d09fde4f973ceb7169e4a5bc58a87f5e89189c",
+      "464578464": "a4f2a11a19c75e12d572b07dbb1bc2cf8f5eadef56ab877ec8397835ab210d11",
+      "460395233": "141b8d4f6785fcd8116f2f58329cc3f56bebfcb9988bd046fc95e13771316668",
+      "460421671": "b4bba3b32d5fd124d776035f070ab7f02ea4a05503f4a83e663db70986fe1253",
+      "457802255": "d2147f19112b0fd0599444868c583d270b243596f187fe7f35dc0fc530959294",
+      "455425893": "998759c50ab53d67f48e4e700643eba0bf464b0d69c4caee17550585299864a5",
+      "454317628": "9d714565ba10a71d2690b14733021640a80f31da98fa551acf23b6f5d34d693a",
+      "452766258": "8ea415cc9fec018b5ff706d835c1ab134785df2d50a7c584829a367152597ae5",
+      "451125836": "128810b48f8168d39cbb70a627f6a3dbe4e48faee0feceed0edd0015f5690579",
+      "448331803": "29485c03642fa5c8ed0bd86f7e0b9e90715d479c642000d10955bea6bb43f4a6",
+      "445184648": "a64a7bfe910c1fd28edfffc287c17c82247318964db1265642fb9f8f0905293a"
     },
     "huami1314/GestaltX": {
-      "id": 493254966,
-      "tag_name": "v1.2.4",
-      "published_at": "2026-12-22T17:32:00Z",
-      "assets": [
-        {
-          "id": 922966505,
-          "name": "CHANGELOG.md",
-          "size": 13339,
-          "updated_at": "2026-12-22T17:31:59Z",
-          "url": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/CHANGELOG.md"
-        },
-        {
-          "id": 922966506,
-          "name": "CHANGELOG_ZH-CN.md",
-          "size": 12824,
-          "updated_at": "2026-12-22T17:31:59Z",
-          "url": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/CHANGELOG_ZH-CN.md"
-        },
-        {
-          "id": 922966503,
-          "name": "GestaltX_1.2.4.ipa",
-          "size": 7142403,
-          "updated_at": "2026-12-22T17:32:00Z",
-          "url": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa"
-        }
-      ],
-      "fingerprint": "3f149f4490bd36d3346110f65492b5f9dd1dc524d3a83f4616c2c7878be2087b"
+      "493254966": "3f149f4490bd36d3346110f65492b5f9dd1dc524d3a83f4616c2c7878be2087b",
+      "493157776": "2c2a8da9d0b99a86eda2b2c5a3f5bdba98107ca6526ef4d24f47a8c72b7576d6",
+      "493106025": "b8bd9b33163ec0e44681c76b069c9ff78af9d7d5ca651bee1b4852416dad8fa4",
+      "444479280": "2e3bfaa94ace50a90cbc2268f0a8abd87cdc492107e684b37bd8556a524bf56f",
+      "443272202": "47e7dfc1e33b95fbb95b9a81885837d638d7652a2ac3ce8cebc8b1e94ae9684b",
+      "443110686": "7f5b1aeb96444030942d395b41073d73ecf04df9ab1d1e649388ba079d1d09a2",
+      "441213786": "b68fec53f3a9af57c6f9e3c87557df66cdcfaf1090ce7a800b37aeb0d3a74fce",
+      "440057090": "0f5e38c51f931a5dda8844ae24ea991c77847cb6d4bdfdd8b6a378c2db21eb87",
+      "439366870": "1c5890c9e7795323881b956da51998b79907394c2ff0ef736a647ee23fbaf633",
+      "438973401": "a6c648addae9154db8d5ea3f0082621fc4627bacf1d704d9675adc21a7173273",
+      "438772297": "0667da7308134da3818019c92a737541916c65106dc6cf2f75eba4125ca2260e"
     },
     "zxsos/HGhubX": {
-      "id": 503867643,
-      "tag_name": "v3.10.4",
-      "published_at": "2026-12-30T12:02:29Z",
-      "assets": [
-        {
-          "id": 971436940,
-          "name": "HGhubX_3.10.4_amd64.deb",
-          "size": 20292838,
-          "updated_at": "2026-12-30T12:02:28Z",
-          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_amd64.deb"
-        },
-        {
-          "id": 971436941,
-          "name": "HGhubX_3.10.4_arm.apk",
-          "size": 7834290,
-          "updated_at": "2026-12-30T12:02:14Z",
-          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_arm.apk"
-        },
-        {
-          "id": 971436943,
-          "name": "HGhubX_3.10.4_arm64.apk",
-          "size": 8981168,
-          "updated_at": "2026-12-30T12:02:14Z",
-          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_arm64.apk"
-        },
-        {
-          "id": 971436936,
-          "name": "HGhubX_3.10.4_arm64.app.tar.gz",
-          "size": 18492526,
-          "updated_at": "2026-12-30T12:02:16Z",
-          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_arm64.app.tar.gz"
-        },
-        {
-          "id": 971436947,
-          "name": "HGhubX_3.10.4_arm64.dmg",
-          "size": 19756972,
-          "updated_at": "2026-12-30T12:02:15Z",
-          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_arm64.dmg"
-        },
-        {
-          "id": 971436946,
-          "name": "HGhubX_3.10.4_ios.ipa",
-          "size": 21911095,
-          "updated_at": "2026-12-30T12:02:16Z",
-          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_ios.ipa"
-        },
-        {
-          "id": 971436937,
-          "name": "HGhubX_3.10.4_ohos_arm64_unsigned.hap",
-          "size": 8767149,
-          "updated_at": "2026-12-30T12:02:28Z",
-          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_ohos_arm64_unsigned.hap"
-        },
-        {
-          "id": 971436942,
-          "name": "HGhubX_3.10.4_x64-setup.exe",
-          "size": 17733269,
-          "updated_at": "2026-12-30T12:02:15Z",
-          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_x64-setup.exe"
-        },
-        {
-          "id": 971436939,
-          "name": "HGhubX_3.10.4_x64_portable.zip",
-          "size": 22751409,
-          "updated_at": "2026-12-30T12:02:15Z",
-          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_x64_portable.zip"
-        },
-        {
-          "id": 971436938,
-          "name": "HGhubX_3.10.4_x86_64.apk",
-          "size": 9165485,
-          "updated_at": "2026-12-30T12:02:14Z",
-          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_x86_64.apk"
-        },
-        {
-          "id": 971436933,
-          "name": "HGhubX_3.10.4_x86_64.app.tar.gz",
-          "size": 20697317,
-          "updated_at": "2026-12-30T12:02:25Z",
-          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_x86_64.app.tar.gz"
-        },
-        {
-          "id": 971436934,
-          "name": "HGhubX_3.10.4_x86_64.dmg",
-          "size": 21939591,
-          "updated_at": "2026-12-30T12:02:15Z",
-          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_x86_64.dmg"
-        },
-        {
-          "id": 971436948,
-          "name": "HGhubX_3.10.4_x86_64.rpm",
-          "size": 20294624,
-          "updated_at": "2026-12-30T12:02:15Z",
-          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_x86_64.rpm"
-        },
-        {
-          "id": 971436932,
-          "name": "SHA256SUMS.txt",
-          "size": 1287,
-          "updated_at": "2026-12-30T12:02:13Z",
-          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/SHA256SUMS.txt"
-        },
-        {
-          "id": 971436931,
-          "name": "latest.json",
-          "size": 3022,
-          "updated_at": "2026-12-30T12:02:13Z",
-          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/latest.json"
-        }
-      ],
-      "fingerprint": "7e1e28818a6e37dc0c163715796fc4062b33174b14b6af4434d7737a4061e6c0"
+      "503867643": "7e1e28818a6e37dc0c163715796fc4062b33174b14b6af4434d7737a4061e6c0",
+      "503431668": "d51eddf9bba50ee2bf3933160933d122f47c85744f741f5d10a084e027a36bed",
+      "503334434": "5187f0c513974a49b6205ddf69c1a1d4a2572a69cef1d5f0d851d326e901220f",
+      "503785496": "27c647c3f4ded9fc50ed4d8941c80abff48be857136b1472871180c0cb24f304",
+      "503244767": "7a708ef696bd1109fdd62dbfc148a4fd145ee521ca6726e3c37028d91c717105",
+      "502756576": "29080f7a9aa1e053e9b1ab0cf51dc2e0b5b75a928fdacd0b1462fe7921c7df3c",
+      "498614170": "ef4a9ac7b08aed4403cb72368f2930b1bc49377a317ee10db782c7d7688fd745",
+      "498609298": "68e8066ee3f8600a26637714b965ead3aa60004b22644bf43121e057b95a51b9",
+      "493832791": "1b0ebe64a86f89393b6f8bc66b756643b4cb2530796854533ab8c9765dd83249",
+      "493332812": "d1a6b195be2f7a9962edc210c97fed7a96aab0f0a8d66c065a52efa6a74a8a6d",
+      "491218274": "45ec34d5a10e30f087b8abb96e7c23cb8ca008bf8db68d338a01f6f85e8d2acb",
+      "491097619": "03d7b649b62e94ccf67d431e85b103a029477f97ceed2849e0359bcd19126297",
+      "491208361": "19ba73ec85a5e439a7869a8460b7a3a18fe4147e1c5aa478be6b6747adc0a4b7",
+      "491170389": "8e8cfca1fe8795de1e927500d2491c6855464af73c75a3d5992fb843f1be975a",
+      "491078867": "a26990b13deb098553bfd556fce5ad449f1c8ad9858ff2a555fc6f5db78cc1cb",
+      "478549222": "ad596501eafe2d3209b49338d460452598b17fd4351ce19950a6da4bdff8e406",
+      "477924825": "421932332c3c58cc831ef4db75bfe658ed15f8d2d47bc73c1ebc426e5ad770e9",
+      "478516275": "707e1e766e377bb7c16d026204bf446eabe2ef58b142f1c6c4a95bacb6b0567e",
+      "476885958": "0480e27d774e7a035803948f85fb76fba4346f068c0a820e8c8e2c5ed2e1ec3f",
+      "476522684": "c4f4eee0cfc7f8344c7c2f3186fc8e8d0bbfc7699226250867ca202a37f69fc7",
+      "476857757": "b4653e47fd10881148015fdcec44614d80416f9095cf6c8b93d5d5e65aab818b",
+      "476520459": "d56b85ef53be2fc3364bde9fa2dbb7af809c7c784a152b6d2ca91a41699d147c",
+      "475559222": "e425640540ea1aed703b38f2a270794e0f78432b8eb3b6e6b99fc6d4f8321928",
+      "475298229": "b5b3406eeca977dcfcd795f463c01d598d20b95553c157f3f38c6ab0c74b5e88",
+      "475478813": "d68a44d506e5e5c7a0dbfa4d741b889a6353adbb6391d0932e091dbbefd2d4bb",
+      "475251613": "126786ac0fb783c3126daa6169ec11bf9740577395443ecd1bbed5def5dd26b8",
+      "474194458": "a2cfa1d23a41e8ba013383ecd87582e2c0bcf26c1f15e5b4f16f3af8d19bbe82",
+      "473561298": "8b8b1256523c1b989ae5229d0e3937b6969942d8022ed17782186fcef0fa91f7",
+      "473217440": "fe5c34248c6b7f4f7fb5beb51fc177d754319cef25c2fd32fa28300764e57c3a",
+      "474155833": "58c09cf2411b55544e838079b78b22a48c3a72a2b3635f6bf34b4debb93133b8",
+      "473549187": "6c96ef68e10cdc5e8d1d23a4e539c1634f8dd2c0ade7b407d412309c8b96c330",
+      "473215217": "9b6a221f597b2ad0cc76bfc1c790601c825471bb0c6551d1eba3a4dba8593abe",
+      "473972745": "bbc7e5f9e617b5060cb7d372a3b7f4e7f9de8f3af7eacf54218e542cfcc7d141",
+      "472801951": "afaee8a1578faf2e01c0812a118f30d608d1864be02096f92f33542be86b0386",
+      "472298761": "1f4229fa972196ef9ab09b41a83076b7fc9df27202e36ac9a3e57bf862f1e0f2",
+      "471923028": "a1b979dcc38bf377dbcac290a540e1d707f62744ae28539f0d3781a4ac18fb3a",
+      "471888590": "9e37ec6bb0afa512cce462effb49e360616876e4d0af598b51453100670f4d3b",
+      "471736421": "39251b0d6e4878043915b6c953484278e1138475c9318b4eeb31385b7350f941",
+      "472799560": "71fea062b1fa2e4458163a3d3eff544ba1c899751007abee3158daf59184e1aa",
+      "472295574": "93cdecd8105d834f0caf660f113c29faa2ad3835075168e3c18bc6b4b4d7e147",
+      "471886969": "103993b188554a8a9d45d59cd70daeecceda2cf11e70da76633da6d0c961fadc",
+      "471736030": "a49134f2c948be98a4984783ceebc753b3fb9d54146abb905819b00c14ff110b",
+      "471393853": "eca6a32fe538f55ee242fa6978ce67140917a9130cddaddbab1e75ad8194e01a",
+      "471258015": "f7a719cd773e44f3a7a8d87caae068adc8961440dd5e05c797c67a2a0410f366",
+      "471017222": "30667555e140bd0e6e714f0eba1ccc21fd94532a4667e469695d2541ad015ebc",
+      "470967823": "38864c8c78e8acc370a2a0da03695d88587c15e8080c13e283afb17645e0bd9a",
+      "471017589": "53dc5ab12e6b9bbf68b59143372db8084c00d84f50e355fb9c769638c81e905b",
+      "470858464": "e02c37cd837a72166ea93a55ba2a885221e7aa0549c8a03c8219d3bfcb84a8cd",
+      "470167601": "e09804ab3707711465724083176d399138704f1e21702e66795111e0ac5c7455",
+      "469821494": "40183a8fdaf53d47f7368ae09d7da92a41204c0464f2bba74a7445e9a1869df8",
+      "469531843": "ad6a29abe5aa69120eb24331f7e6813b56ccb9a49e75b0ef43f3161a4e668dbf",
+      "465749548": "7430196f908e3345b37f37ad7b776f361f44e675e8ab8bb2130b42ff8ff4c809",
+      "465125688": "719b9f3f8964c40254541191d0133c9e2d134d9d9f4e7cb3d0c3abc78646628f",
+      "464254240": "77bc6d6a2bb38811686173476c7b1331d2f6a30a40fa04dda8fb2decaaa9322f",
+      "463999552": "10930f6634441a1107c8f7bcc1d8697035225957b5a838af13bfd2d6101e7161",
+      "462458164": "d378213a01c1f63eb87b6bd0038a0c6ace31d7b787e533fcf17ceaa4a5cf7e7f",
+      "462455937": "dbff59b8454d91988a90596e1cecb528553b1cfcca676b9231e76b7f84e5ef98",
+      "461606068": "5dcd0e7b73e680ed7cccf0c276df429e0a3cfec2f3c7ebea339d0df234f98a92",
+      "461605921": "565c6b7ff16c993e87c72b71f44c0ef2a8ccf90d4b55d2530bfead0feaa257e0",
+      "460969150": "847079835f30bd833d3e1fad3bf4f3a615be9193ac2a2e2a7e973a8e9962093c",
+      "460691067": "e1f6f872265e0911dc786b1f03f5d61f4d154e1ea8a910ea64182fffe9da18dd",
+      "460827883": "3f9c0422de1603873749ba7658fca41d5e41cdca73759a0f85347e7172dfcc0c",
+      "460690969": "f01c623f83b76f77d22b7fd49cdbecc0f156f1e06c8a23142f8c047be01e02a0",
+      "460604947": "604281003abb619d8ea7ee3eba9ea7e676a64027855a8b9b387afc4f481bf856",
+      "459509248": "c0b6b5f444b27178ccbeb207048f54beb927838fcf73ed934a716fe22916b8b8",
+      "459510412": "65353ff772312f743c95af1752985e83206645eba3fea44a1dd72fbf96e66518"
     },
     "copymuse/iReloc": {
-      "id": 476628037,
-      "tag_name": "1.1.0",
-      "published_at": "2026-12-10T12:20:10Z",
-      "assets": [
-        {
-          "id": 860295091,
-          "name": "iReloc-v1.1.0.ipa",
-          "size": 6845016,
-          "updated_at": "2026-12-10T12:30:22Z",
-          "url": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa"
-        }
-      ],
-      "fingerprint": "6a16c395a461e695ba4572395849bda2568c809d3030d2d1532bf69c314b0cee"
+      "476628037": "6a16c395a461e695ba4572395849bda2568c809d3030d2d1532bf69c314b0cee"
     },
     "huami1314/Facet": {
-      "id": 504460441,
-      "tag_name": "v0.4.8",
-      "published_at": "2026-12-30T20:09:16Z",
-      "assets": [
-        {
-          "id": 973836859,
-          "name": "CHANGELOG.md",
-          "size": 19990,
-          "updated_at": "2026-12-30T20:12:00Z",
-          "url": "https://github.com/huami1314/Facet/releases/download/v0.4.8/CHANGELOG.md"
-        },
-        {
-          "id": 973836860,
-          "name": "CHANGELOG_ZH-CN.md",
-          "size": 19306,
-          "updated_at": "2026-12-30T20:12:00Z",
-          "url": "https://github.com/huami1314/Facet/releases/download/v0.4.8/CHANGELOG_ZH-CN.md"
-        },
-        {
-          "id": 973824109,
-          "name": "Facet_0.4.8.ipa",
-          "size": 4244344,
-          "updated_at": "2026-12-30T20:09:15Z",
-          "url": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa"
-        },
-        {
-          "id": 973824107,
-          "name": "Facet_0.4.8.tipa",
-          "size": 4244344,
-          "updated_at": "2026-12-30T20:09:15Z",
-          "url": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.tipa"
-        }
-      ],
-      "fingerprint": "d4857589afec88c75767caa3fe7ab50403c6add89d060f7369d3789782e80846"
+      "504460441": "d4857589afec88c75767caa3fe7ab50403c6add89d060f7369d3789782e80846",
+      "504153015": "d94e084c85f7acffac18f06f91f2c45f8b9e5c1fae151ea62fec4606de6c5ac3",
+      "502793278": "b4b1a00f38a568ac8607c119f4a260e359cc9eadc746ce54a3082618687d64c8",
+      "502439818": "a47965a538289b140e799a8c7656776d74248b1f7f97cc36c4861acd386eee48",
+      "502194218": "c744443a8f50aca2a4bc1abc251d07c13b01a7a8087a25d50ca352acba81a1a9",
+      "502168475": "a3be763c58184d257ec944b38e6aa9f713e76e5b4cabc34e434375903db8963e",
+      "502093617": "1dc49ec29dbcca086fdaac443ad76a9f3a1c992ab41435ac59f956ca1f34f32d",
+      "501917535": "7f02579662624b3ee99f4bcca6a4e4e881f803b00d77caf18924262b6c2c87db",
+      "490232742": "ffa2e9d9aff431be57e0e673342e0330970e11cfcbd8ae79fb39d55bfcabfe72",
+      "484489342": "0f0377436354d067aeb130475e5d874297876bb29de92a3fbe10e812d17c23bc",
+      "484469918": "f61689f58124981d514bcfe411230243ab6b000aa0c98381b80fb216dcdee97f",
+      "481632066": "f5eb2cdd1aa7974a4575c23fe435feb3fdeba60363bd07df84f913ed1c1aa922",
+      "481439614": "6865c45bbb566c51caff27e2f7c21fc810e1dcb9b504024753e9129626377895",
+      "481140795": "db41c757c4b1c02c11be8ab24a282478393dfde9f9c6d1fd8f798239c4983b4e",
+      "481130071": "014360a0790f1deebd0f71a78cf0a379b4fd650d30aca59ad84f3e8cd560ca96",
+      "480480440": "39f9361a607a4da7a4239a7f8ead27caf0a1be7148389ad8b8aef981bf307fa7",
+      "480294651": "0d5ca8ee6623aadd0489a4b14aae31df312abb27911b8d16b0f50e65d6b4b2ec",
+      "479739877": "1e0294b0af592b15ec4e22a71c85aae23a293767228583ba3997ca6924eec9e4",
+      "479532112": "9c98e8d3fce2438dc3383b0c22b81a5aeab2c4b583a5a7fcb535674208aae4de",
+      "479497128": "93406de2ab4b80c94eeb8d91c4d3cc853d76159ef7eb636a2c1380755b3657cd",
+      "479476717": "fb321cda3e85c83102da4f7ea5536da755c342a3e5a7b3031f6d98094fd4b4b5",
+      "479460974": "7d7e69d49483b2129ebfe5976596972b4b0dafff0368c731e81caa42107fdbc8",
+      "479456223": "9d4e6dba72a2adde7fecdbfed2f3f742338e8a4788246a6ca5bb7fdecc5eb56b",
+      "479451105": "748cb904ca959b789b08166d2070097dd9e98b58adf993e8a03f1bf238424463",
+      "479420728": "2c75254b77d5e6b350ad8f11ae1d318f71660e32390c2d57a7ecfb3c792f5858"
     },
     "huami1314/Awe": {
-      "id": 500944044,
-      "tag_name": "v1.1.2",
-      "published_at": "2026-12-28T13:51:04Z",
-      "assets": [
-        {
-          "id": 958764469,
-          "name": "Awe.ipa",
-          "size": 8297361,
-          "updated_at": "2026-12-28T13:51:04Z",
-          "url": "https://github.com/huami1314/Awe/releases/download/v1.1.2/Awe.ipa"
-        }
-      ],
-      "fingerprint": "1b6fa4b73ea8db26c7955727c1f2c9ebdf6fd21e6bb075392ac2a7ff36e6e8e3"
+      "500944044": "1b6fa4b73ea8db26c7955727c1f2c9ebdf6fd21e6bb075392ac2a7ff36e6e8e3",
+      "500487888": "1a242942bab5f1511c80aa6152dd590f3dce1deb0f8b22330ec9e0aa9048a48f",
+      "499976931": "f0bce54449bc884e8d780c8bfab7463978443b98f73cb2502595b4f15c2b89aa",
+      "499862103": "fa467a331174974d53e889f1eef11cd881ee3b6dc1cb893ea876f244b514e39b"
     },
     "34306/ForceDuoApp": {
-      "id": 480662771,
-      "tag_name": "2.1",
-      "published_at": "2026-12-13T17:56:08Z",
-      "assets": [
-        {
-          "id": 875719668,
-          "name": "ForceDuo-2.1-unsigned.ipa",
-          "size": 534724,
-          "updated_at": "2026-12-13T17:56:06Z",
-          "url": "https://github.com/34306/ForceDuoApp/releases/download/2.1/ForceDuo-2.1-unsigned.ipa"
-        }
-      ],
-      "fingerprint": "8da156faec0696c2c2951054cff2a9b8a253629b4a77eab93a76ee116c6f3d4d"
+      "480662771": "8da156faec0696c2c2951054cff2a9b8a253629b4a77eab93a76ee116c6f3d4d",
+      "480592150": "e9e69af8d32aaab27177eb31db4ad3535c264210a72201aff1b18ef9b1b5de65",
+      "446600881": "6990f139fd8f6566b83760dd8f8e545ffee6dd003aa6405c4fc23a05d5b70039",
+      "446507577": "401ad59e85a8830eeaf785655d3522347f4605314edc501e96629ffd5681fa64",
+      "446227178": "6cad11244f50525e20b7b756bc76eb0ffae47ffc2d3449b68c6ed2518b0fed0b"
     },
     "beinglida/SDKShift-for-Duo": {
-      "id": 494336250,
-      "tag_name": "v1.0.3",
-      "published_at": "2026-12-23T09:41:54Z",
-      "assets": [
-        {
-          "id": 927105070,
-          "name": "SDKShift-v1.0.3-unsigned.ipa",
-          "size": 1894914,
-          "updated_at": "2026-12-23T09:41:53Z",
-          "url": "https://github.com/beinglida/SDKShift-for-Duo/releases/download/v1.0.3/SDKShift-v1.0.3-unsigned.ipa"
-        },
-        {
-          "id": 927105065,
-          "name": "SHA256SUMS-v1.0.3.txt",
-          "size": 95,
-          "updated_at": "2026-12-23T09:41:53Z",
-          "url": "https://github.com/beinglida/SDKShift-for-Duo/releases/download/v1.0.3/SHA256SUMS-v1.0.3.txt"
-        }
-      ],
-      "fingerprint": "677292ffe0059a2728503aa1ed8056f38b3d5d9e70f599cfc819ff79ba715ffe"
+      "494336250": "677292ffe0059a2728503aa1ed8056f38b3d5d9e70f599cfc819ff79ba715ffe",
+      "448341743": "62e52e8ab00f6788aff459aaf8898281292980088ce7a1f10873ef29981a6566",
+      "447750975": "05b3a81f5ca36f48b80761b0e150990ccfa0b8f897be387afe8d63f4233613f5",
+      "446657071": "05f80603e5a27b073c745fc4c253e7bf8504dde0547036bf5e83604212348dfd"
     },
     "huami1314/WCLab": {
-      "id": 484488437,
-      "tag_name": "v2.0.5",
-      "published_at": "2026-12-16T08:43:18Z",
-      "assets": [
-        {
-          "id": 889514863,
-          "name": "WCLab_2.0.5.ipa",
-          "size": 1152643,
-          "updated_at": "2026-12-16T08:43:19Z",
-          "url": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa"
-        },
-        {
-          "id": 889514862,
-          "name": "WCLab_2.0.5.tipa",
-          "size": 1197448,
-          "updated_at": "2026-12-16T08:43:19Z",
-          "url": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.tipa"
-        }
-      ],
-      "fingerprint": "bf109e25800e3ea62edc3292059439acbe5cc527731327f128ed60d1dd02a144"
+      "484488437": "bf109e25800e3ea62edc3292059439acbe5cc527731327f128ed60d1dd02a144",
+      "484477987": "e0becc00f1797faa8d662fb7ff14af1b6c1f9d72d33060aff4e14baef2702ca0",
+      "479318066": "d8d482dced5bb9e15c043685c8ca27fa1ca09f09c7411d9d2b1e3e946e87c9cf",
+      "479308121": "8c8c94319965e0203f6c769754730e48eb9e7382b2d006f04917c0649c6d8d67",
+      "479282960": "c38e0ad5a777be455fd185dbacbfc4f7e4693967eab84396b21a22358a8917e8",
+      "479264593": "5085be5dd6b835e31b9201b4894c167945b4e3f551becc0426a3cef6704c20f4",
+      "472237017": "16e98b426463c58c483c92d8ed2a25d8477988ea9813e7811c778ff602e67ad3",
+      "471346555": "37e2698a031eeab3edf661de0e38ac4129acabbc03736bef7b2eb84463e77a73",
+      "471075545": "940a97851a0bc78eddf936dd0655bea1ad9cf1a9047626ded20e1a1f9dfef064",
+      "471040752": "fca172b64fa1d2f1a47969a876d8d84cd0198cd2aebc99708d91f5b554b658fd"
     }
   }
 }
