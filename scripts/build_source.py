@@ -4,7 +4,8 @@
 
 The scheduled workflow refreshes native source feeds and GitHub IPA releases.
 """
-import json, re, tempfile, urllib.request, zipfile, plistlib, os
+import json, re, tempfile, urllib.request, zipfile, plistlib, os, time
+from urllib.error import HTTPError, URLError
 from pathlib import Path
 from datetime import datetime, timezone
 
@@ -34,7 +35,17 @@ def get(url):
  if GITHUB_TOKEN and url.startswith("https://api.github.com/"):
   headers["Authorization"]="Bearer "+GITHUB_TOKEN
  req=urllib.request.Request(url,headers=headers)
- with urllib.request.urlopen(req,timeout=60) as r: return r.read()
+ last_error=None
+ for attempt in range(3):
+  try:
+   with urllib.request.urlopen(req,timeout=60) as r: return r.read()
+  except HTTPError as e:
+   last_error=e
+   if e.code not in (408,429,500,502,503,504): raise
+  except (URLError, TimeoutError) as e:
+   last_error=e
+  if attempt < 2: time.sleep(2 ** attempt)
+ raise RuntimeError(f"Request failed after 3 attempts: {url}: {last_error}")
 def get_json(url): return json.loads(get(url).decode("utf-8-sig"))
 def vk(v):
  nums=re.findall(r"\d+",str(v or "").lstrip("vV"))
@@ -60,7 +71,7 @@ def merge(store, app):
   elif not old.get(k) and v: old[k]=v
 
 def main():
- apps={}; notes=[]
+ apps={}; notes=[]; successful_sources=0
  # Preserve last known-good records when an upstream release API is temporarily unavailable.
  if OUT.exists():
   try:
@@ -71,14 +82,22 @@ def main():
    notes.append({"name":"previous-source","status":"warning","message":str(e)})
  for url in RAW_SOURCES:
   try:
-   data=get_json(url); notes.append({"name":data.get("name",url),"url":url,"status":"ok"})
-   for app in data.get("apps",[]): merge(apps,dict(app))
+   data=get_json(url)
+   if not isinstance(data,dict) or not isinstance(data.get("apps"),list): raise RuntimeError("Invalid source schema: expected an apps array")
+   successful_sources += 1
+   notes.append({"name":data.get("name",url),"url":url,"status":"ok"})
+   for app in data.get("apps",[]):
+    if isinstance(app,dict): merge(apps,dict(app))
   except Exception as e: notes.append({"url":url,"status":"error","message":str(e)})
  # LCSign uses a flat app-version schema rather than AltStore's versions array.
  for url in LC_SIGN_SOURCES:
   try:
-   data=get_json(url); notes.append({"name":data.get("name",url),"url":url,"status":"ok","format":"lcsign"})
+   data=get_json(url)
+   if not isinstance(data,dict) or not isinstance(data.get("apps"),list): raise RuntimeError("Invalid LCSign source schema: expected an apps array")
+   successful_sources += 1
+   notes.append({"name":data.get("name",url),"url":url,"status":"ok","format":"lcsign"})
    for item in data.get("apps",[]):
+    if not isinstance(item,dict): continue
     app=dict(item)
     version={}
     for src,dst in (("version","version"),("versionDate","date"),("versionDescription","localizedDescription"),("downloadURL","downloadURL"),("size","size")):
@@ -90,6 +109,7 @@ def main():
  for repo,label in RELEASE_REPOS:
   try:
    releases=get_json(f"https://api.github.com/repos/{repo}/releases?per_page=100")
+   if not isinstance(releases,list): raise RuntimeError("Invalid GitHub releases response")
    rows=[]
    for rel in releases:
     if rel.get("draft"): continue
@@ -123,8 +143,11 @@ def main():
      "versions":versions}
    if label in RELEASE_ICONS: app_record["iconURL"]=RELEASE_ICONS[label]
    merge(apps,app_record)
+   successful_sources += 1
    notes.append({"name":label,"repo":repo,"status":"ok","versions":len(versions),"bundleIdentifier":bid})
   except Exception as e: notes.append({"name":label,"repo":repo,"status":"error","message":str(e)})
+ if successful_sources == 0:
+  raise RuntimeError("All upstream sources failed; refusing to overwrite the last known-good source.json")
  final=[]
  for app in apps.values():
   unique={}
@@ -145,7 +168,10 @@ def main():
   "subtitle":"A combined source for LiveContainer",
   "description":"A unified collection of selected iOS apps. ryP0 is maintained as a separate source.",
   "tintColor":"#2878D0","apps":final,"news":[]}
- OUT.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+ payload=json.dumps(result,ensure_ascii=False,indent=2)+"\n"
+ with tempfile.NamedTemporaryFile("w",encoding="utf-8",dir=ROOT,delete=False) as tmp:
+  tmp.write(payload); temp_path=Path(tmp.name)
+ temp_path.replace(OUT)
  print(f"Wrote {len(final)} apps")
  for n in notes: print(json.dumps(n,ensure_ascii=False))
 if __name__=="__main__": main()
