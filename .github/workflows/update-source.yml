@@ -47,6 +47,7 @@ jobs:
 
             git fetch origin main
             git reset --hard origin/main
+            cp "$RUNNER_TEMP/release-state.json" release-state.json
 
             if [ "$SHOULD_BUILD" = "true" ]; then
               python scripts/build_source.py
