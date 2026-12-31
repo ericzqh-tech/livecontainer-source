@@ -8,7 +8,7 @@ on:
       - "scripts/build_source.py"
       - ".github/workflows/update-source.yml"
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "17 * * * *"
 
 permissions:
   contents: write
@@ -20,6 +20,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -41,6 +42,8 @@ jobs:
             git reset --hard origin/main
 
             python scripts/build_source.py
+            python -m json.tool source.json > /dev/null
+            git diff --check
             git add source.json
 
             if git diff --cached --quiet; then
