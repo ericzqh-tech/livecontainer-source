@@ -6,9 +6,10 @@ on:
     branches: [main]
     paths:
       - "scripts/build_source.py"
+      - "scripts/check_releases.py"
       - ".github/workflows/update-source.yml"
   schedule:
-    - cron: "17 * * * *"
+    - cron: "*/10 * * * *"
 
 permissions:
   contents: write
@@ -26,9 +27,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
+      - name: Check upstream GitHub Releases
+        id: releases
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/check_releases.py
+
       - name: Build and push source (retry on concurrent updates)
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          SHOULD_BUILD: ${{ github.event_name != 'schedule' || steps.releases.outputs.changed == 'true' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -36,24 +45,30 @@ jobs:
           for attempt in 1 2 3; do
             echo "Update attempt ${attempt}/3"
 
-            # Start every attempt from the latest remote main, then rebuild
-            # against its source.json so concurrent commits are never overwritten.
             git fetch origin main
             git reset --hard origin/main
 
-            python scripts/build_source.py
-            python -m json.tool source.json > /dev/null
-            git diff --check
-            git add source.json
+            if [ "$SHOULD_BUILD" = "true" ]; then
+              python scripts/build_source.py
+              python -m json.tool source.json > /dev/null
+              git diff --check
+              git add source.json
+            else
+              echo "No new upstream release; skipping the full source build."
+            fi
+
+            # The release fingerprint is committed only after a successful check
+            # (and, when needed, a successful source build).
+            git add release-state.json
 
             if git diff --cached --quiet; then
-              echo "Source is already up to date."
+              echo "Source and release state are already up to date."
               exit 0
             fi
 
             git commit -m "chore: update LiveContainer source"
             if git push origin HEAD:main; then
-              echo "Source update pushed successfully."
+              echo "Update pushed successfully."
               exit 0
             fi
 
