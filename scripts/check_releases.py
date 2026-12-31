@@ -38,8 +38,9 @@ if TOKEN:
     HEADERS["Authorization"] = "Bearer " + TOKEN
 
 
-def fetch_latest_release(repo):
-    url = f"https://api.github.com/repos/{repo}/releases?per_page=1"
+def fetch_published_releases(repo):
+    # Inspect the latest 100 releases so publishing an older draft is not missed.
+    url = f"https://api.github.com/repos/{repo}/releases?per_page=100"
     request = urllib.request.Request(url, headers=HEADERS)
     last_error = None
     for attempt in range(4):
@@ -51,35 +52,34 @@ def fetch_latest_release(repo):
                     print(f"{repo}: API rate-limit remaining={remaining}")
             if not isinstance(payload, list):
                 raise RuntimeError(f"Unexpected releases response for {repo}")
-            if not payload:
-                return None
-            release = payload[0]
-            if release.get("draft"):
-                return None
-            assets = sorted(
-                (
-                    {
-                        "id": asset.get("id"),
-                        "name": asset.get("name"),
-                        "size": asset.get("size"),
-                        "updated_at": asset.get("updated_at"),
-                        "url": asset.get("browser_download_url"),
-                    }
-                    for asset in release.get("assets", [])
-                ),
-                key=lambda item: (str(item["name"]), str(item["id"])),
-            )
-            fingerprint_data = {
-                "id": release.get("id"),
-                "tag_name": release.get("tag_name"),
-                "published_at": release.get("published_at"),
-                "assets": assets,
-            }
-            canonical = json.dumps(
-                fingerprint_data, sort_keys=True, separators=(",", ":")
-            ).encode("utf-8")
-            fingerprint_data["fingerprint"] = hashlib.sha256(canonical).hexdigest()
-            return fingerprint_data
+            releases = {}
+            for release in payload:
+                if release.get("draft") or release.get("id") is None:
+                    continue
+                assets = sorted(
+                    (
+                        {
+                            "id": asset.get("id"),
+                            "name": asset.get("name"),
+                            "size": asset.get("size"),
+                            "updated_at": asset.get("updated_at"),
+                            "url": asset.get("browser_download_url"),
+                        }
+                        for asset in release.get("assets", [])
+                    ),
+                    key=lambda item: (str(item["name"]), str(item["id"])),
+                )
+                fingerprint_data = {
+                    "id": release.get("id"),
+                    "tag_name": release.get("tag_name"),
+                    "published_at": release.get("published_at"),
+                    "assets": assets,
+                }
+                canonical = json.dumps(
+                    fingerprint_data, sort_keys=True, separators=(",", ":")
+                ).encode("utf-8")
+                releases[str(release["id"])] = hashlib.sha256(canonical).hexdigest()
+            return releases
         except urllib.error.HTTPError as error:
             last_error = error
             retryable = error.code in (408, 429, 500, 502, 503, 504)
@@ -102,25 +102,24 @@ def main():
     previous = {}
     if STATE.exists():
         previous_data = json.loads(STATE.read_text(encoding="utf-8"))
-        if previous_data.get("schema_version") != 1 or not isinstance(previous_data.get("releases"), dict):
+        if previous_data.get("schema_version") != 2 or not isinstance(previous_data.get("releases"), dict):
             raise RuntimeError("Invalid release-state.json; refusing to reset release history")
         previous = previous_data["releases"]
 
     current = {}
     changed_repos = []
     for repo in REPOS:
-        release = fetch_latest_release(repo)
-        current[repo] = release
+        releases = fetch_published_releases(repo)
+        current[repo] = releases
         old = previous.get(repo)
-        old_fingerprint = old.get("fingerprint") if isinstance(old, dict) else None
-        new_fingerprint = release.get("fingerprint") if isinstance(release, dict) else None
-        if old_fingerprint is not None and new_fingerprint != old_fingerprint:
-            changed_repos.append(repo)
-        elif old_fingerprint is None and repo in previous and new_fingerprint is not None:
+        if isinstance(old, dict) and any(
+            release_id not in old or old[release_id] != fingerprint
+            for release_id, fingerprint in releases.items()
+        ):
             changed_repos.append(repo)
 
-    # First run establishes a baseline; it does not force a redundant full build.
-    state_payload = {"schema_version": 1, "releases": current}
+    # First run establishes a baseline; it does not force a redundant full build.\n    # Track 100 recent published releases per repo, so publishing an older draft\n    # is detected even when it is not the newest release.
+    state_payload = {"schema_version": 2, "releases": current}
     encoded = json.dumps(state_payload, ensure_ascii=False, indent=2) + "\n"
     old_encoded = STATE.read_text(encoding="utf-8") if STATE.exists() else None
     if encoded != old_encoded or not STATE_OUTPUT.exists():
