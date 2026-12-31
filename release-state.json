@@ -1,0 +1,308 @@
+{
+  "schema_version": 1,
+  "releases": {
+    "xmz28/CarWithin": {
+      "id": 503316985,
+      "tag_name": "v1.4.1",
+      "published_at": "2026-12-30T02:20:15Z",
+      "assets": [
+        {
+          "id": 968857281,
+          "name": "CarWithin-1.4.1-source.tar.gz",
+          "size": 6369021,
+          "updated_at": "2026-12-30T02:20:13Z",
+          "url": "https://github.com/xmz28/CarWithin/releases/download/v1.4.1/CarWithin-1.4.1-source.tar.gz"
+        },
+        {
+          "id": 968857269,
+          "name": "CarWithin-1.4.1-unsigned.ipa",
+          "size": 7568490,
+          "updated_at": "2026-12-30T02:20:14Z",
+          "url": "https://github.com/xmz28/CarWithin/releases/download/v1.4.1/CarWithin-1.4.1-unsigned.ipa"
+        },
+        {
+          "id": 968857285,
+          "name": "SHA256SUMS",
+          "size": 273,
+          "updated_at": "2026-12-30T02:19:58Z",
+          "url": "https://github.com/xmz28/CarWithin/releases/download/v1.4.1/SHA256SUMS"
+        },
+        {
+          "id": 968857312,
+          "name": "ios-update.json",
+          "size": 2235,
+          "updated_at": "2026-12-30T02:19:58Z",
+          "url": "https://github.com/xmz28/CarWithin/releases/download/v1.4.1/ios-update.json"
+        }
+      ],
+      "fingerprint": "631281c843ff62146b575d89fc219f7fdbb7c37b6fc5012eb74906730dac5436"
+    },
+    "huami1314/GestaltX": {
+      "id": 493254966,
+      "tag_name": "v1.2.4",
+      "published_at": "2026-12-22T17:32:00Z",
+      "assets": [
+        {
+          "id": 922966505,
+          "name": "CHANGELOG.md",
+          "size": 13339,
+          "updated_at": "2026-12-22T17:31:59Z",
+          "url": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/CHANGELOG.md"
+        },
+        {
+          "id": 922966506,
+          "name": "CHANGELOG_ZH-CN.md",
+          "size": 12824,
+          "updated_at": "2026-12-22T17:31:59Z",
+          "url": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/CHANGELOG_ZH-CN.md"
+        },
+        {
+          "id": 922966503,
+          "name": "GestaltX_1.2.4.ipa",
+          "size": 7142403,
+          "updated_at": "2026-12-22T17:32:00Z",
+          "url": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa"
+        }
+      ],
+      "fingerprint": "3f149f4490bd36d3346110f65492b5f9dd1dc524d3a83f4616c2c7878be2087b"
+    },
+    "zxsos/HGhubX": {
+      "id": 503867643,
+      "tag_name": "v3.10.4",
+      "published_at": "2026-12-30T12:02:29Z",
+      "assets": [
+        {
+          "id": 971436940,
+          "name": "HGhubX_3.10.4_amd64.deb",
+          "size": 20292838,
+          "updated_at": "2026-12-30T12:02:28Z",
+          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_amd64.deb"
+        },
+        {
+          "id": 971436941,
+          "name": "HGhubX_3.10.4_arm.apk",
+          "size": 7834290,
+          "updated_at": "2026-12-30T12:02:14Z",
+          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_arm.apk"
+        },
+        {
+          "id": 971436943,
+          "name": "HGhubX_3.10.4_arm64.apk",
+          "size": 8981168,
+          "updated_at": "2026-12-30T12:02:14Z",
+          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_arm64.apk"
+        },
+        {
+          "id": 971436936,
+          "name": "HGhubX_3.10.4_arm64.app.tar.gz",
+          "size": 18492526,
+          "updated_at": "2026-12-30T12:02:16Z",
+          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_arm64.app.tar.gz"
+        },
+        {
+          "id": 971436947,
+          "name": "HGhubX_3.10.4_arm64.dmg",
+          "size": 19756972,
+          "updated_at": "2026-12-30T12:02:15Z",
+          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_arm64.dmg"
+        },
+        {
+          "id": 971436946,
+          "name": "HGhubX_3.10.4_ios.ipa",
+          "size": 21911095,
+          "updated_at": "2026-12-30T12:02:16Z",
+          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_ios.ipa"
+        },
+        {
+          "id": 971436937,
+          "name": "HGhubX_3.10.4_ohos_arm64_unsigned.hap",
+          "size": 8767149,
+          "updated_at": "2026-12-30T12:02:28Z",
+          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_ohos_arm64_unsigned.hap"
+        },
+        {
+          "id": 971436942,
+          "name": "HGhubX_3.10.4_x64-setup.exe",
+          "size": 17733269,
+          "updated_at": "2026-12-30T12:02:15Z",
+          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_x64-setup.exe"
+        },
+        {
+          "id": 971436939,
+          "name": "HGhubX_3.10.4_x64_portable.zip",
+          "size": 22751409,
+          "updated_at": "2026-12-30T12:02:15Z",
+          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_x64_portable.zip"
+        },
+        {
+          "id": 971436938,
+          "name": "HGhubX_3.10.4_x86_64.apk",
+          "size": 9165485,
+          "updated_at": "2026-12-30T12:02:14Z",
+          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_x86_64.apk"
+        },
+        {
+          "id": 971436933,
+          "name": "HGhubX_3.10.4_x86_64.app.tar.gz",
+          "size": 20697317,
+          "updated_at": "2026-12-30T12:02:25Z",
+          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_x86_64.app.tar.gz"
+        },
+        {
+          "id": 971436934,
+          "name": "HGhubX_3.10.4_x86_64.dmg",
+          "size": 21939591,
+          "updated_at": "2026-12-30T12:02:15Z",
+          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_x86_64.dmg"
+        },
+        {
+          "id": 971436948,
+          "name": "HGhubX_3.10.4_x86_64.rpm",
+          "size": 20294624,
+          "updated_at": "2026-12-30T12:02:15Z",
+          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_x86_64.rpm"
+        },
+        {
+          "id": 971436932,
+          "name": "SHA256SUMS.txt",
+          "size": 1287,
+          "updated_at": "2026-12-30T12:02:13Z",
+          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/SHA256SUMS.txt"
+        },
+        {
+          "id": 971436931,
+          "name": "latest.json",
+          "size": 3022,
+          "updated_at": "2026-12-30T12:02:13Z",
+          "url": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/latest.json"
+        }
+      ],
+      "fingerprint": "7e1e28818a6e37dc0c163715796fc4062b33174b14b6af4434d7737a4061e6c0"
+    },
+    "copymuse/iReloc": {
+      "id": 476628037,
+      "tag_name": "1.1.0",
+      "published_at": "2026-12-10T12:20:10Z",
+      "assets": [
+        {
+          "id": 860295091,
+          "name": "iReloc-v1.1.0.ipa",
+          "size": 6845016,
+          "updated_at": "2026-12-10T12:30:22Z",
+          "url": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa"
+        }
+      ],
+      "fingerprint": "6a16c395a461e695ba4572395849bda2568c809d3030d2d1532bf69c314b0cee"
+    },
+    "huami1314/Facet": {
+      "id": 504460441,
+      "tag_name": "v0.4.8",
+      "published_at": "2026-12-30T20:09:16Z",
+      "assets": [
+        {
+          "id": 973836859,
+          "name": "CHANGELOG.md",
+          "size": 19990,
+          "updated_at": "2026-12-30T20:12:00Z",
+          "url": "https://github.com/huami1314/Facet/releases/download/v0.4.8/CHANGELOG.md"
+        },
+        {
+          "id": 973836860,
+          "name": "CHANGELOG_ZH-CN.md",
+          "size": 19306,
+          "updated_at": "2026-12-30T20:12:00Z",
+          "url": "https://github.com/huami1314/Facet/releases/download/v0.4.8/CHANGELOG_ZH-CN.md"
+        },
+        {
+          "id": 973824109,
+          "name": "Facet_0.4.8.ipa",
+          "size": 4244344,
+          "updated_at": "2026-12-30T20:09:15Z",
+          "url": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa"
+        },
+        {
+          "id": 973824107,
+          "name": "Facet_0.4.8.tipa",
+          "size": 4244344,
+          "updated_at": "2026-12-30T20:09:15Z",
+          "url": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.tipa"
+        }
+      ],
+      "fingerprint": "d4857589afec88c75767caa3fe7ab50403c6add89d060f7369d3789782e80846"
+    },
+    "huami1314/Awe": {
+      "id": 500944044,
+      "tag_name": "v1.1.2",
+      "published_at": "2026-12-28T13:51:04Z",
+      "assets": [
+        {
+          "id": 958764469,
+          "name": "Awe.ipa",
+          "size": 8297361,
+          "updated_at": "2026-12-28T13:51:04Z",
+          "url": "https://github.com/huami1314/Awe/releases/download/v1.1.2/Awe.ipa"
+        }
+      ],
+      "fingerprint": "1b6fa4b73ea8db26c7955727c1f2c9ebdf6fd21e6bb075392ac2a7ff36e6e8e3"
+    },
+    "34306/ForceDuoApp": {
+      "id": 480662771,
+      "tag_name": "2.1",
+      "published_at": "2026-12-13T17:56:08Z",
+      "assets": [
+        {
+          "id": 875719668,
+          "name": "ForceDuo-2.1-unsigned.ipa",
+          "size": 534724,
+          "updated_at": "2026-12-13T17:56:06Z",
+          "url": "https://github.com/34306/ForceDuoApp/releases/download/2.1/ForceDuo-2.1-unsigned.ipa"
+        }
+      ],
+      "fingerprint": "8da156faec0696c2c2951054cff2a9b8a253629b4a77eab93a76ee116c6f3d4d"
+    },
+    "beinglida/SDKShift-for-Duo": {
+      "id": 494336250,
+      "tag_name": "v1.0.3",
+      "published_at": "2026-12-23T09:41:54Z",
+      "assets": [
+        {
+          "id": 927105070,
+          "name": "SDKShift-v1.0.3-unsigned.ipa",
+          "size": 1894914,
+          "updated_at": "2026-12-23T09:41:53Z",
+          "url": "https://github.com/beinglida/SDKShift-for-Duo/releases/download/v1.0.3/SDKShift-v1.0.3-unsigned.ipa"
+        },
+        {
+          "id": 927105065,
+          "name": "SHA256SUMS-v1.0.3.txt",
+          "size": 95,
+          "updated_at": "2026-12-23T09:41:53Z",
+          "url": "https://github.com/beinglida/SDKShift-for-Duo/releases/download/v1.0.3/SHA256SUMS-v1.0.3.txt"
+        }
+      ],
+      "fingerprint": "677292ffe0059a2728503aa1ed8056f38b3d5d9e70f599cfc819ff79ba715ffe"
+    },
+    "huami1314/WCLab": {
+      "id": 484488437,
+      "tag_name": "v2.0.5",
+      "published_at": "2026-12-16T08:43:18Z",
+      "assets": [
+        {
+          "id": 889514863,
+          "name": "WCLab_2.0.5.ipa",
+          "size": 1152643,
+          "updated_at": "2026-12-16T08:43:19Z",
+          "url": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa"
+        },
+        {
+          "id": 889514862,
+          "name": "WCLab_2.0.5.tipa",
+          "size": 1197448,
+          "updated_at": "2026-12-16T08:43:19Z",
+          "url": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.tipa"
+        }
+      ],
+      "fingerprint": "bf109e25800e3ea62edc3292059439acbe5cc527731327f128ed60d1dd02a144"
+    }
+  }
+}
