@@ -1,0 +1,142 @@
+#!/usr/bin/env python3
+"""Poll configured public GitHub repositories for newly published releases.
+
+Uses the authenticated Actions token when available. The state fingerprint also
+tracks release assets, so assets uploaded after the release is published are
+picked up on a later poll.
+"""
+import hashlib
+import json
+import os
+import tempfile
+import time
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+STATE = ROOT / "release-state.json"
+REPOS = [
+    "xmz28/CarWithin",
+    "huami1314/GestaltX",
+    "zxsos/HGhubX",
+    "copymuse/iReloc",
+    "huami1314/Facet",
+    "huami1314/Awe",
+    "34306/ForceDuoApp",
+    "beinglida/SDKShift-for-Duo",
+    "huami1314/WCLab",
+]
+TOKEN = os.environ.get("GITHUB_TOKEN")
+HEADERS = {
+    "User-Agent": "livecontainer-source-release-checker",
+    "Accept": "application/vnd.github+json",
+    "X-GitHub-Api-Version": "2022-11-28",
+}
+if TOKEN:
+    HEADERS["Authorization"] = "Bearer " + TOKEN
+
+
+def fetch_latest_release(repo):
+    url = f"https://api.github.com/repos/{repo}/releases?per_page=1"
+    request = urllib.request.Request(url, headers=HEADERS)
+    last_error = None
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                payload = json.loads(response.read().decode("utf-8"))
+                remaining = response.headers.get("X-RateLimit-Remaining")
+                if remaining is not None:
+                    print(f"{repo}: API rate-limit remaining={remaining}")
+            if not isinstance(payload, list):
+                raise RuntimeError(f"Unexpected releases response for {repo}")
+            if not payload:
+                return None
+            release = payload[0]
+            if release.get("draft"):
+                return None
+            assets = sorted(
+                (
+                    {
+                        "id": asset.get("id"),
+                        "name": asset.get("name"),
+                        "size": asset.get("size"),
+                        "updated_at": asset.get("updated_at"),
+                        "url": asset.get("browser_download_url"),
+                    }
+                    for asset in release.get("assets", [])
+                ),
+                key=lambda item: (str(item["name"]), str(item["id"])),
+            )
+            fingerprint_data = {
+                "id": release.get("id"),
+                "tag_name": release.get("tag_name"),
+                "published_at": release.get("published_at"),
+                "assets": assets,
+            }
+            canonical = json.dumps(
+                fingerprint_data, sort_keys=True, separators=(",", ":")
+            ).encode("utf-8")
+            fingerprint_data["fingerprint"] = hashlib.sha256(canonical).hexdigest()
+            return fingerprint_data
+        except urllib.error.HTTPError as error:
+            last_error = error
+            retryable = error.code in (408, 429, 500, 502, 503, 504)
+            if error.code == 403 and error.headers.get("X-RateLimit-Remaining") == "0":
+                retryable = True
+            if not retryable:
+                raise
+            retry_after = error.headers.get("Retry-After")
+            delay = int(retry_after) if retry_after and retry_after.isdigit() else 2 ** attempt
+        except (urllib.error.URLError, TimeoutError) as error:
+            last_error = error
+            delay = 2 ** attempt
+        if attempt < 3:
+            print(f"{repo}: temporary API failure; retrying in {delay}s")
+            time.sleep(min(delay, 60))
+    raise RuntimeError(f"Could not check {repo} after 4 attempts: {last_error}")
+
+
+def main():
+    previous = {}
+    if STATE.exists():
+        previous_data = json.loads(STATE.read_text(encoding="utf-8"))
+        if previous_data.get("schema_version") != 1 or not isinstance(previous_data.get("releases"), dict):
+            raise RuntimeError("Invalid release-state.json; refusing to reset release history")
+        previous = previous_data["releases"]
+
+    current = {}
+    changed_repos = []
+    for repo in REPOS:
+        release = fetch_latest_release(repo)
+        current[repo] = release
+        old = previous.get(repo)
+        old_fingerprint = old.get("fingerprint") if isinstance(old, dict) else None
+        new_fingerprint = release.get("fingerprint") if isinstance(release, dict) else None
+        if old_fingerprint is not None and new_fingerprint != old_fingerprint:
+            changed_repos.append(repo)
+        elif old_fingerprint is None and repo in previous and new_fingerprint is not None:
+            changed_repos.append(repo)
+
+    # First run establishes a baseline; it does not force a redundant full build.
+    state_payload = {"schema_version": 1, "releases": current}
+    encoded = json.dumps(state_payload, ensure_ascii=False, indent=2) + "\n"
+    old_encoded = STATE.read_text(encoding="utf-8") if STATE.exists() else None
+    if encoded != old_encoded:
+        with tempfile.NamedTemporaryFile(
+            "w", encoding="utf-8", dir=ROOT, delete=False
+        ) as temporary:
+            temporary.write(encoded)
+            temp_path = Path(temporary.name)
+        temp_path.replace(STATE)
+
+    changed = bool(changed_repos)
+    print("New or updated published releases: " + (", ".join(changed_repos) if changed else "none"))
+    output = os.environ.get("GITHUB_OUTPUT")
+    if output:
+        with open(output, "a", encoding="utf-8") as handle:
+            handle.write(f"changed={'true' if changed else 'false'}\n")
+
+
+if __name__ == "__main__":
+    main()
