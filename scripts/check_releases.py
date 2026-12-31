@@ -102,9 +102,18 @@ def main():
     previous = {}
     if STATE.exists():
         previous_data = json.loads(STATE.read_text(encoding="utf-8"))
-        if previous_data.get("schema_version") != 2 or not isinstance(previous_data.get("releases"), dict):
+        schema_version = previous_data.get("schema_version")
+        if schema_version not in (1, 2) or not isinstance(previous_data.get("releases"), dict):
             raise RuntimeError("Invalid release-state.json; refusing to reset release history")
-        previous = previous_data["releases"]
+        if schema_version == 1:
+            # Migrate the earlier single-latest-release fingerprint format.
+            for repo, old_release in previous_data["releases"].items():
+                if isinstance(old_release, dict) and old_release.get("id") is not None and old_release.get("fingerprint"):
+                    previous[repo] = {str(old_release["id"]): old_release["fingerprint"]}
+                else:
+                    previous[repo] = {}
+        else:
+            previous = previous_data["releases"]
 
     current = {}
     changed_repos = []
