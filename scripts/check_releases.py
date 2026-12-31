@@ -16,6 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 STATE = ROOT / "release-state.json"
+STATE_OUTPUT = Path(os.environ.get("RUNNER_TEMP", str(ROOT))) / "release-state.json"
 REPOS = [
     "xmz28/CarWithin",
     "huami1314/GestaltX",
@@ -122,13 +123,13 @@ def main():
     state_payload = {"schema_version": 1, "releases": current}
     encoded = json.dumps(state_payload, ensure_ascii=False, indent=2) + "\n"
     old_encoded = STATE.read_text(encoding="utf-8") if STATE.exists() else None
-    if encoded != old_encoded:
+    if encoded != old_encoded or not STATE_OUTPUT.exists():
         with tempfile.NamedTemporaryFile(
-            "w", encoding="utf-8", dir=ROOT, delete=False
+            "w", encoding="utf-8", dir=STATE_OUTPUT.parent, delete=False
         ) as temporary:
             temporary.write(encoded)
             temp_path = Path(temporary.name)
-        temp_path.replace(STATE)
+        temp_path.replace(STATE_OUTPUT)
 
     changed = bool(changed_repos)
     print("New or updated published releases: " + (", ".join(changed_repos) if changed else "none"))
