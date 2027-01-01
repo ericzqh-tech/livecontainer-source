@@ -148,8 +148,11 @@ def main():
   except Exception as e: notes.append({"name":label,"repo":repo,"status":"error","message":str(e)})
  if successful_sources == 0:
   raise RuntimeError("All upstream sources failed; refusing to overwrite the last known-good source.json")
+ excluded_ids={"com.huami.awe","com.hanlinzhou.SameDeviceCarPlayPoC"}
+ excluded_names={"Awe","CarWithin"}
  final=[]
  for app in apps.values():
+  if app.get("bundleIdentifier") in excluded_ids or app.get("name") in excluded_names: continue
   unique={}
   for v in app.get("versions") or []: unique[(str(v.get("version","")),v.get("downloadURL"))]=v
   app["versions"]=sorted(unique.values(),key=lambda x:(vk(x.get("version")),x.get("date","")),reverse=True)
