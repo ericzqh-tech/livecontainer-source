@@ -5,7 +5,7 @@ Merged AltStore-style source for LiveContainer.
 Subscription URL:
 `https://raw.githubusercontent.com/ericzqh-tech/livecontainer-source/main/source.json`
 
-Included: iPadn, One, Kernarium/Andarium, CarWithin, Reloc, GestaltX and HGhubX.
+Included: iPadn, One, Kernarium/Andarium, Reloc, GestaltX and HGhubX.
 
 The ryP0 repository is intentionally kept separate.
 
