@@ -18,12 +18,10 @@ ROOT = Path(__file__).resolve().parents[1]
 STATE = ROOT / "release-state.json"
 STATE_OUTPUT = Path(os.environ.get("RUNNER_TEMP", str(ROOT))) / "release-state.json"
 REPOS = [
-    "xmz28/CarWithin",
     "huami1314/GestaltX",
     "zxsos/HGhubX",
     "copymuse/iReloc",
     "huami1314/Facet",
-    "huami1314/Awe",
     "34306/ForceDuoApp",
     "beinglida/SDKShift-for-Duo",
     "huami1314/WCLab",
