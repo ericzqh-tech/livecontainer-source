@@ -21,7 +21,7 @@ RAW_SOURCES = [
 LC_SIGN_SOURCES = [
  "https://martyrsblog.github.io/playbox/lcsign.json",
 ]
-RELEASE_REPOS = [("huami1314/GestaltX","GestaltX"),("zxsos/HGhubX","HGhubX"),("copymuse/iReloc","iReloc"),("huami1314/Facet","Facet"),("34306/ForceDuoApp","ForceDuoApp"),("beinglida/SDKShift-for-Duo","SDKShift-for-Duo"),("huami1314/WCLab","WCLab")]
+RELEASE_REPOS = [("huami1314/GestaltX","GestaltX"),("zxsos/HGhubX","HGhubX"),("copymuse/iReloc","iReloc"),("huami1314/Facet","Facet"),("34306/ForceDuoApp","ForceDuoApp"),("beinglida/SDKShift-for-Duo","SDKShift-for-Duo")]
 RELEASE_ICONS = {
  "CarWithin":"https://raw.githubusercontent.com/xmz28/CarWithin/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
  "GestaltX":"https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
@@ -77,7 +77,7 @@ def main():
   try:
    previous=json.loads(OUT.read_text(encoding="utf-8"))
    for app in previous.get("apps",[]):
-    if app.get("name") != "Reloc": merge(apps,dict(app))
+    if app.get("name") not in {"Reloc", "WCLab"} and app.get("bundleIdentifier") != "com.huami.wclab": merge(apps,dict(app))
   except Exception as e:
    notes.append({"name":"previous-source","status":"warning","message":str(e)})
  for url in RAW_SOURCES:
@@ -148,8 +148,8 @@ def main():
   except Exception as e: notes.append({"name":label,"repo":repo,"status":"error","message":str(e)})
  if successful_sources == 0:
   raise RuntimeError("All upstream sources failed; refusing to overwrite the last known-good source.json")
- excluded_ids={"com.huami.awe","com.hanlinzhou.SameDeviceCarPlayPoC"}
- excluded_names={"Awe","CarWithin"}
+ excluded_ids={"com.huami.awe","com.hanlinzhou.SameDeviceCarPlayPoC","com.huami.wclab"}
+ excluded_names={"Awe","CarWithin","WCLab"}
  final=[]
  for app in apps.values():
   if app.get("bundleIdentifier") in excluded_ids or app.get("name") in excluded_names: continue
