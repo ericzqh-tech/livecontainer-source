@@ -24,7 +24,6 @@ REPOS = [
     "huami1314/Facet",
     "34306/ForceDuoApp",
     "beinglida/SDKShift-for-Duo",
-    "huami1314/WCLab",
 ]
 TOKEN = os.environ.get("GITHUB_TOKEN")
 HEADERS = {
